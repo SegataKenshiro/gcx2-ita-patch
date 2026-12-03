@@ -1,0 +1,825 @@
+{
+ "letter_00_01.lbs": {
+  "3.0": "Hai acceso la consoLE!\nL'hai accesa davvero, EH!!",
+  "5.0": "Lo sai come mi chiaMO?",
+  "6.0": "Se non lo sai, te lo diCO.",
+  "8.0": "{s:f}Lo dico una volta sola,\nquindi stampatelo in tesTA!{w:14}",
+  "10.0": "Il mio nome è...{w:1e} il Re Demone\ndei Videogiochi, ARINOH!{s:d}{w:3c}",
+  "11.0": "Esatto.{w:a}.{w:a}.{w:a}\nSua Maestà Arinoh in persoNA.{w:1e}",
+  "13.0": "{s:c}I gamer di tutto il paese\nmi volevano, e sono risorTO!",
+  "15.0": ".................\n..................",
+  "17.0": "Che cos'è quel muso lunGO?",
+  "19.0": "Stavolta è un'altra stoRIA.\nSono tutto potenziaTO!!",
+  "21.0": "{s:f}Ti farò precipitare nell'abisso\ndel terrore, preparaTI!!",
+  "23.0": "DunQUE......",
+  "24.0": "Ti piacciono i videogiochi, EH.\nNon serve neanche chiederLO!",
+  "26.0": "E per te che li ami tanto,\necco delle nuove sfiDE!",
+  "28.0": "Ti farò tornare all'infanZIA...",
+  "30.0": "{s:f}Gioca ai videogiochi anni '80\ne supera le mie sfiDE!",
+  "32.0": "{s:d}E quindi, senza indugi,\ndritto negli anni '80, VIA!",
+  "34.0": "Aaa...{w:14} riii...{w:14} nooo...{w:2d}",
+  "43.0": "{s:d}Booooooooooooooong!!{s:a}{w:5a}",
+  "47.0": "Trasformazione compleTA!\nSei una peste anni '80!",
+  "48.0": "Supera le mie nuove sfide\ne ti farò tornare com'eRI.",
+  "50.0": "{s:c}E allora, buona fortuNAAA!"
+ },
+ "letter_01_01.lbs": {
+  "2.0": "{s:c}Allora?\nCome ci si sente da piccoLI?",
+  "4.0": "I bambini di allora sognavano\nil 2000 più di quanto penSI.",
+  "5.0": "Valeva anche per te, VERO?",
+  "7.0": "Con quello spirito innocente\naffronta le mie sfiDE!",
+  "12.0": "In 『Wizman』 prendi 2 verghe\ne lancia 2 magie insieME!",
+  "14.0": "Provaci e capiRAI:\nè questa la base di 『Wizman』!",
+  "15.0": "Anche se perdi una vita,\npuoi ancora superarla, SAI...",
+  "20.0": "\"Ho fatto un pasticcio?\"{w:1e}\nAnche se lo penSI...",
+  "22.0": "{s:f}non mollare e ritenTA!",
+  "24.0": "Se poi, nonostante TUTTO...",
+  "26.0": "diventa davvero troppo dura,\nchiamami al telefoNO!",
+  "28.0": "In camera scegli 【Telefona】\ne se chiami proprio ME...",
+  "30.0": "potrei anche valutare\nla tua resa dalla sfiDA.",
+  "32.0": "{s:d}PeRÒ!{w:2d}",
+  "33.0": "Se ti arrendi a una sfida,\nnon potrai mai PIÙ...!",
+  "34.0": "mai più ritentarla!\nQuindi fai attenzioNE!",
+  "36.0": "Che ne diCI?",
+  "37.0": "Questo nuovo Arinoh trabocca\ndi gentilezza, NO?",
+  "39.0": "{s:c}Ma non approfittare della\nmia bontà: impegnaTIII!"
+ },
+ "letter_01_02.lbs": {
+  "2.0": "Ah, però.\nHai già superato la sfiDA?",
+  "3.0": "Non te la cavi maLE."
+ },
+ "letter_01_02_b.lbs": {
+  "1.0": "PeRÒ...!",
+  "3.0": "{s:f}La prossima sfida non sarà\naltrettanto facile, inteSO!",
+  "8.0": "Prendi 8 grossi cristalli blu,\nnell'ordine in cui brillaNO!",
+  "10.0": "Guarda bene coi tuoi occhi\nquale cristallo sta brillanDO!",
+  "11.0": "Se prendi i cristalli\nnell'ordine sbagliaTO...",
+  "13.0": "{s:e}la sfida è fallita all'istanTE.",
+  "14.0": "In quel caso, tocca RESET\nsullo schermo di sotTO...",
+  "15.0": "e ricomincia dalla\nschermata del titoLO.",
+  "17.0": "{s:c}E allora, buona fortuNAAA!"
+ },
+ "letter_01_02_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_01_03.lbs": {
+  "2.0": "{s:10}Eh?\nCome, hai già finiTO?",
+  "4.0": "Mica male!\nProprio mica maLE!"
+ },
+ "letter_01_03_b.lbs": {
+  "0.0": "Però le sfide finora erano\nsolo un riscaldamenTO!",
+  "1.0": "Giusto per sgranchire le dita,\ndiciamo coSÌ♪",
+  "3.0": "{s:f}D'ora in poi le sfide\nsaranno sempre più difficiLI!",
+  "4.0": "La prossima sfiDA...",
+  "6.0": "EccoLA!!",
+  "11.0": "In 『Wizman』, varca la\nporta del Piano 4, FORZA!",
+  "13.0": "Il bersaglio della sfida è\nsolo la porta del Piano 4.",
+  "14.0": "Se entri nella porta di un\npiano successivo, hai falliTO!",
+  "16.0": "Sul serio, senza sbagliare:\nla porta del Piano 4, inteSO?",
+  "18.0": "Ce la fa-ra-i, chi lo SA...\nTu ce la fa-ra-i, chi lo SA...",
+  "20.0": "{s:f}Fai del tuo meGLIO♪"
+ },
+ "letter_01_03_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_01_04.lbs": {
+  "2.0": "{s:10}Eh?\nNon doveva andare coSÌ...",
+  "7.0": "Pensavo che avresti faticato\nun po' di più a superarLA."
+ },
+ "letter_01_04_b.lbs": {
+  "1.0": "{s:d}Ehi, TU!",
+  "2.0": "Stai pensando che tornare\nnel futuro sarà facile, EH!",
+  "4.0": "Non è così sempliCE!",
+  "5.0": "La prossima sfida sarà\nl'ultima, PERÒ...",
+  "7.0": "{s:c}questa non è come le altre:\nha tutto un altro sapoRE!{w:1e}",
+  "11.0": "Prendi almeno 10 gioielli!",
+  "13.0": "In questa sfiDA...",
+  "14.0": "devi soddisfare le condizioni\nper far apparire i gioielLI...",
+  "16.0": "e poi prenderli tutti\nsenza sbagliare un colPO!",
+  "18.0": "È una sfida molto più\ndifficile di quelle di priMA!",
+  "20.0": "{s:f}Hai paura, EH?\nTi fa paura quanto è difficiLE?",
+  "27.0": "{s:c}Chissà se tu\nriuscirai a superarLA...?"
+ },
+ "letter_01_04_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_01_05.lbs": {
+  "2.0": "{s:d}Non ci creDO!!\nL'hai superata sul serio...!",
+  "3.0": "Così le sfide di 『Wizman』\nsono finite, PERÒ...",
+  "5.0": "{s:f}le sfide non finiscono qui,\nquindi preparaTI!",
+  "7.0": "Mh?{w:1e}\nL'ultiMA...?",
+  "8.0": "Ma che stai diCENDO?\nUltima sì, ma solo...",
+  "9.0": "l'ultima sfida di 『Wizman』,\nè chiaro, NO?",
+  "11.0": "È assurdo pensare che\nfinisca così faciLE!",
+  "13.0": "{s:c}Il prossimo gioco te lo porto\nsu un'altra consoLE!",
+  "15.0": "Le sfide ti faranno soffrire,\nma tu aspettale con gioIA!",
+  "17.0": "Ah,{w:f} giusTO...{w:1e}",
+  "18.0": "Siccome di sicuro vorrai\naffrontare ancora più sfiDE...",
+  "20.0": "{s:c}ti ho preparato una\nnuova modaliTÀ!!",
+  "22.0": "E si chiaMA...{w:2d}",
+  "29.0": "{s:d}Si chiama 【Sfida del giorno】!{w:3c}",
+  "31.0": "Come dice il nome, è una\nmodalità in cui le mie sfiDE...",
+  "33.0": "le affronti ogni giorno,\nuna dopo l'alTRA!",
+  "35.0": "Beato TE...",
+  "37.0": "Videogiochi tutti i giorni...\nti invidio proprio, SAI.",
+  "39.0": "Che servizio, EH?\nChe Arinoh generoso, VERO?",
+  "41.0": "{s:c}E allora, goditi le mie\nnuove sfide, alla prossiMA!"
+ },
+ "letter_02_01.lbs": {
+  "3.0": "SalVE!\nMiei cari gaMER!",
+  "5.0": "{s:f}Vi divertite coi giochi, EH?{w:2d}",
+  "7.0": "Oggi ho provato a parlare\nda vero gentiluoMO!",
+  "8.0": "Come ti dicevo l'altra volTA...",
+  "10.0": "ho scelto il prossimo gioco\nper la sfiDA!",
+  "12.0": "Si chiama...{w:14}\n{s:d}『Kung Fu Pugno Invincibile』!",
+  "14.0": "Ti sto viziando, EH?\nTi viene da piangere, NO?",
+  "16.0": "{s:12}Mi sto commuovendo\nanch'io, guarDA!{w:1e}",
+  "19.0": "E la prima sfida\ndi Kung Fu È.{w:a}.{w:a}.{w:14}",
+  "21.0": "{s:d}EccoLA!!{w:1e}",
+  "26.0": "Scaraventa via i nemiCI!",
+  "28.0": "Semplice, NO?\nQuesta è la prima sfiDA.",
+  "30.0": "In Kung Fu ci sono un sacco\ndi combo, PERÒ...",
+  "31.0": "se con una combo\nfai un danno grosSO...",
+  "33.0": "il nemico fa {m:2,4,0}{s:d}ZIUUUM!{w:78}\ne vola via lontaNO.",
+  "35.0": "E cosa succede al nemico\nche vola viA...?",
+  "36.0": "BeH......{w:2d}",
+  "38.0": "{s:c}Quello lo scopri\nsolo giocanDO!",
+  "40.0": "Per i dettagli, il libretto\nleggitelo per conto TUO!",
+  "42.0": "E allora, impegnati anche\nnel nuovo gioco, ciAO!"
+ },
+ "letter_02_02_b.lbs": {
+  "1.0": "Com'è 『Kung Fu』, alloRA?",
+  "3.0": "In un certo senso, ha un sacco\ndi cose all'americana, NO?",
+  "4.0": "Supera lo shock culturale\ne affronta le mie sfiDE!",
+  "6.0": "E allora......\nla prossima sfida è QUESTA!",
+  "11.0": "Sconfiggi il mezzo boss\ndel Livello 1!",
+  "13.0": "Quale sia il mezzo boss\nlo capisci al primo sguarDO!",
+  "15.0": "Non saprei descriverlo che\ncome \"Afro Karate BOXER\".",
+  "17.0": "Cambia la musica, lo schermo\nsi blocca: te ne accorgeRAI.",
+  "19.0": "{s:d}Ma attenzioNE!{w:78}",
+  "21.0": "Se per caso vai avanti senza\naver battuto il mezzo BOSS...",
+  "22.0": "in quel caso la sfida è fallita!\nOcchio, EH!!",
+  "24.0": "E allora, buona fortuNA!"
+ },
+ "letter_02_02_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}",
+  "9.0": "A proposiTO..."
+ },
+ "letter_02_03.lbs": {
+  "2.0": "Mica ci sono solo boxer\nin questo gioCO!{s:d}{w:2d}"
+ },
+ "letter_02_03_b.lbs": {
+  "1.0": "In 『Kung Fu』 c'è un sacco\ndi nemici diverSI!!",
+  "3.0": "Questo tipo, quel tipo...\nvi stanno tutti aspettanDO!",
+  "5.0": "Nella prossima sfida, quei\nnemici tosti li dovrai...",
+  "7.0": "stendere uno dopo l'altro!\nFammi vedere cosa sai faRE!",
+  "9.0": "Ecco la prossima sfiDA!",
+  "14.0": "Attiva il Pugno Invincibile\ne sconfiggi i nemiCI!",
+  "15.0": "C'era già una sfida in cui\nscaraventavi i nemici, NO?",
+  "17.0": "Allo stesso modo, scaraventa\nun nemico, e POI...",
+  "18.0": "se con il nemico scaraventato\ncolpisci gli altri nemiCI...",
+  "19.0": "compare il \"simbolo Ki\".",
+  "21.0": "{s:c}Prendine 4 e finalmente\nscatta il Pugno InvinciBILE!",
+  "23.0": "Saper scaraventare i nemici\nè la base di 『Kung Fu』...",
+  "25.0": "Tu ce la fai, VEEERO?\nCe la fai di sicuro, VEEERO?"
+ },
+ "letter_02_03_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}",
+  "9.0": "Beh, comunQUE..."
+ },
+ "letter_02_04.lbs": {
+  "2.0": "Mica maLE!\nGià usi il Pugno Invincibile..."
+ },
+ "letter_02_04_b.lbs": {
+  "1.0": "{s:f}Però la prossima sfida\nnon sarà mica faciLE!",
+  "3.0": "Sarà l'ultima sfida\ndi 『Kung Fu』, quinDI...",
+  "5.0": "l'ho fatta un pochino\npiù difficiLE!",
+  "7.0": "E allora, la prossima sfida...\nè QUESTA!!",
+  "12.0": "Gioca a 『Kung Fu』 e sconfiggi\nil boss del Livello 2!",
+  "13.0": "Avrà anche un nome strambo,\nma è forte sul serio, EH!",
+  "15.0": "{s:f}Riuscirai mai\na sconfiggerLO...?{w:1e}",
+  "17.0": "{s:c}E allora, buona fortuNAAA!"
+ },
+ "letter_02_04_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_03_01.lbs": {
+  "3.0": "Scu-{w:f}sa-{w:f}te l'at-{w:f}teSAAA!{w:1e}",
+  "5.0": "{s:e}Bleaaah......",
+  "7.0": "Mi sono montato la testa e\nho girato più del soliTO.",
+  "9.0": "Ti ho preparato una sfida\ncon un nuovo gioCO!",
+  "11.0": "TadaaAN!\nEcco 『Demon Returns』!!",
+  "13.0": "Hai visto la rivista e sotto\nsotto non vedevi l'ora, VERO?",
+  "15.0": "Lo so, lo SO.\nNon serve che lo diCI.",
+  "17.0": "Via con la prima sfida\ndi 『Demon Returns』!",
+  "22.0": "Con lo Spin Claw fai girare\nun nemico, cavalcalo e salTA!",
+  "24.0": "In 『Demon Returns』 la Ride\nè la tecnica più importanTE!",
+  "26.0": "Se non ti riesce questa,\nanche le prossime sfiDE...",
+  "33.0": "{s:c}te le puoi solo sognaRE!!"
+ },
+ "letter_03_02.lbs": {
+  "2.0": "『Demon Returns』, ci giochi?\nMa certo che ci giochi, SÌ!!"
+ },
+ "letter_03_02_b.lbs": {
+  "1.0": "{s:f}Il bello di 『Demon Returns』\nnon è mica solo la Ride, EH!",
+  "2.0": "E ci sono i potenziamenTI!",
+  "4.0": "E così, per la prossima sfida\nti ho preparato QUESTA!!",
+  "9.0": "Distruggi un blocco\ncon lo Spin TornaDO!!",
+  "11.0": "Lo Spin Tornado, sai...",
+  "12.0": "prendi 2 Moon Medal di fila\ne diventi il Demon KING......",
+  "14.0": "{s:c}è un attacco comodissimo\nche ha solo il Demon KING!",
+  "16.0": "Con quello, la Ride diventa\nancora più facile da usaRE.",
+  "18.0": "Riuscirai a scovare le Moon\nMedal nascoste nei blocCHI?",
+  "20.0": "{s:c}Cerca bene, mi raccoMANDO!!"
+ },
+ "letter_03_02_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}",
+  "9.0": "La prossima sfida, superala\ncome si deve, inteSO!"
+ },
+ "letter_03_03.lbs": {
+  "2.0": "A quanto pare stai superando\nle sfide senza intoppi, VEDO.",
+  "3.0": "Però la tua corsa vincente\nfinisce QUI."
+ },
+ "letter_03_03_b.lbs": {
+  "1.0": "{s:d}E sai perCHÉ!?",
+  "2.0": "Perché la prossima sfida\nl'ho resa difficilissiMA!",
+  "4.0": "Su, questa sfida riuscirai\na superarla, EH!?",
+  "9.0": "Raccogli 100 anime\ne prenditi un 1UP!!",
+  "10.0": "Allora, EH?\nTi cadono già le braccia, NO?",
+  "11.0": "A rompere blocchi uno a uno\nin cerca di anime, fai notTE!",
+  "13.0": "{s:f}Questa sfida......{w:14}\nriuscirai mai a superarLA?",
+  "15.0": "Beh,{w:14} {s:c}io ti aspetto...\nsenza troppe speranze, PERÒ♪"
+ },
+ "letter_03_03_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}",
+  "9.0": "Ma magari getterai la spugna\nanche alla prossima, chisSÀ~"
+ },
+ "letter_03_04_b.lbs": {
+  "1.0": "{s:d}Ma quanta fretta, VOI!{w:14}",
+  "2.0": "Le sfide di 『Demon Returns』\nnon sono mica finite, EH!!",
+  "3.0": "Festeggiate dopo, quando\nquesta sfida sarà finiTA!",
+  "5.0": "E allora, ecco l'ultima sfida\ndi 『Demon Returns』, EH!",
+  "10.0": "{s:c}In 『Demon Returns』 supera\nil Livello 1-4 alla graNDE!!",
+  "12.0": "Se vai a un livello più avanti,\nla sfida non la convaliDO!",
+  "14.0": "Devi superare i livelli\nuno dopo l'altro, con calMA...",
+  "15.0": "fino a battere l'1-4, CHIARO?\n",
+  "17.0": "Riuscirai a superare\nquesto osso duro, TU?"
+ },
+ "letter_03_04_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}",
+  "9.0": "Certo che, PERÒ..."
+ },
+ "letter_04_02_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_04_03_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_04_04_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_05_02_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_05_03_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_07_04_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_04_01.lbs": {
+  "3.0": "Finora le sfide le hai\nsuperate più o meno beNE...",
+  "5.0": "{s:f}Ma da qui in avanti\nandrà ancora tutto lisCIO?",
+  "7.0": "Stavolta la sfida è su un gioco\nper la console nuoVA!!",
+  "9.0": "La prossima sfida è...\nquesTA!!",
+  "14.0": "Procurati un biglietto da visita\ne dallo a qualcuNO!",
+  "16.0": "Stavolta è un'avventura\nin cui devi risolvere enigMI!",
+  "18.0": "Non pensare che vada liscia\ncome le sfide di priMA!",
+  "20.0": "E allora {s:c}datti da faRE!{w:2d}"
+ },
+ "letter_04_02.lbs": {
+  "2.0": "Per la prima sfida,\nquesta bastava e avanZA.",
+  "4.0": "Giusto per scaldarsi, diciaMO."
+ },
+ "letter_04_02_b.lbs": {
+  "1.0": "{s:f}Da qui in poi gli enigmi\nsi fanno sul seRIO!{w:2d}",
+  "3.0": "Ecco la prossima sfiDA!",
+  "8.0": "Uno dei sette misteRI...",
+  "10.0": "La 'sala riunioni deserta':\nscoprine la veriTÀ!",
+  "12.0": "Riuscirai a risolvere\nquesto misteRO?",
+  "14.0": "E allora, buona forTUNA!"
+ },
+ "letter_04_03.lbs": {
+  "2.0": "ComplimenTI!!{w:82}",
+  "4.0": "Hai svelato la verità\nsul primo misteRO!",
+  "6.0": "Gli enigmi si risolvono così:\nusando bene i comanDI."
+ },
+ "letter_04_03_b.lbs": {
+  "1.0": "Allora passiamo subito\nalla prossima sfiDA!",
+  "6.0": "Uno dei sette misteRI...",
+  "8.0": "{s:d}'Periferiche che singhiozzano':\nscopri la veriTÀ!",
+  "10.0": "Sta diventando sempre più\nun giallo, eh, che ne diCI?",
+  "12.0": "{s:f}Una voce un po' inquietante\nche gira per la fabbriCA...",
+  "13.0": "Saprai scoprire la veriTÀ?",
+  "14.0": "E allora, in bocca al LUPO."
+ },
+ "letter_04_04.lbs": {
+  "2.0": "Non è posSIBILE!\nNon doveva andare coSÌ!",
+  "4.0": "{s:e}Superata pure questa sfida...\nnon me l'aspettavo proPRIO...{w:97}",
+  "6.0": "{s:c}Ma il prossimo enigma\nè ancora più tosTO!"
+ },
+ "letter_04_04_b.lbs": {
+  "0.0": "Ed ecco l'ultima sfida\ndel Caposezione DetectiVE!!",
+  "5.0": "Uno dei sette misteRI...",
+  "7.0": "{s:c}'Ne manca una...':\nscoprine la veriTÀ!",
+  "9.0": "Pian piano i misteri si svelano\nfino al colpo di scena finaLE!!",
+  "11.0": "{s:f}Ma riuscirai a stare\ndietro alla stoRIA?",
+  "12.0": "E allora, buona sfiDA!"
+ },
+ "letter_05_01.lbs": {
+  "3.0": "{s:f}Scusa l'atteSA!{w:2d}",
+  "5.0": "Ho deciso con quale gioco\nti sfiderò, ecCO!",
+  "7.0": "Il prossimo gioco è...\n{s:c}『Gun Duel』, ecCO!",
+  "9.0": "Il nuovo sparatutto\nfirmato TOMATO, eccoLO!",
+  "10.0": "È tornata la calda estate\ndegli sparatutto, insomMA.",
+  "12.0": "E la prima sfida è...\nquesTA!",
+  "17.0": "Prendi 2 Gun Unit, poi cambia\narma col pulsante B...",
+  "19.0": "e poi abbatti un nemiCO!!",
+  "20.0": "Va bene in uno o in due:\nscegli tu, è uguaLE.",
+  "22.0": "Puoi montare fino a 2 armi\ne passare da una all'altra...",
+  "24.0": "{s:f}ecco cosa rende speciale\n『Gun Duel』, ecCO!{w:1e}",
+  "26.0": "Impara come vanno le armi\ne pensa a come abbinarLE!",
+  "28.0": "{s:c}E allora, datti da faRE!"
+ },
+ "letter_05_02.lbs": {
+  "2.0": "Hai capito come si fa\na cambiare arMA?",
+  "3.0": "Cambia arma al volo,\na seconda della situazioNE."
+ },
+ "letter_05_02_b.lbs": {
+  "1.0": "E ora comincia la sfida vera\ndi 『Gun Duel』, ecCO.",
+  "2.0": "Per la prossima devi studiare\nbene i nemici, o non ce la faI.",
+  "4.0": "E allora...\nla prossima sfida è quesTA!",
+  "8.0": "Abbatti l'aereo spia\nprima che ti scapPI!",
+  "9.0": "Va bene in uno o in due:\nscegli tu, è uguaLE.",
+  "11.0": "Se si chiama spia,\nqualcosa starà spiando, NO?",
+  "13.0": "{s:f}Cosa spii, però,\nio mica lo SO!{w:1e}",
+  "15.0": "È parecchio coriaceo,\nquindi occhio che non scapPI.",
+  "17.0": "{s:c}E allora, forZA!"
+ },
+ "letter_05_03.lbs": {
+  "2.0": "{s:10}Ehi, ehi...?\nLa sfida è già finiTA?"
+ },
+ "letter_05_03_b.lbs": {
+  "0.0": "La prossima sfida è...\nquesta... anzi, quella......",
+  "2.0": "Uffa, va bene questa e basTA.",
+  "3.0": "È uno sparatutto: spacca tutto\ne sfogati, e amen coSÌ.",
+  "5.0": "La prossima sfida è quesTA!!",
+  "9.0": "Prendi il sistema G, fondi\nle navi e abbatti 20 nemiCI!",
+  "10.0": "Questa sfida si supera\nsolo giocando in DUE.",
+  "12.0": "Con la fusione la potenza\nva alle stelle, guarDA.",
+  "13.0": "Però chi prende l'oggetto\nguida la nave principaLE.",
+  "15.0": "{s:d}Non litigate per prendervi\nil sistema G! VietatisSIMO!",
+  "17.0": "Occhio, mi raccoMANDO."
+ },
+ "letter_05_04.lbs": {
+  "2.0": "{s:f}Com'è andata la fuSIONE!?{w:2d}",
+  "4.0": "{s:d}Forte, VERO!?{w:1e}\nChe sballo, eh? Una bomBA!",
+  "6.0": "Ora che sei di buon umore,\npassiamo all'ultima sfiDA!"
+ },
+ "letter_05_04_b.lbs": {
+  "2.0": "Stavolta è sempliCE!\nSupera la Colonia 2!!",
+  "3.0": "Va bene in uno o in due:\nscegli tu, è uguaLE.",
+  "5.0": "{s:f}Il boss gigante e la marea\ndi colpi ti stenderanNO!{w:1e}",
+  "6.0": "Che faccia farai, eh?\nArinoh vuole proprio vederLA!",
+  "8.0": "{s:c}Non si batte facilmenTE!\nRiuscirai a superarLA?"
+ },
+ "letter_05_04_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}",
+  "10.0": "E allora... ecco l'ultima sfida\ndi 『Gun Duel』, avanTI!"
+ },
+ "letter_06_01.lbs": {
+  "3.0": "Allora! Il prossimo gioco\nda affrontare è quesTO...",
+  "5.0": "vorrei{w:f} dire. Ma ecCO...\nè un po' imbarazzanTE...{w:14}",
+  "7.0": "Mi sono scordato di inventare\nuna sfida nuoVA.",
+  "8.0": ".................\n..................",
+  "9.0": ".................\n..................",
+  "10.0": "Sì, sì, lo SO.\nSo già cosa vuoi diRE.",
+  "11.0": "Però......{w:1e}",
+  "13.0": "{s:d}Se non c'è, non c'È!\nInutile chiedere la luNA!!",
+  "14.0": "{m:2,9,1}'Niente sfida? Evvai!'{w:3c}\n{m:2,a,1}{s:d}Prendila così, in positiVO!",
+  "16.0": "Tanto una sfida nuova\nte la porto preSTO...",
+  "17.0": "e poi, anche se le sfide\ndei vecchi giochi sono finiTE...",
+  "18.0": "non vuol mica dire\nche sia finito tutTO...",
+  "20.0": "{s:f}Una pausa per te: un pensiero\ndi Arinoh, con clasSE!{w:2d}",
+  "22.0": "Già. Un pensiero di clasSE.\nFacciamo finta così, daI."
+ },
+ "letter_07_01.lbs": {
+  "3.0": "Ho scelto il nuovo gioco\nper la sfiDA.",
+  "5.0": "Stavolta ti tocca\n『Triotos』, ecCO.",
+  "6.0": "È la prima sfida\nsu una console portatiLE.",
+  "8.0": "{s:f}Sarà piccola, ma dentro\nè enorME!",
+  "9.0": "Non pensare di superarla\ntanto facilmenTE!",
+  "11.0": "La prima sfida è quesTA!",
+  "16.0": "Allinea 3 o più blocchi\nuguali e falli spariRE!",
+  "18.0": "In qualunque modalità giochi,\nla sfida vale lo stesSO.",
+  "20.0": "Far sparire i blocchi è la base\ndi 『Triotos』, ecCO.",
+  "21.0": "Se non impari le regole,\nanche le prossime sfiDE...",
+  "23.0": "{s:f}non le supererai\nmai e poi MAI!"
+ },
+ "letter_07_02.lbs": {
+  "2.0": "Ah, aspetta un attimo, eh.\nSto giocando a Triotos, oRA.",
+  "4.0": "Sono a un punto buoNO!\nA un punto buonissiMO!",
+  "5.0": "Non parlarmi, daI!\nMi fai sbagliaRE!",
+  "7.0": "Ti ho detto di NO!\nAh{w:1e} {s:10}aaah... NO......{w:2d}",
+  "9.0": "Per colpa tua ho sbagliaTO.\nUffa{w:14}... è tutta colpa TUA.{w:14}",
+  "11.0": "{s:d}Assumiti le tue responsabilità\ne affronta quesTA!{w:1e}"
+ },
+ "letter_07_02_b.lbs": {
+  "2.0": "Fai uscire un blocco multi\ne mettilo su un altro blocCO!",
+  "3.0": "In qualunque modalità giochi,\nla sfida vale lo stesSO.",
+  "4.0": "Se fai sparire 6 o più blocchi\ntutti in una volTA...",
+  "6.0": "nel NEXT compare\nun blocco multi, ecCO!",
+  "7.0": "È più difficile di quel che\nsembra. Ce la farai, TU?",
+  "9.0": "Io ho da fare, quindi\nnel frattempo pensaci TU."
+ },
+ "letter_07_02_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}",
+  "9.0": "Però, visto che tu\nhai gettato la spugNA...",
+  "11.0": "ho sbagliato a 『Triotos』.\nUffa, è tutta colpa TUA.",
+  "13.0": "Assumiti le tue responsabilità\ne affronta quesTA!"
+ },
+ "letter_07_03.lbs": {
+  "2.0": "Hai fatto progressi\na Triotos? Di' la veriTÀ.",
+  "3.0": "Le tecniche di Triotos\nle sai usare a dovere, TU?"
+ },
+ "letter_07_03_b.lbs": {
+  "0.0": "La sfida di stavolTA...",
+  "1.0": "Una tecnica così importante\nla sai usare per beNE...",
+  "3.0": "{s:f}Voglio proprio metterti\nalla proVA!{w:2d}",
+  "7.0": "Fammi vedere\nuna Line Spark, oRA!!",
+  "8.0": "In qualunque modalità giochi,\nla sfida vale lo stesSO.",
+  "10.0": "Questa è pazzeSCA.\nUna mossa che ribalta tutTO!",
+  "12.0": "Se metti in orizzontale blocchi\ncon lo stesso simboLO...",
+  "13.0": "i blocchi già posati\ncon quel simbolo, ecCO...",
+  "14.0": "{m:2,3,0}{s:d}ZGADAN!{w:65} si allineano\n{m:2,4,0}{s:d}e SBRAAANG!!{w:79} spariscoNO!",
+  "15.0": "In realtà c'è un trucchetto\nper farla, peRÒ...",
+  "17.0": "e non te lo diRÒ!!",
+  "18.0": "Queste cose scoprile da TE!"
+ },
+ "letter_07_03_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}",
+  "10.0": "A proposito... hai fatto\nprogressi a Triotos, TU?",
+  "11.0": "Le tecniche di Triotos\nle sai usare a dovere, TU?",
+  "12.0": "Ah... è perché non le sai usare\nche hai gettato la spugNA."
+ },
+ "letter_07_04_b.lbs": {
+  "1.0": "Allora! Eccoci all'ultima\nsfida di 『Triotos』, ecCO!",
+  "3.0": "『Triotos』 ha un sacco\ndi modalità diverSE.",
+  "5.0": "Stavolta si sfida la CPU,\nnella modalità apposiTA!",
+  "9.0": "Supera il LEVEL 03 in\nmodalità 『VS. RIVAL』, avanTI!",
+  "10.0": "Se giochi in un'altra modalità,\nla sfida non vaLE.",
+  "12.0": "Con un avversario arrivano\ndispetti: blocchi stramBI!",
+  "14.0": "{s:c}Riuscirai a giocare a 『Triotos』\ncon tutti questi dispetTI?"
+ },
+ "letter_08_01.lbs": {
+  "3.0": "{s:f}La prossima sfida...\nvuoi sentirLA? Vuoi sentirLA?{w:3c}",
+  "5.0": "La prossima sfida riguarda\n『Guadia Quest Saga』, SÌ!",
+  "6.0": "Il terzo capitolo di quel\nfamosissimo gioco di ruoLO!",
+  "8.0": "Con tutti i rinvii che ha avuto,\nla sfida preparata da ME...",
+  "10.0": "{s:d}ho temuto che andasse tutta\nsprecata! Che strizZA!{w:1e}",
+  "11.0": "Finalmente è il momento:\nti lancio la mia sfiDA!",
+  "15.0": "Va' alla Città del CrepuscoLO!",
+  "17.0": "Dove si trova...\ne come ci si arriVA...",
+  "19.0": "Lo scoprirai raccogliendo\ninformazioni dentro il gioCO.",
+  "20.0": "Se pensavi che ti avrei\nspiegato tutto quanTO...",
+  "22.0": "{s:d}ti sbagli di grosSO!!{w:1e}"
+ },
+ "letter_08_02.lbs": {
+  "2.0": "Ma guarda guarda...\nCe l'hai fatta, a quanto paRE.",
+  "3.0": "Be', almeno questo\nme l'aspettavo da TE.",
+  "5.0": "Ma la prossima volta\nnon sarà così faciLE!"
+ },
+ "letter_08_02_b.lbs": {
+  "2.0": "Fai salire tutto il gruppo\nal livello 5! ForZA!!",
+  "4.0": "Puoi combattere nemici deboli\ne salire di livello pian piaNO...",
+  "5.0": "Puoi affrontare nemici forti\ne salire di livello in un colPO...",
+  "6.0": "Oppure scambiare un Guadia\ncon uno dalle abilità più utiLI...",
+  "8.0": "{s:c}Come farlo, lo decidi TU!\nFai pure come ti paRE!",
+  "9.0": "Su, datti da faRE!"
+ },
+ "letter_08_02_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}",
+  "9.0": "E allora eccoti\nla prossima sfiDA!"
+ },
+ "letter_08_03.lbs": {
+  "2.0": "Coi livelli più alti, ora\npuoi andare più lontaNO, eh?",
+  "4.0": "Approfitta dello slancio\ne passa alla prossima sfiDA!"
+ },
+ "letter_08_03_b.lbs": {
+  "3.0": "In 『Guadia Quest Saga』\nmetti da parte 1000 Mane!{e}Avanti, VAI!",
+  "5.0": "Come accumulare i Mane,\nlo decidi TU!",
+  "7.0": "Intanto che accumuli soldi,\nsu cosa comprare dopo...",
+  "9.0": "{s:c}fatti bene i tuoi conTI!{w:1e}"
+ },
+ "letter_08_03_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}",
+  "10.0": "Ma la prossima, vedi\ndi superarla sul seRIO!"
+ },
+ "letter_08_04.lbs": {
+  "2.0": "{s:10}Accidenti, che velociTÀ...\nPiù veloce del previsTO..."
+ },
+ "letter_08_04_b.lbs": {
+  "1.0": "Siamo già all'ultima sfida\ndi Guadia Quest Saga, eh...{e}Guarda un PO'.",
+  "3.0": "È l'ultima, e così ho fatto\nuna sfida col {s:d}BOTTO, ecCO!",
+  "4.0": "Vedi di darti da faRE!",
+  "5.0": "Ecco la prossima sfiDA!",
+  "10.0": "Al piano 11 della Heaven's\nTower c'è il Maestro Guadia.{e}BattiLO!",
+  "11.0": "Si parte dal piano 14,\nquindi è al quarto piaNO!",
+  "12.0": "Il Maestro Guadia è una specie\ndi rivale, diciaMO.",
+  "14.0": "Un po' come, diciamo...\nio e te.{w:a}.{w:a}.{w:a} NO?!{w:1e}",
+  "16.0": "{s:f}La sfida di un rivale...\nRiuscirai a superarLA?{w:3c}"
+ },
+ "letter_08_04_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}",
+  "9.0": "Ma la prossima volTA..."
+ },
+ "letter_09_01.lbs": {
+  "3.0": "{s:c}Ehilà! Scusate l'atteSA!",
+  "4.0": "Oggi, ragazzi, vi ho portato\nuna sfida tutta nuoVA!",
+  "6.0": "E così, questa volTA...",
+  "7.0": "ho fatto il pimpante, come\nil maestro di ginnastica in TV.",
+  "9.0": "{s:e}Anche se la faccia pimpante\nnon mi è venuta tanto beNE.{w:2d}",
+  "10.0": "Be', su questo sorvoliaMO.",
+  "12.0": "La prossima sfida sarà su\n『Super Demon Returns』!!",
+  "13.0": "La sospirata sfida su un\ngioco per Super GameCon!{e}EccoLA!",
+  "15.0": "E allora, la prima sfida...\nè questa QUA!!",
+  "19.0": "In 『Super Demon Returns』\nprendi l'anima giganTE!",
+  "21.0": "Spacca i blocchi giganti,\nuno via l'altro, senza sosTA!",
+  "22.0": "Così, da dentro uno di loro,\nspunterà l'anima giganTE!",
+  "24.0": "Qual è l'anima gigante,\nlo capirai appena la veDRAI.",
+  "26.0": "{s:f}Già ti vedo, a dire\n'Mamma mia, quant'è grossa!'{e}senza volerLO!{w:3c}",
+  "28.0": "{s:c}Su, impegnati anche col\ngioco nuovo, mi raccomanDO!"
+ },
+ "letter_09_02.lbs": {
+  "2.0": "{s:d}Però! Niente maLE!\nNiente male davveRO!{w:3c}",
+  "4.0": "Hai spaccato il blocco gigante\ne preso l'anima, mi paRE.",
+  "5.0": "Be', bastava rompere i blocchi,\nnon era poi così difficiLE, no?"
+ },
+ "letter_09_02_b.lbs": {
+  "0.0": "Nella prossima sfida, i livelli\ndi questo gioCO...",
+  "2.0": "{s:f}te li farò esplorare\nper bene, in ogni angoLO!!{w:2d}",
+  "7.0": "In 『Super Demon Returns』\nraccogli 5 gemme, forZA!",
+  "9.0": "In ogni livello ci sono\n5 gemme, dei gioielli rosSI.",
+  "10.0": "Se le prendi tutte nel 1-1,\nla sfida è superaTA!",
+  "12.0": "Se invece superi il 1-1\nsenza tutte e 5 le gemME...",
+  "14.0": "{s:c}la sfida è falliTA!\nResetta e ricomincia, eh."
+ },
+ "letter_09_02_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_09_03.lbs": {
+  "2.0": "{s:e}Eeeh-EH!?{w:3c}\nC'è qualcosa che non VA!",
+  "4.0": "Hai già superato la sfida?\nNon è un po' straNO?",
+  "6.0": "{s:e}Non doveva andare\ncosì, accidenTI.{w:2d}"
+ },
+ "letter_09_03_b.lbs": {
+  "1.0": "E ora, la prossima sarà\nun pochino più difficiLE!",
+  "6.0": "In 『Super Demon Returns』\nprendi 100 mele, forZA!",
+  "7.0": "Le mele che prendi, dopo\nun po', ricompaioNO...",
+  "9.0": "{s:f}Ma non vorrai mica superarla\ncon un trucchetto così, veRO?{w:1e}",
+  "10.0": "Tu una cosa simile.{w:a}.{w:a}.{w:a}\n{m:2,5,0}{s:f}non la faresti, veRO?{w:2d}",
+  "12.0": "Be',{w:f} puoi anche farLO.\n{m:2,2,1}{s:c}Dai, impegnaTI!{w:14}"
+ },
+ "letter_09_03_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_09_04.lbs": {
+  "2.0": "Che pazienza, raccogliere\ntutte quelle mele! BraVURA!",
+  "4.0": "{s:f}Mi degno perfino di lodarTI.{w:1e}"
+ },
+ "letter_09_04_b.lbs": {
+  "1.0": "E ora, all'ultima sfida\nprocediamo! Avanti, miEI!!{w:1e}",
+  "3.0": "{s:d}Anche se ci sono solo IO!{w:2d}",
+  "9.0": "{s:c}Gioca a\n『Super Demon Returns』{e}e supera il livello 1-4, forZA!!",
+  "11.0": "Nel 1-4 c'è il boss, ocCHIO!",
+  "13.0": "{s:f}Ce la farai, a battere\nil boss? Vediamo un PO'!{w:1e}",
+  "15.0": "{s:c}È molto più forte che\nin 『Demon Returns』, sappiLO!"
+ },
+ "letter_09_04_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_10_01.lbs": {
+  "3.0": "{s:f}E chi ha detto\nche era finita QUI?{w:1e}",
+  "4.0": "La vera sfida comincia\nproprio adesSO!!",
+  "6.0": "Ho scelto, fra i giochi che\nhai già affrontaTO...",
+  "7.0": "altre sfide ancora,\nche ti stanno aspettanDO!",
+  "9.0": "E allora, partiamo\nsubito con la sfiDA!",
+  "14.0": "Gioca a 『Wizman』 e varca\nla porta del piano 16! VAI!",
+  "16.0": "Te li ricordi bene, i comandi\ndi 『Wizman』, veRO?",
+  "17.0": "Ah, già... Da stavolta,\nanche se mi telefoNI...",
+  "19.0": "{s:d}niente resa, non la concedo!\nSupera la sfida da TE!",
+  "20.0": "Fammi vedere fin dove\nsai arrivaRE!"
+ },
+ "letter_10_02_b.lbs": {
+  "1.0": "La prossima sfida la farai\ncon un altro gioCO!",
+  "2.0": "Il prossimo gioco è\n『Kung Fu Pugno Invincibile』!",
+  "4.0": "E la sfida tanto attesa...\nè proprio queSTA!!",
+  "9.0": "Gioca in '2P VERSUS'\ne vinci la partiTA!!",
+  "11.0": "Il tuo avversario è quello\nseduto proprio accanto a TE...",
+  "14.0": "{s:d}Sono IO!!{w:1e}",
+  "17.0": "Riuscirai a batterME?"
+ },
+ "letter_10_02_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_10_03.lbs": {
+  "2.0": "Eh eh eh...\nCom'è andata contro di ME?",
+  "3.0": "Il me bambino ce l'ha messa\ntutta, ammetTILO!"
+ },
+ "letter_10_03_b.lbs": {
+  "1.0": "Bene, adesso si passa\na 『Gun Duel』 per la sfiDA!",
+  "6.0": "A uno o due giocatori, uguale:\ngioca a 『Gun Duel』 e alloRA...",
+  "8.0": "fai comparire tutti gli SPECIAL\ndella Colonia 1 e prendiLI!",
+  "10.0": "Se ne perdi anche uno solo\ne superi la Colonia 1, alloRA...",
+  "17.0": "in quel momento la sfida\nsarà falliTA!",
+  "18.0": "In quel caso, resetta\ne ricomincia da caPO!"
+ },
+ "letter_10_03_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_10_04_b.lbs": {
+  "1.0": "Finalmente, la prossima è...\nl'ultima sfiDA!",
+  "2.0": "Ricevila con la dovuta\nattenzioNE!",
+  "7.0": "{s:c}In 『Super Demon Returns』\ntotalizza 200.000 punTI!!",
+  "9.0": "Siccome è l'ultima, niente\naiutini come le altre volTE!",
+  "11.0": "{s:f}Credi nelle tue forze,\nnelle riviste e negli amici...{e}e supera la sfiDA!",
+  "13.0": "Su, all'ultima sfida...{w:14}\nmettici tutto e superaLA!"
+ },
+ "letter_10_04_giveup.lbs": {
+  "2.0": "{s:e}Getti la spugNA?{w:14}\nRoba da non creDERE.{w:14}",
+  "4.0": "Ma ti spetta davvero\nla prossima sfiDA...?",
+  "6.0": "Beh, almeno ci hai provato\ncon tutte le tue forZE.",
+  "8.0": "{s:f}Quell'impegno, almeno,\nte lo posso riconosceRE.{w:14}"
+ },
+ "letter_10_05.lbs": {
+  "2.0": "Ce l'hai fatta, eh...\nLasciatelo dire: complimenTI.",
+  "3.0": "Ti ho fatto affrontare\ntanti giochi diversi, finoRA...",
+  "4.0": "Ma qual è, fra tutti,\nil tuo gioco preferiTO?",
+  "6.0": "{s:c}Dai, dimmeLO!{w:3c}",
+  "12.0": ".........!!",
+  "14.0": "Stavo pensando ad altro e non\nho sentito cos'hai detTO.",
+  "16.0": "Ma quello che provi...\nl'ho capito benissiMO!!",
+  "17.0": "Hai messo da parte un sacco\ndi bei ricordi, giusTO?",
+  "19.0": "Se custodirai con cura\nricordi come queSTI...",
+  "21.0": "{s:f}allora ne è valsa la pena,\ndi mandarti le mie sfiDE.{w:14}",
+  "22.0": ".........\n..................",
+  "24.0": "Ahi ahi, ci siamo.\nMi sa che sto per spariRE.",
+  "25.0": "Siccome hai superato le sfide,\ngrazie a TE...",
+  "26.0": "il mio vecchio rancore\nè stato finalmente placaTO!",
+  "32.0": "...Che vuoi?{w:14}\nNon sto mica piangenDO.{w:1e}",
+  "33.0": "Non sto piangendo! Non\npiango perché ci salutiaMO!",
+  "36.0": "Se il vero me, in TV,\nfallisce una sfiDA...",
+  "38.0": "{s:f}il Re Demone dei Videogiochi\nArinoh risorgerà ogni volTA!",
+  "40.0": "Aspetta quel giorno\ncon impazienZA!",
+  "42.0": "{s:c}E allora, un giorno......{w:1e}\nci si rivede da qualche parTE!{w:2d}"
+ },
+ "letter_11_01.lbs": {
+  "3.0": "'E tu che ci fai di nuovo qui!?'\n...direte voi, lo so beNE.{w:14}",
+  "5.0": "{s:10}Ehm, ecco, c'è stato\nun piccolo disguiDO.{w:14}",
+  "6.0": "Non ti ho dato la sfida\nche tenevo in serBO......{w:14}",
+  "7.0": "Era il premio per chi\nsupera tutte le sfide, peRÒ...{w:14}",
+  "8.0": "Me ne sono completameeente\ndimenticaTO.{w:1e}",
+  "9.0": "Davvero, chiedo scuSA.\n{m:2,6,0}{s:e}Sono molto pentiTO.{w:5a}",
+  "11.0": "Se ti andasse... no, no, NO!\nSolo se ti va davvero, peRÒ...",
+  "13.0": "potresti fare un'ultima\nsfida per me, per piaceRE?",
+  "14.0": ".................\n.................{w:3c}",
+  "16.0": "{s:d}Tanto di dirmi NO\nnon te lo permetTO!!{w:1e}",
+  "21.0": "Vedi la scritta END\nin tutti i gioCHI!",
+  "23.0": "I giochi in vendita al negozio\nnon contaNO.",
+  "24.0": "Devi vedere la scritta END\ndei giochi che hai in cameRA.",
+  "25.0": "Se pensavi che un gioco\nfinisse senza il finaLE...",
+  "28.0": "{s:d}ti sbagli di grosSO!!{w:2d}",
+  "31.0": "Solo quando vedi il finale,\nle mie sfiDE...",
+  "32.0": "contano come tutte superaTE!",
+  "33.0": "Siccome non è chiarissimo,\nte lo spiego per bene, ecCO...",
+  "34.0": "In 『Triotos』 basta superare\nil VS. RIVAL, e alloRA...",
+  "35.0": "vedrai finalmente il finaLE.",
+  "36.0": "In 『Il Caposezione Detective』,\nalla fine esce il kanji di 'FINE'.",
+  "37.0": "In 『Wizman』, finire il gioco\nsenza battere il boss finaLE...",
+  "39.0": "{s:d}non ci penserai mica, veRO!!{w:1e}",
+  "41.0": "{s:f}Ringrazia Arinoh, che te lo\nspiega con tanta gentilezZA!",
+  "43.0": "Se ti dimentichi\nin cosa consiste la sfiDA...",
+  "44.0": "telefonami pure.\nTe la faccio ricordare subiTO!",
+  "46.0": "{s:c}Ma stavolta, di arrenderti\nnon se ne parla proprio, NO!",
+  "47.0": "La severità di Arinoh\nstavolta è a un altro livelLO!!",
+  "49.0": "{s:f}Fammi vedere fin dove\nsai arrivare... avanti, a ME!"
+ },
+ "letter_11_02.lbs": {
+  "2.0": "{s:d}Nooo, non ci creDO!{w:5a}\nHai superato davvero tutTO?",
+  "4.0": "Tu... sei un fenomeno, eh.\nMi sono pure commosSO!",
+  "6.0": "{s:c}Sfida superata, complimenTI!\nHai lottato tanto, fin QUI!",
+  "8.0": "E questa è davvero\nl'ultimissima cosa, peRÒ...",
+  "10.0": "{s:f}se ti va, continua a giocare\ncon tutti questi giochi, eh!",
+  "12.0": "Che tu abbia fatto sul serio\ncon un gioco come quesTO...",
+  "19.0": "{s:c}mi fa davvero piacere!\nGrazie di cuoRE!!",
+  "20.0": "Che fatica, eh? Riposati, ORA!\nAlla prossiMA!"
+ },
+ "letter_11_03.lbs": {
+  "2.0": "Ma come fai a scordarti subito\nla sfida che ti ho daTO?",
+  "3.0": "Perché non te la scordi più...",
+  "5.0": "sturati bene gli occhi\ne guarda attentamenTE!!",
+  "10.0": "Vedi la scritta END\nin tutti i gioCHI!",
+  "12.0": "I giochi in vendita al negozio\nnon contaNO.",
+  "13.0": "Devi vedere la scritta END\ndei giochi che hai in cameRA.",
+  "14.0": "Siccome non è chiarissimo,\nte lo spiego per bene, ecCO...",
+  "15.0": "In 『Triotos』 basta superare\nil VS. RIVAL, e alloRA...",
+  "16.0": "vedrai finalmente il finaLE.",
+  "17.0": "In 『Il Caposezione Detective』,\nalla fine esce il kanji di 'FINE'.",
+  "18.0": "In 『Wizman』, finire il gioco\nsenza battere il boss finaLE...",
+  "20.0": "{s:d}non ci penserai mica, veRO!!{w:1e}",
+  "22.0": "{s:f}Ringrazia Arinoh, che te lo\nspiega con tanta gentilezZA!",
+  "24.0": "Se ti dimentichi\nin cosa consiste la sfiDA...",
+  "25.0": "telefonami pure.\nTe la faccio ricordare subiTO!",
+  "27.0": "Ma stavolta, di arrenderti\nnon se ne parla proprio, NO!",
+  "28.0": "La severità di Arinoh\nstavolta è a un altro livelLO!!",
+  "30.0": "{s:d}Fammi vedere fin dove\nsai arrivare... avanti, a ME!"
+ }
+}

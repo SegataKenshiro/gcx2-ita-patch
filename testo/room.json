@@ -1,0 +1,3001 @@
+{
+ "2Pplay_01.lbs": {
+  "4.0": "Vuoi sfidarmi a due giocatori\nin 『Kung Fu』?",
+  "6.0.0": "Sfidiamoci!",
+  "6.0.1": "In singolo...",
+  "11.0": "Grande!\nGiochiamo insieme!",
+  "12.0": "Ti faccio vedere i sorci verdi!\nPreparati!!",
+  "19.0": "Ah, va bene...\nAllora gioca per conto tuo."
+ },
+ "2Pplay_02.lbs": {
+  "3.0": "Vuoi sfidarmi a due giocatori\nin 『Kung Fu』?",
+  "5.0.0": "Sfidiamoci!",
+  "5.0.1": "In singolo...",
+  "10.0": "Grande!\nGiochiamo insieme!",
+  "11.0": "Ti faccio vedere i sorci verdi!\nPreparati!!",
+  "18.0": "Ah, va bene...\nAllora gioca per conto tuo."
+ },
+ "2Pplay_05.lbs": {
+  "3.0": "Vuoi giocare a Gun Duel\nin coppia con me?",
+  "5.0.0": "Giochiamo!",
+  "5.0.1": "In singolo...",
+  "10.0": "Grande!\nGiochiamo insieme!",
+  "11.0": "Guarda e impara! Farò fuori\nanche i nemici tuoi!",
+  "18.0": "Ah, va bene...\nAllora gioca per conto tuo."
+ },
+ "2Pplay_07.lbs": {
+  "3.0": "Vuoi sfidarmi a due giocatori\nin 『Triotos』?",
+  "5.0.0": "Sfidiamoci!",
+  "5.0.1": "In singolo...",
+  "10.0": "Grande!\nGiochiamo insieme!",
+  "11.0": "Ti avverto, eh...\nIo sono fortissimo!!",
+  "18.0": "Ah, va bene...\nAllora gioca per conto tuo."
+ },
+ "2Pplay_07_a.lbs": {
+  "4.0": "Scambiamo roba di Guadia?\nMa l'abbiamo appena fatto!",
+  "6.0": "Per ora lascia stare.{w:1e}\nRiparliamone più avanti."
+ },
+ "2Pplay_07_b.lbs": {
+  "4.0": "Scambiamo roba di Guadia?\nGrande! Dammi roba buona!",
+  "7.0": "Che ne dici di questo?"
+ },
+ "2Pplay_08_a.lbs": {
+  "3.0": "Scambiamo roba di Guadia?\nMa l'abbiamo appena fatto!",
+  "5.0": "Per ora lascia stare.{w:1e}\nRiparliamone più avanti."
+ },
+ "2Pplay_08_b.lbs": {
+  "3.0": "Ah, è così, eh? E allora io\ncosa metto sul piatto?",
+  "6.0": "Che ne dici di questo?"
+ },
+ "2Pplay_shop_05.lbs": {
+  "3.0": "Vuoi sfidarmi a due giocatori\nin 『Triotos DX』?",
+  "5.0.0": "Giochiamo!",
+  "5.0.1": "In singolo...",
+  "10.0": "Grande!\nSfidiamoci!!",
+  "11.0": "Mi spiace per te, ma io...\nsono un mostro!",
+  "12.0": "Se perdi contro di me,\nniente lacrime, eh!!",
+  "19.0": "Ah, va bene...\nAllora gioca per conto tuo."
+ },
+ "Sdn_Evt_room_01.lbs": {
+  "5.0": "Eh?{w:14} {m:1,8,0}Che strano...\n{w:f}Non si accende!",
+  "7.0": "In questi casi basta soffiare\nsui contatti della cassetta!",
+  "8.0": "Dai, fallo tu.",
+  "9.0.0": "Soffio!",
+  "9.0.1": "Colpo alla console!",
+  "15.0": "Ok, dovrebbe andare.\nProviamo ad accendere!",
+  "24.0": "{s:20}Ma che fai?!\nVuoi sfasciare la console?!",
+  "26.0": "Basta, lascia!\nCi soffio io!"
+ },
+ "Sdn_Evt_room_02.lbs": {
+  "3.0": "Ehi, tu! Fino a quando\nvuoi stare lì a giocare?!{e}Adesso basta, eh!",
+  "6.0": "Ho capito!\nSto per smettere!",
+  "11.0": "Che barba la mamma...\nProprio sul più bello.",
+  "12.0": "Dai...{w:f} giochiamo, su!"
+ },
+ "Sdn_Evt_room_03.lbs": {
+  "5.0": "Eh?{w:14} {m:1,8,0}Che strano...\n{w:f}Non si accende!",
+  "7.0": "In questi casi.{w:a}.{w:a}.{w:14}",
+  "9.0": "{s:20}Tiè!{w:1e}",
+  "10.0": "Ogni tanto va presa a botte,\nsennò fa la lavativa."
+ },
+ "Sdn_Evt_room_04.lbs": {
+  "4.0": "Evento di accensione\ndialogo n. 4"
+ },
+ "Sdn_Evt_shop_04.lbs": {
+  "4.0": "Evento di accensione\ndialogo negozio n. 4"
+ },
+ "Sdn_Evt_room_05.lbs": {
+  "4.0": "Evento di accensione\ndialogo n. 5"
+ },
+ "Sdn_Evt_shop_05.lbs": {
+  "4.0": "Evento di accensione\ndialogo negozio n. 5"
+ },
+ "Sdn_Evt_room_06.lbs": {
+  "4.0": "Evento di accensione\ndialogo n. 6"
+ },
+ "Sdn_Evt_shop_06.lbs": {
+  "4.0": "Evento di accensione\ndialogo negozio n. 6"
+ },
+ "Sdn_Evt_shop_01.lbs": {
+  "5.0": "Eh? Che strano.\nNon si accende.",
+  "8.0": "Capo! Ehi, capo!\nNon si accende!",
+  "11.0": "Davvero?",
+  "12.0": "Ah... la spina era staccata.\nScusate, scusate."
+ },
+ "Sdn_Evt_shop_02.lbs": {
+  "3.0": "Ehi, voi! Non state tenendo\nil gioco un po' troppo?",
+  "4.0": "Lasciate giocare\nanche gli altri clienti.",
+  "7.0": "Ma in questo negozio.{w:a}.{w:a}.{w:a}\n{m:1,8,0}ci siamo solo noi."
+ },
+ "Sdn_Evt_shop_03.lbs": {
+  "5.0": "Che strano.\nIl gioco non parte...",
+  "8.0": "Capo! Ehi, capo!\nMa è rotto, questo?",
+  "11.0": "Non dire a voce alta\nche è rotto!!",
+  "12.0": "L'ho solo spento\nper risparmiare corrente!",
+  "13.0": "Ecco, vedi...\nI clienti se ne sono andati..."
+ },
+ "TTalk_01_01.lbs": {
+  "3.0": "Il gioco si chiama 『Wizman』\ne il protagonista Wizun...",
+  "5.0": "Qualcosa non mi torna.\nCi sarà sotto un segreto?",
+  "6.0": "Gli manca la 'ma'...\nÈ un Wizman 'ma-ncato'?",
+  "8.0": "Ma-ncato!\nAhahah, ma che dico!",
+  "13.0": "Non fa poi così ridere."
+ },
+ "TTalk_01_02.lbs": {
+  "3.0": "Il corpo verde di Wizun,\ndi cosa sarà fatto?",
+  "5.0": "Sarà mollo?\nSarà duro?",
+  "6.0": "Sarà freddino?\nSarà calduccio?",
+  "8.0": "Tu che ne pensi?",
+  "9.0.0": "Fresco al tatto...",
+  "9.0.1": "Bello caldo...",
+  "17.0": "{s:20}Non ripetere quello che dico\nin italiano da manuale!{w:1e}",
+  "19.0": "Ma che è?!\nMi prendi in giro?!{w:2d}"
+ },
+ "TTalk_01_03.lbs": {
+  "3.0": "Al titolo di 『Wizman』, se premi\nun tasto e poi aspetti un po'...",
+  "4.0": "parte la dimostrazione, no?",
+  "6.0": "Secondo te cos'è?",
+  "7.0.0": "Spiega le regole!",
+  "7.0.1": "Scherzo dei creatori",
+  "13.0": "Proprio come dici tu.",
+  "20.0": "{s:20}Mica l'hanno fatta per scherzo.",
+  "23.0": "Quella spiega\nle regole del gioco.",
+  "24.0": "Bacchetta rossa: nemici blu...\nBacchetta blu: nemici rossi...",
+  "26.0": "E i nemici neri, allora...?",
+  "28.0": "Il bello è che la risposta\nnon te la danno su un piatto!"
+ },
+ "TTalk_01_04.lbs": {
+  "3.0": "Niente da fare... La bacchetta\nmagica proprio non la prendo!{w:1e}",
+  "5.0": "Ogni livello ha le sue regole,\nnon me le ricordo tutte!",
+  "7.0": "Me le scrivo su un foglietto?\nO telefono a qualcuno?"
+ },
+ "TTalk_01_05.lbs": {
+  "3.0": "Pare che 『Wizman』 all'inizio\nfosse un gioco da sala giochi.",
+  "4.0": "Il ragazzo qui vicino dice\nche ci giocava sempre là.",
+  "5.0": "Ma qui a casa ci giochi quanto\nti pare, e senza 100 yen...",
+  "7.0": "{s:1f}Il GameCon è una macchina\npazzesca. Una rivoluzione!!"
+ },
+ "TTalk_01_07.lbs": {
+  "3.0": "Pare che 『Wizman』 all'inizio\nfosse un gioco da sala giochi.",
+  "4.0": "Il ragazzo qui vicino dice\nche ci giocava sempre là.",
+  "5.0": "Ma qui a casa ci giochi quanto\nti pare, e senza 100 yen...",
+  "7.0": "Il GameCon è una macchina\npazzesca. Una rivoluzione!!"
+ },
+ "TTalk_01_06.lbs": {
+  "3.0": "Pare che in 『Wizman』 ci sia\nil pomodoro 1UP...",
+  "5.0": "Perché proprio un pomodoro?\nPerché in inglese fa TOMATO?",
+  "7.0": "Che idea banale!\nIo avrei scelto tutt'altro.",
+  "13.0": "Eh?\nCosa avrei scelto...?",
+  "15.0": "Beh, ehm...{w:14}\ncioè... ecco...{w:14}",
+  "16.0": "Pomo.{w:a}.{w:a}.{w:a} {m:1,8,0}Pomodorino?{w:2d}"
+ },
+ "TTalk_01_08.lbs": {
+  "2.0": "Se chiamo il mio amico,\nlui risponde a tutto.",
+  "4.0": "Mica male, eh?",
+  "6.0": "Mi dà sempre una mano.",
+  "8.0": "E tu, nella tua epoca,\navevi un sacco di amici?",
+  "9.0.0": "Un milione!",
+  "9.0.1": "Non tanti...",
+  "15.0": "Un milione di amici?!\nMa quanti sono?!{s:20}{w:1e}",
+  "17.0": "Già verso i 999.900\nnon ricordi più chi è chi!",
+  "24.0": "Ah......\nNon dovevo chiederlo...?",
+  "25.0": "Ehm...{w:1e} {m:1,b,0}scusami, eh......{w:3c}"
+ },
+ "TTalk_02_01.lbs": {
+  "2.0": "L'ENTER-M2000 è un sistema\nda veri intenditori.",
+  "4.0": "In classe ce l'hanno quelli\nun po' strambi.",
+  "5.0": "Non avendo il GameCon,\ncon gli altri non legano.",
+  "6.0": "Però quando si ritrovano\nfra chi ha l'ENTER-M2000...",
+  "8.0": "parlano di videogiochi\ne si divertono un mondo."
+ },
+ "TTalk_02_02.lbs": {
+  "2.0": "Il kung fu.{w:a}.{w:a}.{w:a}.{w:a}.{w:a}.{w:a}\n{m:1,8,0}è cinese, giusto?{w:1e}"
+ },
+ "TTalk_02_03.lbs": {
+  "3.0": "Sai che di 『Kung Fu』 esiste\nanche la versione GameCon?",
+  "4.0": "Ha avuto un gran successo,\npare che abbia venduto tanto.",
+  "5.0": "Ma per il creatore americano\nla versione ENTER-M2000...",
+  "7.0": "è la vera conversione\ndel 『Kung Fu』 originale."
+ },
+ "TTalk_02_04.lbs": {
+  "2.0": "Dicono che il Giappone\ndi 『Kung Fu』 sia strano...",
+  "4.0": "ma anche noi sull'America\nabbiamo idee sbagliate, no?",
+  "6.0": "Tanto per dire, non bevono\ntutte quelle bibite gassate...",
+  "7.0": "e di tipi tutti muscoli\nnon ce ne sono così tanti...",
+  "9.0": "e di feste in casa non\nne faranno poi così tante.",
+  "12.0": "Guarda che le feste in casa\nle fanno eccome!!",
+  "16.0": "Ah, quelle le fanno davvero."
+ },
+ "TTalk_02_05.lbs": {
+  "3.0": "Tu lo usi il blocco note?{w:1e}",
+  "5.0": "Sai da dove viene,\nquel blocco note?",
+  "7.0": "In realtà è il blocchetto\ndel Wakuwaku Boy.",
+  "8.0": "Il gestore del Wakuwaku Boy\nè gentilissimo coi ragazzi...",
+  "10.0": "ci fa provare i giochi\ne ci regala dei gadget.",
+  "11.0": "È proprio un tipo a posto.\nDopo facciamoci un salto!"
+ },
+ "TTalk_02_06.lbs": {
+  "3.0": "Se nelle sfide ho il pad 1,\nvinco io di sicuro."
+ },
+ "TTalk_02_07.lbs": {
+  "3.0": "Chiacchiere durante la sfida\na Kung Fu, n. 7."
+ },
+ "TTalk_03_07.lbs": {
+  "3.0": "Chiacchiere durante la sfida\na Demon Returns, n. 7."
+ },
+ "TTalk_02_08.lbs": {
+  "3.0": "Chiacchiere durante la sfida\na Kung Fu, n. 8."
+ },
+ "TTalk_03_08.lbs": {
+  "3.0": "Chiacchiere durante la sfida\na Demon Returns, n. 8."
+ },
+ "TTalk_03_01.lbs": {
+  "3.0": "Ma perché a Demon\npiacciono tanto le mele?",
+  "4.0": "Non mi sembrano proprio\nroba da demoni.",
+  "6.0": "Me lo vedo più a sbranare...\nboh, carne cruda, tipo.",
+  "7.0": "E a sgranocchiarsi\npure le ossa, crunch crunch."
+ },
+ "TTalk_03_02.lbs": {
+  "3.0": "Quando rompi i blocchi\nescono delle anime, no?",
+  "5.0": "Siccome Demon è un demone,\npensavo che se le mangiasse.",
+  "7.0": "E invece, a quanto pare,\nlui le libera.",
+  "9.0": "Che confusione!",
+  "10.0": "Con quell'aspetto, Demon vive\nsempre frainteso, poveretto.",
+  "12.0": "Gli resta solo da salvare un\ncagnolino sotto la pioggia!"
+ },
+ "TTalk_03_03.lbs": {
+  "3.0": "Il fumetto di Demon Returns...\nTu non lo conosci di sicuro.",
+  "5.0": "È famosissimo.\nPerò...",
+  "7.0": "il fumetto non c'entra\nniente col gioco!",
+  "9.0": "All'inizio la storia\nera piuttosto seria...",
+  "10.0": "ma Demon e i nemici\nfanno solo gli scemi...",
+  "12.0": "ed è diventato un fumetto\ncomico da quattro soldi.",
+  "13.0": "Il protagonista è Demon,\nma lo chiamano 'Returns'."
+ },
+ "TTalk_03_04.lbs": {
+  "3.0": "Se chiamo il mio amico,\nlui risponde a tutto.",
+  "5.0": "Mica male, eh?",
+  "7.0": "Mi dà sempre una mano.",
+  "9.0": "E tu, nella tua epoca,\navevi un sacco di amici?",
+  "10.0.0": "Un milione!",
+  "10.0.1": "Non tanti...",
+  "15.0": "Un milione di amici?!\n{m:1,15,0}{s:20}Ma quanti sono?!{w:1e}",
+  "17.0": "Già verso i 999.900\nnon ricordi più chi è chi!",
+  "24.0": "Ah......\nNon dovevo chiederlo...?",
+  "25.0": "Ehm...{w:1e} {m:1,b,0}scusami, eh......{w:3c}"
+ },
+ "TTalk_03_05.lbs": {
+  "3.0": "『Demon Returns』 è un gioco\nd'azione a salti, no?",
+  "4.0": "Fai un bel salto e poi...\nnon c'è il pavimento!",
+  "6.0": "Che delusione, ogni volta.\nTi spezza il cuore."
+ },
+ "TTalk_03_06.lbs": {
+  "3.0": "Ho appena capito\nuna cosa pazzesca...",
+  "4.0": "In 『Demon Returns』 all'eroe\nrapiscono la principessa...",
+  "6.0": "e lo trasformano in demone.",
+  "7.0": "Ma proprio da demone\npuò andare a salvarla!",
+  "9.0": "Non è stato un errore\ndel cattivo, questo?"
+ },
+ "TTalk_04_01.lbs": {
+  "3.0": "Le avventure come\n『Il Caposezione Detective』...",
+  "5.0": "pare che all'inizio andassero\nforte sui computer.",
+  "6.0": "Ecco perché mi sembravano\nun po' da grandi.",
+  "7.0": "Il Caposezione Detective,\nper i giocatori del GameCon...",
+  "9.0": "l'hanno fatto apposta con\nqualche tocco comico in più."
+ },
+ "TTalk_04_02.lbs": {
+  "3.0": "La Irohanido, che ha fatto\n『Il Caposezione Detective』...",
+  "4.0": "ha un nome strano, ma dicono\nche abbia un suo perché.",
+  "6.0": "Era una vecchia ditta\nche faceva carte da gioco.",
+  "7.0": "Pare che a inventare giochi\nsiano dei veri assi.",
+  "8.0": "Il motto del presidente è:\n'A baseball, si vince all'ultimo'.",
+  "10.0": "Cioè non molla mai e punta\nsempre alla rimonta.",
+  "11.0": ".{w:a}.{w:a}.{w:a}{m:1,15,0}E usalo, un paragone\ncon le carte!"
+ },
+ "TTalk_04_03.lbs": {
+  "3.0": "Il caposezione Arino porta\nsempre la tuta da lavoro.",
+  "5.0": "Eh... come hai detto?\nAnche io da grande in tuta?",
+  "7.0": "Ma no, dai!\nCi sarà qualcosa di meglio.",
+  "9.0": "Tipo il papillon."
+ },
+ "TTalk_04_04.lbs": {
+  "3.0": "Eh, cosa?\nScusa, non stavo ascoltando."
+ },
+ "TTalk_04_05.lbs": {
+  "3.0": "Ehi... la merenda che tenevo\nda parte l'hai mangiata tu?",
+  "9.0": "{s:20}Lo so, sai!\nHo le prove!",
+  "10.0": "Me lo dice il fiuto\nda detective...",
+  "12.0": "che mi sono fatto giocando a\n『Il Caposezione Detective』!",
+  "13.0": "Mentre non c'ero...",
+  "14.0": "in questa stanza\nc'eri solo tu!!",
+  "15.0": "Allora?!\n{m:1,15,0}{s:20}Ecco la prova schiacciante!",
+  "18.0": "Ah, quella l'ho\nmangiata io.",
+  "19.0": "Se non la mangi mai,\nè colpa tua che la lasci lì.",
+  "23.0": "Mammaaaaaaaaaa!"
+ },
+ "TTalk_04_06.lbs": {
+  "3.0": "Non è che per caso\nhai una calamita, vero?",
+  "5.0": "Se avvicini una calamita\na un floppy, è la fine!",
+  "6.0": "Tutti i dati che ci sono dentro\nspariscono in un colpo!",
+  "8.0": "Se succede una cosa così,\nanche tra me e te...",
+  "10.0": "{s:20}è la fine!!"
+ },
+ "TTalk_04_07.lbs": {
+  "3.0": "Chiacchiere durante la sfida\nal Caposezione, n. 7."
+ },
+ "TTalk_05_07.lbs": {
+  "3.0": "Chiacchiere durante la sfida\na Gun Duel, n. 7."
+ },
+ "TTalk_07_07.lbs": {
+  "3.0": "Chiacchiere durante la sfida\na Triotos, n. 7."
+ },
+ "TTalk_04_08.lbs": {
+  "3.0": "Chiacchiere durante la sfida\nal Caposezione, n. 8."
+ },
+ "TTalk_05_08.lbs": {
+  "3.0": "Chiacchiere durante la sfida\na Gun Duel, n. 8."
+ },
+ "TTalk_07_08.lbs": {
+  "3.0": "Chiacchiere durante la sfida\na Triotos, n. 8."
+ },
+ "TTalk_05_01.lbs": {
+  "3.0": "Se alla schermata del titolo\ndi Gun Duel aspetti un po'...",
+  "4.0": "parte la partita dimostrativa.",
+  "6.0": "Quanto gioca male!\nIo sono molto più forte.",
+  "7.0.0": "Forse si...",
+  "7.0.1": "Mica tanto...",
+  "9.0": "Visto?\nLo penso anch'io.",
+  "12.0": "Nooo!{s:1e}{w:3c}\nSono così scarso?"
+ },
+ "TTalk_05_02.lbs": {
+  "3.0": "L'altro giorno ho giocato\nin due con un amico.",
+  "4.0": "Io sono una schiappa,\nma lui è fortissimo.",
+  "6.0": "Le armi le ha prese lui prima,\ne io non mi sono potenziato...",
+  "8.0": "Tu non me lo faresti mai,\nvero? Vero?{w:14} VERO?!{w:14}"
+ },
+ "TTalk_05_03.lbs": {
+  "3.0": "Ogni anno la TOMATO\norganizza un torneo.",
+  "4.0": "Anche l'estate scorsa, nei\nnegozi di giochi del Paese...",
+  "5.0": "i più forti negli sparatutto\nsi sono sfidati a punti.",
+  "7.0": "Io ero una schiappa, quindi\nsono rimasto a guardare."
+ },
+ "TTalk_05_04.lbs": {
+  "3.0": "Pare che il maestro Abe\nlo si veda spesso al ramen.",
+  "5.0": "È di Hakata, e pensavo che\nadorasse il ramen tonkotsu...",
+  "6.0": "e invece va sempre in un\nlocale con ramen di Sapporo.",
+  "7.0": "Gli piace leggero,\nalla salsa di soia.",
+  "9.0": "Con quell'aria lì, leggero?\nChe delusione!"
+ },
+ "TTalk_05_05.lbs": {
+  "2.0": "L'altro giorno un amico\nmi ha invitato a casa sua.",
+  "4.0": "Mi fa: 'Giochiamo a\n『Gun Duel』!' e allora...",
+  "6.0": "io, naturalmente,\npensavo di giocare in due.",
+  "7.0": "E invece lui, senza pensarci,\nsi è messo a giocare da solo...",
+  "9.0": "Ma allora io, perché\nmi ha invitato......"
+ },
+ "TTalk_05_06.lbs": {
+  "3.0": "D'estate gli sparatutto\nvanno fortissimo, eh?",
+  "5.0": "Anche nel futuro gli sparatutto\nvanno forte come adesso?",
+  "6.0.0": "Non tanto...",
+  "6.0.1": "Solo chi li ama...",
+  "12.0": "{s:1e}Eeeh!\nGli sparatutto sono in declino?",
+  "14.0": "Ma dai!\nAdesso vanno a mille!!",
+  "16.0": "No!\nIo non lo accetto!",
+  "24.0": "Ma che c'entra l'amore.",
+  "25.0": "Li tengono in vita quelli\nche li amano alla follia...",
+  "27.0": "Quindi non vanno forte\nin tutto il Paese come ora, eh.",
+  "28.0": "Però se gente che ama\ndavvero gli sparatutto...",
+  "30.0": "li tiene in vita anche quando\nil genere sta per sparire...",
+  "32.0": "magari nel futuro tornerà\ndi moda, chi lo sa!!"
+ },
+ "TTalk_07_01.lbs": {
+  "3.0": "Mi sto allenando un sacco\nper quando ci sfideremo!",
+  "5.0": "Non perderò mai, sappilo!\nPreparati!"
+ },
+ "TTalk_07_02.lbs": {
+  "2.0": "Se esci col GameCon Mini...",
+  "4.0": "ovunque tu vada\npuoi giocare!",
+  "5.0": "E se per strada incontri\nper caso un amico...",
+  "7.0": "lì su due piedi potete\nsfidarvi a 『Triotos』!",
+  "9.0": "Non ti sembra...\nuna cosa pazzesca?"
+ },
+ "TTalk_07_03.lbs": {
+  "2.0": "Il GameCon Mini sarà pure\npiccolo quanto vuoi...",
+  "4.0": "{s:20}ma a scuola non devi\nportarlo, mai e poi mai!!"
+ },
+ "TTalk_07_04.lbs": {
+  "3.0": "...{s:21}Ah!",
+  "4.0": "Scusa. Stavo impilando\ni blocchi nella mia testa."
+ },
+ "TTalk_07_05.lbs": {
+  "2.0": "Ultimamente gioco col Mini\ne non ci avevo fatto caso...",
+  "3.0": "ma le cassette del GameCon\ncostano un sacco!",
+  "5.0": "Per chi ha poca paghetta\nsono prezzi da strozzini..."
+ },
+ "TTalk_07_06.lbs": {
+  "3.0": "Ho sentito una voce in giro:\npare che esca una console.",
+  "5.0": "Non del GameCon, eh:\nuna console di un'altra ditta.",
+  "7.0": "Pare che i giochi\nstiano su CD!!",
+  "8.0": "Ci sta un sacco di roba,\ndentro ci sono pure le voci!",
+  "10.0": "Ma con la mia paghetta\nnon potrò mai comprarla."
+ },
+ "TTalk_08_01.lbs": {
+  "3.0": "Questo Guadia Quest Saga\nè il terzo della serie.",
+  "5.0": "Il 2 era fortissimo!\nPare che dall'1...",
+  "6.0": "...Ah, non ci hai giocato?\nAllora meglio non dire niente.",
+  "8.0": "Un giorno mi piacerebbe\nfartelo provare, ma...",
+  "10.0": "il 2 l'ho prestato a un amico\ne poi lui ha cambiato scuola...{w:1e}",
+  "11.0": "Ho pensato che fosse\nil mio regalo d'addio.",
+  "13.0": "È un gioco pieno di ricordi,\nricomprarlo mi fa strano..."
+ },
+ "TTalk_08_02.lbs": {
+  "3.0": "Ti ho portato una dritta\nsu Guadia Quest Saga!",
+  "4.0": "Se in un posto tipo una fonte\nusi una certa arma...",
+  "6.0": "spunta una specie di fata\nche ti scambia gli oggetti!",
+  "7.0": "Me l'ha detto uno\ndella mia classe!",
+  "9.0": "Sarà vero?",
+  "11.0": "Quello dice solo bugie...\nUna volta mi ha pure fregato."
+ },
+ "TTalk_08_03.lbs": {
+  "3.0": "Guadia Quest, sia l'1\nche il 2...",
+  "4.0": "e anche quest'ultimo, li hanno\nrimandati ogni volta.",
+  "6.0": "{s:20}Quanto vogliono far stare\ni giocatori sulle spine?!",
+  "8.0": "Magari ormai il gioco comincia\nproprio dal rinvio."
+ },
+ "TTalk_08_04.lbs": {
+  "2.0": "Guadia Quest Saga\nesce in due cassette...",
+  "4.0": "quale avrà venduto di più,\n'Luce' o 'Tenebre'?",
+  "5.0": "Se una vende più dell'altra,\nscambiare diventa difficile."
+ },
+ "TTalk_08_05.lbs": {
+  "3.0": "Se usi sempre\nlo stesso Guadia...",
+  "5.0": "{s:1e}Pensa un po'! Il Guadia\ndiventa più forte!",
+  "6.0": "E cosa succede dopo...\n{m:1,8,0}per saperlo, bisogna provare."
+ },
+ "TTalk_08_07.lbs": {
+  "3.0": "Se usi sempre\nlo stesso Guadia...",
+  "5.0": "il Guadia si evolve!",
+  "6.0": "E quando si evolve, anche\nle sue abilità si potenziano.",
+  "7.0": "Chi si evolve e in cosa...\n{m:1,8,0}per saperlo, bisogna provare."
+ },
+ "TTalk_08_08.lbs": {
+  "3.0": "Chiacchiere durante la sfida\na Guadia, n. 8."
+ },
+ "TTalk_08_06.lbs": {
+  "3.0": "Chi l'avrebbe detto: il\nGameCon Mini torna a colori!",
+  "4.0": "Mai me lo sarei immaginato.",
+  "6.0": "Nel futuro magari usciranno\nconsole portatili pazzesche...",
+  "8.0": "che adesso non riusciamo\nneanche a immaginare!{w:2d}",
+  "10.0": "Nel futuro che console\nportatili ci sono?",
+  "11.0.0": "Si vede in 3D!",
+  "11.0.1": "Due schermi!",
+  "13.0": "In 3D... che vuol dire?\nTipo gli occhialini 3D?",
+  "15.0": "Lo conosco!\nÈ il Virtual-qualcosa!",
+  "18.0": "Due.{w:a}.{w:a}.{w:a} schermi?!",
+  "20.0": "Due è esagerato.\nNon è che più sono, meglio è.",
+  "22.0": "{s:20}Con due schermi,\nquale guardi mentre giochi?",
+  "23.0": "Già con uno solo\nè un gran casino."
+ },
+ "TTalk_09_01.lbs": {
+  "3.0": "Il Super GameCon è pazzesco!\nHa un sacco di tasti!",
+  "4.0": "Quando una console si evolve,\naumentano anche i tasti?",
+  "6.0": "Nel futuro, sui controller,\nche tasti ci sono?",
+  "7.0.0": "Tasto di fuga!",
+  "7.0.1": "Autodistruggi!",
+  "13.0": "Fuga... e da cosa\ndovresti fuggire?",
+  "14.0": "Dalla dura realtà?",
+  "22.0": "{s:20}Ma che è 'autodistruggi'?!",
+  "24.0": "Per giocare a un videogioco\na cosa devo prepararmi?!{w:1e}"
+ },
+ "TTalk_09_02.lbs": {
+  "3.0": "A Demon piacciono sempre\nun sacco le mele, eh.",
+  "4.0": "Va bene le mele, ma così\nnon mangia equilibrato."
+ },
+ "TTalk_09_03.lbs": {
+  "2.0": "In 『Super Demon Returns』...",
+  "4.0": "adesso puoi tirare l'artiglio\nrotante in alto e in basso.",
+  "5.0": "È comodo, ma così\nsbaglio anche più spesso.",
+  "7.0": "Sbaglio la direzione\ndell'artiglio e ci lascio la pelle.",
+  "8.0": "Se i giochi continuano\na fare passi avanti...",
+  "10.0": "vuol dire che devo farli\nanch'io, i passi avanti..."
+ },
+ "TTalk_09_07.lbs": {
+  "3.0": "Chiacchiere durante la sfida\na Super Demon Returns, n. 7."
+ },
+ "TTalk_10_07.lbs": {
+  "3.0": "Chiacchiere durante\nl'ultima sfida, n. 7."
+ },
+ "TTalk_09_08.lbs": {
+  "3.0": "Chiacchiere durante la sfida\na Super Demon Returns, n. 8."
+ },
+ "TTalk_10_08.lbs": {
+  "3.0": "Chiacchiere durante\nl'ultima sfida, n. 8."
+ },
+ "TTalk_09_04.lbs": {
+  "3.0": "Demon Returns va così forte\nche ne fanno pure un film!",
+  "4.0": "Pare che sia un cartone,\nquindi direi che va bene...",
+  "6.0": "Se fosse stato con attori veri,\nmagari veniva una delusione.",
+  "7.0": "Tipo...\nse fosse un film di Hollywood",
+  "8.0": "e il protagonista fosse\nun tizio tutto muscoli...",
+  "10.0": "Un film così non è che\navrei tanta voglia di vederlo."
+ },
+ "TTalk_09_05.lbs": {
+  "3.0": "La memoria dei giochi\ne i 'bit' delle console...",
+  "5.0": "più sono alti, più i giochi\npossono essere pazzeschi, no?",
+  "7.0": "Più la tecnica va avanti,\npiù i giochi diventano belli!",
+  "8.0.0": "Esatto!!",
+  "8.0.1": "Non proprio...",
+  "10.0": "Ah sì! Allora che forza!",
+  "12.0": "Chissà come saranno\nle console del futuro...",
+  "16.0": "Eh?\nNon funziona così?"
+ },
+ "TTalk_09_06.lbs": {
+  "2.0": "......",
+  "3.0": "Ho appena fatto una puzzetta\ndi nascosto."
+ },
+ "TTalk_10_01.lbs": {
+  "3.0": "Lo sai cosa sono i poligoni?",
+  "5.0": "Pare che sia una tecnologia\nnuova per i videogiochi.",
+  "6.0": "Come sono, i poligoni?",
+  "7.0.0": "Tutto spigoli!",
+  "7.0.1": "Viscido viscido!",
+  "12.0": "Tutto spigoli? Che vuol dire?",
+  "14.0": "Texture? Motion?\nRendering? Toon shading?",
+  "16.0": "Fermo, fermo, fermo!!{w:2d}\n{m:1,15,0}{s:20}Aspetta un attimo!",
+  "17.0": "Non parlarmi nella lingua\ndel paese delle fiabe!!",
+  "25.0": "Viscido? Ma che vuol dire?\nChe schifo, però.",
+  "26.0": "Va bene che si muova bene,\nma ci sono altri modi di dirlo.",
+  "28.0": "'Viscido' per le cose belle\nnon lo usa nessuno."
+ },
+ "TTalk_10_02.lbs": {
+  "3.0": "Dove saranno finiti\ni maestri dei videogiochi...",
+  "5.0": "Una volta ce n'erano\ntantissimi...",
+  "6.0": "a dire il vero, alla fine\nne avevo fin sopra i capelli...",
+  "8.0": "ma ora che non ci sono più,\nun po' mi mancano."
+ },
+ "TTalk_10_03.lbs": {
+  "3.0": "Dicono che la console a 32 bit\nbatta pure il Super GameCon...",
+  "5.0": "È a 32 bit!\nFunziona a 32 bit, no?",
+  "6.0": "Quindi...",
+  "7.0": "se ci metto dentro un'altra\nroba a 32 bit...",
+  "9.0": "{s:1f}il doppio: 64 bit!{w:1e}\nSarebbe una potenza assurda!",
+  "11.0": "Sono un genio, no?\nQualcuno me la costruisce?",
+  "12.0": "Comunque...",
+  "14.0": "più bit ci sono,\ncosa c'è di pazzesco?"
+ },
+ "TTalk_10_04.lbs": {
+  "3.0": "'Ben 64 mega!'\ndice la pubblicità, però...",
+  "4.0": "se sono 64 megabyte\no 64 megabit...",
+  "6.0": "la differenza è\nbella grossa, sai.",
+  "7.0": "E quello non te lo\ndicono chiaramente.",
+  "9.0": "Questa ditta sì che\nsa fare affari."
+ },
+ "TTalk_10_05.lbs": {
+  "3.0": "Io... voglio trattare bene\ni miei fan più piccoli.",
+  "5.0": "Beh,{w:14} per ora di fan\nnon ne ho neanche uno."
+ },
+ "TTalk_10_06.lbs": {
+  "2.0": "Perché gioco ai videogiochi?",
+  "8.0": "Ma che domanda è?\nÈ ovvio, no?",
+  "11.0": "Perché lì c'è un finale!"
+ },
+ "change_01.lbs": {
+  "1.0": "Ma che fai?{e}Ci stai già giocando,\na questo gioco!"
+ },
+ "change_02.lbs": {
+  "2.0": "Eh? Vuoi lasciare questo gioco\ne passare a un altro?",
+  "3.0.0": "Un altro gioco!",
+  "3.0.1": "Continuiamo!",
+  "6.0": "Okay!\nAllora giochiamo a un altro.",
+  "11.0": "Va bene!\nAllora continuiamo!"
+ },
+ "change_03.lbs": {
+  "2.0": "Eh? Smetti di giocare\ne te ne torni a casa?",
+  "4.0": "Se non spegni per bene,\nil negoziante si arrabbia!"
+ },
+ "change_04.lbs": {
+  "2.0": "Eh? Smetti di giocare\ne vai da Wakuwaku Boy?",
+  "3.0": "Se provi a uscire\nsenza spegnere...",
+  "6.0": "Prima spegni per bene\nquel giochino!!",
+  "10.0": "Visto?\nLa mamma si è arrabbiata."
+ },
+ "room_00_01.lbs": {
+  "4.0": "{s:1e}Waaah!\nE tu chi accidenti sei?",
+  "6.0": "Da dove sbuchi fuori?\nE come hai fatto a entrare?",
+  "10.0": "......?\n............!!",
+  "14.0": "Cosa?\nVieni dal futuro?",
+  "15.0": "Non torni se non giochi?",
+  "16.0": "Ma che dici?\n{m:1,8,0}Mi fai proprio ridere!{w:3c}",
+  "18.0": "Futuro di quando?",
+  "22.0": "............",
+  "26.0": "Ma allora...",
+  "29.0": "{s:1e}È il ventunesimo secolo!!{w:3c}",
+  "32.0": "E com'è il futuro\ndel ventunesimo secolo?",
+  "33.0.0": "Giochi piccoli!",
+  "33.0.1": "Telefoni piccoli!",
+  "39.0": "Che vuol dire che\ni videogiochi sono piccoli?",
+  "41.0": "Prima una console a famiglia,\nora una a testa...?",
+  "43.0": "{s:1e}Ma dai!{w:3c}",
+  "45.0": "È il paese dei sogni!\n{s:1f}Che epoca fortunata!!",
+  "47.0": "Calma, calma!\nMi esce il sangue dal naso!",
+  "54.0": "Che vuol dire che\ni telefoni sono piccoli?",
+  "56.0": "Prima un telefono a famiglia,\nora uno a testa...?",
+  "58.0": "Quindi anche se sei fuori\nti possono chiamare di colpo?",
+  "60.0": "{s:20}Ma che scocciatura!",
+  "63.0": "Comunque tu...{w:14}\nvieni davvero dal futuro?",
+  "64.0": "Non è che lo dici solo\nperché vuoi giocare con me?",
+  "65.0.0": "Giochiamo!",
+  "65.0.1": "Se insisti...",
+  "71.0": "Evvai!\nAllora giochiamo insieme!",
+  "72.0": "Sai, mi sono appena\ncomprato un gioco nuovo.",
+  "79.0": "{s:20}Cos'è quell'aria da superiore?{w:1e}",
+  "80.0": "...Ho capito!",
+  "82.0": "Tu in realtà vuoi giocare,\nma fai il duro e non lo dici.",
+  "84.0": "{s:1f}Evvai! Va bene, dai,\ngioco con te!",
+  "85.0": "Sai, mi sono appena\ncomprato un gioco nuovo.",
+  "88.0": "Guarda! Guarda qua!\nLa cassetta di 『Wizman』!",
+  "90.0": "Il gioco famoso della sala\ngiochi è uscito per GameCon!",
+  "92.0": "Coi miei soldi e la mia abilità\nnon arrivavo mai alla fine...{w:1e}",
+  "94.0": "Adesso posso giocare\na 『Wizman』 quanto voglio!",
+  "95.0": "Proviamolo subito!",
+  "98.1": "【Giochi】: nuovo gioco\n『Wizman』!{w:96}{s:16}"
+ },
+ "room_01_01.lbs": {
+  "2.0": "Ma chi è quello?\nUn po' mi somigliava.",
+  "4.0": "Quello sarei io da grande?{w:1e}\nMa va'! Che dici?",
+  "6.0": "Nooo! Non voglio\ndiventare un adulto così!",
+  "7.0": "Cioè, alla sua età\ncon corona e mantello...",
+  "9.0": "Che imbarazzo...\nNon si può guardare...",
+  "11.0": "Però... allora era tutto vero\nquello che mi hai detto.",
+  "12.0": "Dopo una cosa così,\nci devo credere per forza.",
+  "16.0": "......!!",
+  "20.0": "Certo che ci credo.\nÈ molto più divertente!",
+  "21.0": "Ma lasciamo perdere,\ngiochiamo subito!",
+  "23.0": "Se non superi le sfide\nnon puoi tornare, giusto?",
+  "24.0": "In 【Giochi】\nscegli il gioco che vuoi...",
+  "26.0": "poi premi A su 【Inizia】\ne la partita parte subito!",
+  "27.0": "Io ti faccio da assistente.",
+  "29.0": "Tu non preoccuparti e pensa\nsolo a giocare, va bene?"
+ },
+ "room_01_02.lbs": {
+  "3.0": "Grande!\nSfida superata!"
+ },
+ "room_01_02_b.lbs": {
+  "1.0": "...E allora, 『Wizman』?\nSembra difficile?",
+  "2.0.0": "Sembra facile!",
+  "2.0.1": "Sembra dura...",
+  "8.0": "Ah sì?\nSei un fenomeno!",
+  "10.0": "Allora a un fenomeno come te\nquesto forse non serve...",
+  "11.0": "È una rivista di giochi,\nsi chiama Game Fan Magazine.",
+  "18.0": "Ah...\nAllora siamo messi male.",
+  "20.0": "Ma niente paura!",
+  "21.0": "Proprio per te\nho la cosa giusta.",
+  "23.0": "{s:1f}Tadaaan!\nEcco Game Fan Magazine!",
+  "25.0": "Game Fan Magazine è piena\ndi notizie sui videogiochi...",
+  "27.0": "{s:1f}ma piena zeppa,\nproprio a montagne!{w:14}",
+  "28.0": "La metto sullo scaffale,\nleggila quando vuoi.",
+  "29.0": "Scegli 【Riviste】\nnel menu, quando vuoi!",
+  "32.1": "In 【Riviste】 c'è\n『Game Fan Magazine {d1}{d1}/{d8}{d4}』!{w:96}{s:16}",
+  "35.0": "Usala per superare\nle sfide!"
+ },
+ "room_01_02_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci darai dentro, no?"
+ },
+ "room_01_03.lbs": {
+  "2.0": "Sembra che sia arrivata\nuna nuova sfida!",
+  "3.0": "Ti aiuto anch'io,\ndiamoci dentro insieme!",
+  "5.0": "Ah, già, a proposito...",
+  "6.0": "Se ti viene voglia di giocare\na qualcosa di diverso...",
+  "8.0": "scegli 【Negozio】\ne vai al negozio di giochi.",
+  "9.0": "Qui vicino c'è un negozio\nche si chiama Wakuwaku Boy.",
+  "11.0": "Hanno giochi rari che\nnon si trovano altrove.",
+  "13.0": "{s:1f}E lì ti fanno giocare\ngratis!",
+  "14.0": "Il negoziante dice che sono\nconsole libere per i ragazzi.",
+  "15.0": "Dopo facciamoci un salto!",
+  "17.0": "Sono sicuro che\nti piacerà un sacco!",
+  "20.1": "Ora con 【Negozio】\nsi va da Wakuwaku Boy!{w:96}{s:16}",
+  "23.1": "C'è 『Cosmic Gate』 versione\nMASA-X da Wakuwaku Boy!{w:96}{s:16}",
+  "27.0": "Se ti stanchi di giocare\ne ti vuoi riposare un po'...",
+  "28.0": "apri il menu\ne scegli 【Esci】.",
+  "30.0": "Così i progressi delle sfide\nrestano salvati per bene!"
+ },
+ "room_01_04.lbs": {
+  "3.0": "Ce l'hai fatta di nuovo!\nStavolta era difficile, eh?"
+ },
+ "room_01_04_b.lbs": {
+  "1.0": "Shinya!\nC'è qualche amico da te?",
+  "5.0": "Mamma!\nSì, c'è un amico qui!",
+  "7.0": "Porta un succo\nal mio amico!",
+  "10.0": "Te lo do se vai\na fare la spesa.",
+  "14.0": "Ricatti coi lavori di casa?!{s:20}{w:f}{s:20}{w:f}{s:20}{w:f}",
+  "16.0": "Niente da fare...",
+  "18.0": "Il succo te lo scordi.{m:0,18,0}{s:20}{w:2d}"
+ },
+ "room_01_04_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci darai dentro, no?"
+ },
+ "room_01_05.lbs": {
+  "2.0": "La prossima sfida sembra\npiù difficile delle altre.",
+  "4.0": "Piano 4... ma quanti piani\nbisogna superare, quindi?",
+  "5.0.0": "4 piani!",
+  "5.0.1": "1, 2, 3... tanti",
+  "11.0": "...4 piani, è ovvio.\nNon c'era niente da pensare.",
+  "18.0": "{s:1e}Ti arrendi subito!{w:2d}",
+  "20.0": "{s:20}Bastava usare un dito in più\ne ci arrivavi subito!",
+  "22.0": "Se ti blocchi su una sfida,\nleggi la rivista.",
+  "24.0": "Ho comprato il nuovo\nGame Fan Magazine!",
+  "26.0": "Questo numero ha notizie\nnascoste sotto l'argento.",
+  "27.0": "Per vederle, gratta\nla parte argentata!",
+  "29.0": "{s:1f}Così le notizie nascoste\ndiventano visibili!",
+  "30.0": "Se invece hai fiducia\nnella tua bravura...",
+  "32.0": "puoi anche giocare\nsenza grattare l'argento.",
+  "33.0": "Senza affidarti a trucchi\ne tecniche troppo comode...",
+  "35.0": "contando solo sulle tue forze:\nroba da veri esperti, però!",
+  "38.1": "In 【Riviste】 c'è\n『Game Fan Magazine 1/{d8}{d5}』!{w:96}{s:16}",
+  "42.0": "E poi, tornando alle basi,\nleggere il libretto aiuta.",
+  "43.0": "In 【Giochi】 c'è\n【Istruzioni】.",
+  "45.0": "...A proposito, tu\nsei tipo da libretto?",
+  "46.0.0": "Lo leggo prima!",
+  "46.0.1": "Solo se serve!",
+  "51.0": "Ah sì!",
+  "53.0": "Un gioco si comincia\nleggendo il libretto!",
+  "54.0": "Sulla strada di casa,\nappena comprato il gioco...",
+  "56.0": "lo leggo e rileggo finché\nnon è zuppo di sudore!",
+  "58.0": "Quando arrivo a casa\nè già tutto sgualcito, però...",
+  "65.0": "Il libretto solo\nquando serve, eh!",
+  "66.0": "Prima si parla col gioco\nsenza libretto......",
+  "68.0": "Hai una disciplina\nda monaco, tu!"
+ },
+ "room_01_06.lbs": {
+  "3.0": "Grande!\nNe hai già superate 3!"
+ },
+ "room_01_06_b.lbs": {
+  "1.0": "Però 『Wizman』 è proprio forte.",
+  "2.0": "All'inizio quel protagonista\ncosì molliccio non mi piaceva...",
+  "4.0": "ma pian piano ho cominciato\na trovarlo carino.",
+  "6.0": "Adesso gli voglio\nun bene dell'anima.",
+  "8.0": "È una creatura strana,\nma cosa mangerà per vivere?",
+  "9.0.0": "Mangia insetti!",
+  "9.0.1": "Vive d'aria...",
+  "15.0": "Mangia insetti, quello?",
+  "16.0": "Eh?{w:1e}",
+  "18.0": "Tira fuori la lingua, zac!,\ne acchiappa gli insetti al volo?",
+  "20.0": "Che schifo!\nMa che cose dici?!",
+  "22.0": "{s:20}Ora non riesco più a guardare\nWizun con gli stessi occhi.",
+  "30.0": "{s:20}Come un eremita!",
+  "32.0": "...Però è un mago,\nquindi non è così strano?"
+ },
+ "room_01_06_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci darai dentro, no?"
+ },
+ "room_01_07.lbs": {
+  "2.0": "Questa è l'ultima, eh...",
+  "3.0": "Se superi questa sfida,\nci dobbiamo salutare...",
+  "10.0": "No! Non sono triste!\nNon sono triste, ti dico!!",
+  "11.0": "Per farti tornare\nalla tua epoca...",
+  "13.0": "ti aiuterò con tutte le forze!",
+  "14.0": "E tu gioca\ncon tutte le tue forze!"
+ },
+ "room_01_08.lbs": {
+  "3.0": "Ce l'hai fatta...!",
+  "5.0": "Hai superato anche\nl'ultima sfida!"
+ },
+ "room_01_08_b.lbs": {
+  "0.0": "Ah, già...\nOra te ne torni a casa.",
+  "1.0": "Un po'・{w:a}・{w:a}・{w:a}\n{m:1,a,0}cioè{w:a} vabbè{w:a} pazienza.",
+  "3.0": "{s:1f}È durato poco, ma avere\nun amico in più è stato bello!"
+ },
+ "room_01_08_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci darai dentro, no?"
+ },
+ "room_01_09.lbs": {
+  "5.0": "...Beh, un po' me\nlo immaginavo, sai.",
+  "7.0": "E la 【Sfida del giorno】\ndi cui parlava Arinoh...",
+  "9.0": "si sceglie dal menu\ndella schermata del titolo!",
+  "12.1": "Nel menu del titolo ora\nc'è la 【Sfida del giorno】!{w:96}{s:16}",
+  "15.0": "Quindi potremo continuare\na giocare insieme, noi due.",
+  "17.0": "Andiamo d'accordo, eh!",
+  "18.0": "Guarda che giocare con te\nmi piace parecchio, sai."
+ },
+ "room_02_01.lbs": {
+  "3.0": "Ho comprato la rivista!",
+  "6.1": "In 【Riviste】 c'è\n『Game Fan Magazine 7/{d8}{d5}』!{w:96}{s:16}",
+  "10.0": "Che succede?\nÈ arrivata una nuova sfida?",
+  "16.0": "Cosa?{s:1e}\n『Kung Fu Pugno Invincibile』?!",
+  "18.0": "Ah, quello...\nTi è capitato quello...",
+  "20.0": "Qui si mette male!",
+  "25.0": "Oggi 『Kung Fu』 vuol dire\nla versione ENTER-M2000.",
+  "26.0": "L'ENTER-M2000 è un'altra\nconsole, non è un GameCon.",
+  "28.0": "E a casa mia non c'è.",
+  "32.0": "{s:1e}......!!",
+  "35.0": "Con la mia paghetta, una\nconsole non la compro......",
+  "37.0": "Così non riuscirai\na tornare alla tua epoca...",
+  "40.0": "Shinyaaa!",
+  "44.0": "...Eh? La mamma?\nChe vorrà?",
+  "47.0": "Il papà dice che\nl'ha vinto alla lotteria...",
+  "48.0": "non ho capito cos'è, ma ha\nportato un giochino nuovo.",
+  "52.0": "Non chiamarlo giochino!\nÈ un GameCon, te l'ho detto!",
+  "54.0": "Ma nuovo...\nin che senso?",
+  "57.0": "Ha detto che è diverso\nda quel Game-giochino.",
+  "58.0": "Sulla scatola c'era scritto\nin inglese qualcosa-2000.",
+  "59.0": "E dice che c'è anche una\ncassetta, un certo Kung Fu.",
+  "60.0": "L'ho messo insieme\nagli altri giochi!",
+  "65.0": "{s:1e}Papààà!!\nChe tempismo perfetto!!",
+  "69.0": "{s:1f}Comunque, che fortuna!{w:3c}",
+  "72.0": "Così puoi affrontare anche\nle sfide di 『Kung Fu』!",
+  "75.1": "In 【Giochi】 c'è\n『Kung Fu Pugno Invincibile』!{w:96}{s:16}",
+  "79.0": "Pare che in questo gioco\nci si possa sfidare in due.",
+  "81.0": "Se ti blocchi o vuoi staccare,\nfacciamoci una partita!",
+  "83.0": "Però... non ho nessuna\nintenzione di perdere."
+ },
+ "room_02_02.lbs": {
+  "3.0": "Grande!",
+  "5.0": "Anche stavolta\nsfida superata alla grande."
+ },
+ "room_02_02_b.lbs": {
+  "0.0": "『Kung Fu』 l'ha fatto\ngente americana, vero?",
+  "2.0": "Insomma, un gioco straniero.",
+  "3.0": "Io i giochi stranieri\nme li immagino un po' rozzi...",
+  "5.0": "Nel futuro, i giochi\nstranieri come sono?",
+  "6.0.0": "Tecnica pazzesca!",
+  "6.0.1": "Roba da matti!",
+  "12.0": "Ricreano nel gioco città\nche sembrano vere?!",
+  "14.0": "Che forza!",
+  "16.0": "Le ditte giapponesi\nnon devono restare indietro!",
+  "24.0": "Cosa?",
+  "25.0": "Il corpo umano che\nsi deforma in tutti i modi...",
+  "27.0": "e me lo racconti\nsghignazzando?!",
+  "29.0": "Che forza!",
+  "31.0": "Forse un po' di pazzia\nè proprio quello che ci vuole!"
+ },
+ "room_02_02_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci darai dentro, no?"
+ },
+ "room_02_03.lbs": {
+  "2.0": "Ma che roba è{s:20}\n\"Afro Karate Boxer\"?",
+  "3.0": "Se fosse un piatto...",
+  "5.0": "sarebbe di quelli con gli\ningredienti che fanno a pugni.",
+  "7.0": "Anzi...{w:1e} forse no.",
+  "9.0": "C'è la cotoletta al curry,\ncerti abbinamenti funzionano...",
+  "10.0": "Vabbè, non importa.",
+  "11.0": "Anche se è un mezzo boss,\nse si chiama boss......",
+  "13.0": "bisogna stare concentrati.{w:1e}"
+ },
+ "room_02_04.lbs": {
+  "3.0": "Evvai!\nHai battuto il mezzo boss!"
+ },
+ "room_02_04_b.lbs": {
+  "1.0": "Però in questo 『Kung Fu』\nci sono tanti nemici diversi.",
+  "3.0": "Secondo te, chi\nsalterà fuori adesso?",
+  "4.0.0": "Kickboxer",
+  "4.0.1": "Scaraboxer Atlas",
+  "9.0": "{s:20}Mica sono tutti boxer.",
+  "11.0": "Ancora un boxer?\nHai poca fantasia, eh!",
+  "13.0": "Io?{s:21}{w:2d}",
+  "15.0": "Io dico... quello...\ncoso, lì......",
+  "17.0": "Sumo・{w:a}・{w:a}・{w:a} straniero・{w:a}・{w:a}・{w:a}\n・・・・・・{m:1,8,0}boxer?{w:3c}",
+  "24.0": "Non basta mischiare!{s:20}\nQuello è uno scarabeo!!",
+  "26.0": "La tua fantasia è proprio\nfuori di testa!",
+  "28.0": "Io?{s:21}{w:2d}",
+  "30.0": "Io dico... quello...\ncoso, lì......",
+  "32.0": "Ercole・{w:a}・{w:a}・{w:a}\n・・・・・・{m:1,8,0}Scaraboxer?{w:3c}",
+  "34.0": "Ma che vuoi?!{s:20}\nDove vuoi arrivare?!",
+  "36.0": "L'Ercole è più grosso\ndell'Atlas! Ed è più forte!!"
+ },
+ "room_02_04_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci darai dentro, no?"
+ },
+ "room_02_05.lbs": {
+  "3.0": "Ho preso il Game Fan\ndel mese, leggilo subito!!",
+  "6.1": "In 【Riviste】 c'è\n『Game Fan Magazine 2/{d8}{d6}』!{w:96}{s:16}",
+  "10.0": "Pare che ci sia un trucco\npazzesco per 『Kung Fu』!",
+  "12.0": "Però... gli americani\nche hanno fatto 『Kung Fu』...",
+  "14.0": "che idea avranno\ndel Giappone?"
+ },
+ "room_02_06.lbs": {
+  "3.0": "Evvai!\nChe bravura!!"
+ },
+ "room_02_06_b.lbs": {
+  "3.0": "Comunque, pugno invincibile\nè un nome bello esagerato!",
+  "5.0": "Gli americani, non si capisce\ncosa gli passa per la testa.",
+  "7.0": "Vabbè, l'importante\nè che sia divertente!",
+  "9.0": "Pugno invincibile!{s:20}{w:1e}",
+  "12.0": "Ahah, sembra vero, no?",
+  "19.0": "Ahi.",
+  "21.0": "Ma che fai?{s:20}",
+  "29.0": "Smettila.{s:20}",
+  "44.0": "Ahia!\nTi ho detto che fa male!",
+  "46.0": "Adesso basta, eh!",
+  "53.0": "Ma che state combinando?{s:20}",
+  "54.0": "Se litigate,\nbutto via il giochino!!{m:0,6,1}{m:1,4,1}",
+  "59.0": "Ma no, ma no.\nNon stiamo litigando.",
+  "61.0": "Siamo amiconi, noi.\nVero?",
+  "68.0": "Siamo amiconi, quindi\nnon buttare il GameCon!!",
+  "73.0": "Però tu me ne hai date\nalmeno una in più, eh."
+ },
+ "room_02_06_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci darai dentro, no?"
+ },
+ "room_02_07.lbs": {
+  "2.0": "Eccoci all'ultima sfida\ndi 『Kung Fu』.",
+  "4.0": "Contro il boss si combatte\nsempre uno contro uno.",
+  "5.0": "Io posso solo fare il tifo,\nma... dacci dentro.{w:1e}",
+  "7.0": "・{w:a}・{w:a}・{w:a}Come sempre, del resto."
+ },
+ "room_02_08.lbs": {
+  "3.0": "Evvai!\nCe l'hai fatta di nuovo!!"
+ },
+ "room_02_08_b.lbs": {
+  "1.0": "Le sfide di 『Kung Fu』\nsono finite!",
+  "3.0": "Chi l'avrebbe detto, una sfida\nsu un'altra console...",
+  "4.0": "Parlava di evoluzione\ndelle console...",
+  "5.0": "quindi magari sceglierà\nancora giochi di altre console.",
+  "6.0": "......",
+  "8.0": "Ma no, guarda che non\nè che non veda l'ora!",
+  "9.0": "Approfittare della tua sfortuna\nper giocarci un po' anch'io...",
+  "11.0": "{s:20}non ci penso proprio!{w:1e}",
+  "13.0": "{s:1e}Neanche un pochino!{w:1e}",
+  "15.0": "{s:1f}Nemmeno per sbaglio!{w:1e}"
+ },
+ "room_02_08_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci darai dentro, no?"
+ },
+ "room_03_01.lbs": {
+  "2.0": "Stavolta tocca a\n『Demon Returns』, eh!",
+  "3.0": "Eh eh eh...\n{m:1,e,0}Ovvio che ce l'ho già!{w:2d}",
+  "5.0": "Non vedevo l'ora che uscisse!\nScordarmi di comprarlo? Mai!!",
+  "6.0": "Il pezzo forte di questo\ngioco è la \"Devil Ride\"!",
+  "8.0": "Chissà com'è\nquesta Devil Ride?",
+  "9.0": "Ehi!\nFammela vedere, svelto!!",
+  "12.1": "In 【Giochi】 c'è\n『Super Demon Returns』!{w:96}{s:16}",
+  "15.0": "E ovviamente anche\nGame Fan Magazine...",
+  "17.0": "Eh?\nDov'è finito il Game Fan?{w:3c}",
+  "19.0": "Non c'è! Non c'è!!{s:1e}\nL'ho lasciato in giro?",
+  "20.0": "...Ah!{s:21}{w:2d}",
+  "21.0": "L'avevo messo sullo scaffale.",
+  "24.1": "In 【Riviste】 c'è\n『Game Fan Magazine 9/{d8}{d6}』!{w:96}{s:16}"
+ },
+ "room_03_02.lbs": {
+  "3.0": "Sfida superata, complimenti!\nGrande!"
+ },
+ "room_03_02_b.lbs": {
+  "1.0": "Quindi con la Ride sali\nsui nemici e ti sposti, eh.",
+  "3.0": "E pare che cambi un po'\na seconda del nemico!!",
+  "4.0": "Proviamo a cavalcare\nun po' di nemici diversi!",
+  "5.0": "Però...",
+  "7.0": "Le principesse, ovunque\nvadano, finiscono rapite.",
+  "9.0": "Dovrebbero scriversi il nome\naddosso, così nessuno le ruba."
+ },
+ "room_03_02_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci darai dentro, no?"
+ },
+ "room_03_03.lbs": {
+  "1.0": "Ci sono pure i potenziamenti?\nChe roba!!",
+  "3.0": "Ma perché il protagonista\nè diventato un demone?",
+  "4.0.0": "Castigo divino!",
+  "4.0.1": "Pallone gonfiato...",
+  "10.0": "È... è così!!",
+  "12.0": "Quello, in pieno giorno, fa\nil cascamorto con una tipa...",
+  "15.0": "E il lavoro? E la scuola?\nChe fine hanno fatto?",
+  "16.0": "Per forza l'hanno punito\ntrasformandolo in demone!",
+  "18.0": "Vergogna!\n.{w:a}.{w:a}.{w:a}Che invidia!!",
+  "25.0": "È umano, si gonfia tutto,\npoi diventa un demone...",
+  "28.0": "Che confusione!!",
+  "29.0": "Pallone o demone?\nDecidiamoci!"
+ },
+ "room_03_04.lbs": {
+  "3.0": "Ce l'abbiamo fatta!\nUn'altra sfida superata!"
+ },
+ "room_03_04_b.lbs": {
+  "1.0": "Però Demon Returns è proprio\nbello, ci si gioca un sacco.",
+  "3.0": "A scuola non si parla\nd'altro che di Demon Returns!",
+  "4.0": "Ho sentito una dritta,\nte la dico anche a te!",
+  "6.0": "Se usi bene il Ride...{w:14}",
+  "7.0": "arrivi senza problemi in posti\nche sembrano irraggiungibili!",
+  "9.0": "Lì ci sono nascoste Gold Eppol\ne perfino vite extra...",
+  "11.0": "{s:1e}E pare che ci siano pure\nschemi bonus e warp!",
+  "13.0": "{s:1f}Che gusto, da scoprire tutto!{w:1e}",
+  "19.0": "Cosa?\nHo detto qualcosa di strano?",
+  "21.0": "{s:20}Eppol non ha niente di strano.\nLa pronuncia è importante!",
+  "23.0": "Magari nel gioco\nsi chiama in un altro modo...{w:2d}",
+  "25.0": "ma io le chiamo\ncome mi pare."
+ },
+ "room_03_04_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci darai dentro, no?"
+ },
+ "room_03_05.lbs": {
+  "2.0": "Cento, eh?\nNon sono mica pochi...",
+  "3.0": "Ma niente paura!",
+  "5.0": "Per queste cose\nc'è Game Fan Magazine!",
+  "6.0": "Il numero nuovo, ovvio,\nl'ho già comprato!",
+  "9.1": "In 【Riviste】 c'è\n『Game Fan Magazine {d1}{d2}/{d8}{d6}』!{w:96}{s:16}",
+  "12.0": "C'è la guida di\n『Demon Returns』, e poi...",
+  "14.0": "pare che abbiano annunciato\nun gioco un po' strambo.",
+  "16.0": "Dopo leggiamolo!",
+  "17.0": "E poi, da Wakuwaku Boy,\ntra i giochi da provare...",
+  "19.0": "è arrivato un gioco nuovo:\nedizione speciale di un mito!",
+  "22.1": "Da Wakuwaku Boy c'è\n『Haggleman edizione Koume』!{w:96}{s:16}"
+ },
+ "room_03_06.lbs": {
+  "3.0": "Grandioso!\nSuperata anche questa sfida!!"
+ },
+ "room_03_06_b.lbs": {
+  "1.0": "Ehi, ma tu hai letto\nil nuovo Game Fan!?",
+  "2.0.0": "Letto, certo!",
+  "2.0.1": "Non ancora...",
+  "7.0": "Allora anche tu hai letto\nquell'articolo!",
+  "8.0": "Parlo ovviamente di...",
+  "15.0": "{s:1e}Eeeh!?{w:1e}\nCosì non va mica bene!",
+  "16.0": "Di cosa? Ma di quello!!",
+  "19.0": "È il Floppy Drive System!\nIl GameCon si potenzia!!",
+  "21.0": "Pare che la sua 'capacità'\nsia molto più grande!",
+  "22.0": "Con più capacità si possono\nfare giochi pazzeschi!",
+  "24.0": "E migliora pure il sonoro,\nè tutto un vantaggio!",
+  "26.0": "{s:1f}Ah, non vedo l'ora!",
+  "27.0": "Per farmelo comprare,\nsto aiutando in casa.",
+  "29.0": "Quando ce l'ho, è ovvio,\nci faccio giocare anche te!",
+  "32.0": "Non vedere l'ora, eh!!"
+ },
+ "room_03_06_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci darai dentro, no?"
+ },
+ "room_03_07.lbs": {
+  "2.0": "Eccola qua.",
+  "4.0": "In pratica vuol dire...\nniente warp, giusto?",
+  "5.0": "Sembra tosta... però!",
+  "7.0": "Con la strada che hai fatto,\nce la farai di sicuro!",
+  "8.0": "Io farò il tifo per te,\ndi nascosto, dietro le quinte!",
+  "10.0": "...anche se standoti attaccato\nnon mi nascondo per niente."
+ },
+ "room_03_08.lbs": {
+  "3.0": "Evvaiii!",
+  "4.0": "Anche in 『Demon Returns』\nogni sfida è superata!"
+ },
+ "room_03_08_b.lbs": {
+  "1.0": "Però...{w:f} i boss,{w:f} in qualsiasi\ngioco, mettono sempre ansia.",
+  "2.0": "Anche solo a guardare\nmi scordo di respirare.",
+  "4.0": "Se ci si diverte anche\nsolo a guardare qualcuno...",
+  "6.0": "forse vuol dire che\n『Demon Returns』 è un giocone.",
+  "7.0": "Pare che la Degoichi, che l'ha\nfatto, sia di Hokkaido.",
+  "9.0": "L'Hokkaido, hai presente?",
+  "10.0": "È pieno di orsi che\npescano salmoni nei fiumi!",
+  "11.0": "Fare giochi in un posto così...\n{m:1,10,0}{s:1e}Alla Degoichi sono mitici!{w:3c}",
+  "13.0": "Cresciuti in una natura dura,\ntirano fuori giochi fantastici..."
+ },
+ "room_03_08_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci darai dentro, no?"
+ },
+ "room_04_01.lbs": {
+  "2.0": "Finalmente è arrivato\nil gran giorno...",
+  "4.0": "Il Floppy Drive System\nper GameCon......!",
+  "6.0": "{s:1f}Alla fine è arrivato\nanche a casa nostra!!",
+  "7.0": "La scatola è ancora chiusa.",
+  "9.0": "Volevo aprirla\ninsieme a te.",
+  "10.0": "E ovvio, il gioco\nl'ho già bello che comprato!",
+  "13.1": "In 【Giochi】\nc'è un gioco nuovo...{e}『Il Caposezione Detective\n- Parte prima』!{w:96}{s:16}",
+  "17.0": "Quando vedi il gioco\nrimani a bocca aperta!",
+  "18.0": "È sottilissimo!\nSottile e piccolino!!",
+  "20.0": "E dentro ci sta più roba\nche in una cassetta...",
+  "22.0": "Non ci posso credere!",
+  "23.0": "Solo per oggi Game Fan\npuò anche aspettare!",
+  "24.0": "Dai, giochiamo subito!",
+  "26.0": "Chissà come sono\ni giochi su floppy!",
+  "27.0": "Non vedo l'ora!",
+  "30.1": "Aggiunta in 【Riviste】:\n『Game Fan Magazine 3/{d8}{d7}』!{w:96}{s:16}"
+ },
+ "room_04_02.lbs": {
+  "3.0": "Grande! Un'altra sfida\nsuperata, va tutto liscio!"
+ },
+ "room_04_02_b.lbs": {
+  "1.0": "{s:1e}Però, che roba!{w:14}\nIl Floppy Drive System!",
+  "3.0": "Pensa, la password\nnon devi più segnartela...{w:14}",
+  "5.0": "perché i progressi\nsi salvano sulla console!!",
+  "7.0": "Addio password,\nnon servono più...",
+  "9.0": "Sarà più grosso,\nma è pure più potente!",
+  "10.0": "Però nel gioco c'è uno\nche ha il mio stesso cognome.",
+  "12.0": "Mi sta già\nstranamente simpatico."
+ },
+ "room_04_02_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_04_03.lbs": {
+  "2.0": "Sai qual è la cosa fantastica\ndel Floppy Drive System?",
+  "4.0": "{s:1f}Puoi riscrivere il floppy\ne cambiarci il gioco!!",
+  "5.0": "Dicono che tra poco\npartirà un servizio apposta.",
+  "6.0": "E costa meno che comprare\nun gioco nuovo, che affare!",
+  "8.0": "Se potessi riscriverlo,\ntu che gioco ci metteresti?",
+  "9.0.0": "Un puzzle!",
+  "9.0.1": "Sparatutto!",
+  "15.0": "Un puzzle, eh?\nTi piace far lavorare la testa.",
+  "22.0": "Uno sparatutto, eh?",
+  "24.0": "Sparare a raffica e far saltare\ntutto ti mette di buon umore!",
+  "26.0": "Però io sono uno\nche tiene ai ricordi...",
+  "28.0": "Un floppy che ho comprato io\nnon lo riscriverei mai."
+ },
+ "room_04_04.lbs": {
+  "3.0": "Evvai!\nUn'altra sfida superata!",
+  "4.0": "Però... chi l'avrebbe detto\nche la porta si apriva così.",
+  "6.0": "Per risolvere i misteri\nnon bisogna fermarsi all'ovvio."
+ },
+ "room_04_04_b.lbs": {
+  "1.0": "『Il Caposezione Detective』\nè solo la prima parte, no?",
+  "3.0": "Il seguito dovrebbe uscire\npresto, ma ce la faranno...?",
+  "4.0": "Di sicuro adesso\nci stanno sudando sopra.",
+  "5.0": "Non sarà mica che...\n{m:1,15,0}{s:20}l'annunciano e poi non esce?{w:2d}",
+  "7.0": "Ah, ho partecipato al concorso\nper la maglietta di Controllero.",
+  "8.0": "Controllero, hai presente?\nLa mascotte di Game Fan.",
+  "10.0": "{s:1f}Chissà se la vinco...\nSarebbe mitico...{w:1e}"
+ },
+ "room_04_04_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_04_05.lbs": {
+  "3.0": "Il Game Fan di questo mese\nleggilo subito! Ma subito!!",
+  "6.1": "Aggiunta in 【Riviste】:\n『Game Fan Magazine 4/{d8}{d7}』!{w:96}{s:16}",
+  "10.0": "Finalmente ci siamo!\nArriva il gioco tanto atteso!!",
+  "12.0": "{s:1f}Il nuovo sparatutto\ndella TOMATO!!",
+  "14.0": "Se dici TOMATO,\ndici sparatutto.",
+  "16.0": "Con 『Star Prince』\nci sono andato fuori di testa.",
+  "18.0": "Ehi, aspetta...\nMa 『Star Prince』 lo conosci?",
+  "19.0.0": "Certo!",
+  "19.0.1": "No......",
+  "25.0": "Vieni dal futuro\ne lo conosci? Sei un mito!",
+  "26.0": "Il capolavoro che ha\nlanciato gli sparatutto!!",
+  "33.0": "{s:20}Come sarebbe, no?{w:1e}",
+  "34.0": "L'anno scorso\nci ho giocato fino alla nausea!",
+  "36.0": "Eri così preso dalle sfide\nche non te ne sei accorto?",
+  "37.0": "『Star Prince』 è lo sparatutto\nspassoso della TOMATO...",
+  "39.0": "quelli che hanno fatto\nWizman e Cosmic Gate.",
+  "41.0": "L'estate scorsa\nStar Prince andava a mille!",
+  "42.0": "E quest'anno la TOMATO\nfarà uscire un altro...",
+  "44.0": "sparatutto pazzesco, che farà\nimpazzire tutti uguale!!",
+  "46.0": "{s:1f}Eh, non vedo l'ora!{w:2d}",
+  "47.0": "Anche quest'estate spero\ndi incontrare il Maestro Abe!"
+ },
+ "room_04_06.lbs": {
+  "3.0": "Evvai!\nUn altro mistero risolto!!",
+  "5.0": "Il colpevole non sapeva\ndi essere il colpevole!",
+  "6.0": "Che caso intricato,\naltro che storie."
+ },
+ "room_04_06_b.lbs": {
+  "0.0": "Comunque...",
+  "2.0": "La schermata di caricamento\nprima della mappa è da urlo!",
+  "4.0": "Quella sì che è roba floppy!",
+  "5.0": "Il floppy è pure\npiù piccolo di una cassetta...",
+  "7.0": "e ha un sonoro bellissimo\ne ci sta dentro più roba, no?",
+  "8.0": "Magari uscissero\nsempre giochi su floppy.",
+  "14.0": "{s:21}CD?{w:1e} DVD?{w:1e}\nE che roba è?",
+  "16.0": "{s:1e}Nel futuro c'è roba che tiene\npiù di un floppy!?{w:3c}",
+  "18.0": "E allora che fine\nha fatto il floppy?",
+  "20.0": "Ah...{w:1e} non lo usa più\nnessuno da un pezzo...",
+  "21.0": "È il progresso, eh?\n{m:1,a,0}Era meglio non saperlo...{w:3c}"
+ },
+ "room_04_06_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_04_07.lbs": {
+  "1.0": "Senti, posso tirarmela\nun pochino con te?",
+  "3.0": "Ho vinto il premio\ndel concorso dell'altra volta!",
+  "5.0": "{s:1e}Tadaaan! Guarda!\nGuarda qua, guarda!!",
+  "6.0": "{s:1f}La maglietta di Controllero\ndi Game Fan Magazine!",
+  "8.0": "Non pensavo mica\ndi vincerla davvero.",
+  "11.1": "Nelle 【Impostazioni】 c'è\nuna maglietta nuova: la #01!{w:96}{g:16}",
+  "15.0": "Nelle 【Impostazioni】 del titolo\npuoi cambiare maglietta!",
+  "16.0": "Ovvio che la metto io!\nL'ho vinta io, no?"
+ },
+ "room_04_08.lbs": {
+  "3.0": "『Il Caposezione Detective』:\ntutte le sfide superate!",
+  "5.0": "Ora sì che si respira\naria di mistero!",
+  "7.0": "Chissà come va\na finire la storia?",
+  "9.0": "Non vedo l'ora\ndella seconda parte!"
+ },
+ "room_04_08_b.lbs": {
+  "0.0": "Allora? Com'è\nil Floppy Drive System?",
+  "2.0": "Attacchi un accessorio\nal GameCon e lo potenzi...",
+  "4.0": "{s:1f}Si apre un mondo di sogni!",
+  "5.0": "Sicuramente d'ora in poi\nusciranno un sacco di...",
+  "6.0": "ma proprio un sacco\ndi accessori!",
+  "8.0": "Se continui ad attaccarne...\nne viene fuori una bomba!",
+  "9.0": "Se li impili uno sull'altro,\nsempre più in alto...",
+  "11.0": "ti viene una Torre GameCon!!",
+  "12.0": "E impila impila, all'infinito,\nalla fine...",
+  "14.0": "si combina con tutto\ne diventa un Robot GameCon!"
+ },
+ "room_04_08_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_05_01.lbs": {
+  "2.0": "Eccolo, eccolo!\n『Gun Duel』!!",
+  "3.0": "Il nuovo sparatutto TOMATO\nche aspettavo da una vita!!",
+  "5.0": "L'ho già comprato, ovvio!\nInsieme a Game Fan Magazine!",
+  "8.1": "In 【Giochi】 c'è\nun gioco nuovo: 『Gun Duel』!{w:96}{s:16}",
+  "11.1": "Aggiunta in 【Riviste】:\n『Game Fan Magazine 5/{d8}{d7}』!{w:96}{s:16}",
+  "15.0": "Anche quest'anno arriva\nun'estate di fuoco!!",
+  "17.0": "Le sfide?\nQuelle possono aspettare!!",
+  "19.0": "Già che ci siamo,\ngiochiamo in due!",
+  "21.0": "Sennò perché ci sono\ndue controller, secondo te?"
+ },
+ "room_05_02.lbs": {
+  "3.0": "Grande!\nSfida superata!",
+  "4.0": "Bella partenza!\nPerò..."
+ },
+ "room_05_02_b.lbs": {
+  "1.0": "{s:20}Il fuoco automatico!?\nRoba da non credere!",
+  "2.0": "Il controller turbo\nche ho preso l'anno scorso...",
+  "4.0": "non serve più a niente!!",
+  "6.0": "Se nel gioco si spara\na raffica da solo...",
+  "8.0": "il Maestro Abe e la sua raffica\nrestano disoccupati!"
+ },
+ "room_05_02_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_05_03.lbs": {
+  "2.0": "I giochi della TOMATO sono\ndei kolossal di fantascienza!",
+  "3.0": "Ogni volta arrivano gli alieni\nad attaccarci...",
+  "5.0": "Ma gli alieni non imparano mai.\nLe prendono ogni volta!",
+  "7.0": "\"La Terra no! È pericolosa,\n meglio starne alla larga!\"",
+  "9.0": "...ma non ci arrivano mai?"
+ },
+ "room_05_04.lbs": {
+  "3.0": "Evvai!\nUn'altra sfida superata!",
+  "4.0": "Ci stai prendendo la mano\ncon 『Gun Duel』, eh?"
+ },
+ "room_05_04_b.lbs": {
+  "1.0": "Che combinazione di armi\nti piace in 『Gun Duel』?",
+  "2.0.0": "Potenti!",
+  "2.0.1": "Sicure!",
+  "8.0": "Potenti, eh? Quindi...\nla F o la L come principale.",
+  "9.0": "Se schivi bene i colpi nemici\no li distruggi coi tuoi spari...",
+  "11.0": "allora ha senso usare\nle armi più potenti.",
+  "13.0": "Per me è un po' troppo...",
+  "21.0": "Ti piacciono quelle sicure?\nCome me!",
+  "22.0": "Io metto la W come principale\ne la H come secondaria.",
+  "24.0": "I colpi prendono facile,\nli becchi pure mentre schivi.",
+  "25.0": "Se dai lati attaccano forte,\nscambio la W con la H."
+ },
+ "room_05_04_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_05_05.lbs": {
+  "2.0": "Fu.{w:a}.{w:a}.{w:a}fufufufufu.{w:a}.{w:a}.{w:1e}\n{m:1,10,0}Fusione! {s:1e}Fusione!!",
+  "4.0": "Che bel suono, eh?",
+  "6.0": "Cioè, la fusione!\nDue cuori diventano uno!!",
+  "7.0": "Se mi chiedi cos'è meglio,\nfusione o trasformazione...",
+  "9.0": "{s:20}la fusione, ovvio!",
+  "11.0": "...anche se la trasformazione\nnon è niente male.",
+  "13.0": "Tu quale preferisci?",
+  "14.0.0": "Tutte e due!!",
+  "14.0.1": "Fa lo stesso...",
+  "20.0": "{s:1e}Non ci avevo pensato!!",
+  "21.0": "Se vanno bene tutte e due...\nallora si trasforma e si fonde!",
+  "23.0": "Tu sì che te ne intendi!",
+  "24.0": "Ho preso Game Fan Magazine,\nleggilo pure prima tu!",
+  "32.0": "Non dire fa lo stesso...\nChe mosciume!",
+  "34.0": "Fusione e trasformazione\nsono il sogno dei ragazzini!!",
+  "36.0": "{s:20}Game Fan Magazine l'ho preso,\nma a te non lo faccio leggere!",
+  "40.1": "Aggiunta in 【Riviste】:\n『Game Fan Magazine 6/{d8}{d7}』!{w:96}{s:16}",
+  "43.0": "Ah, già... A proposito,\nda Wakuwaku Boy...",
+  "44.0": "si può provare\nun gioco nuovo!",
+  "47.1": "Da Wakuwaku Boy è arrivato\n『Rally King EX』!{w:96}{s:16}"
+ },
+ "room_05_06.lbs": {
+  "3.0": "I nostri cuori sono uno solo!",
+  "4.0": "Con la forza di tutti e due\nabbiamo superato la sfida!"
+ },
+ "room_05_06_b.lbs": {
+  "0.0": "Cambiando discorso,\nnelle riviste di videogiochi...",
+  "2.0": "a volte in regalo ci sono\ngli adesivi per le cassette.",
+  "4.0": "Chi li appiccica sulle cassette\nè un dilettante.",
+  "5.0": "Si staccano dagli angoli\ne si sporcano sempre di più.",
+  "7.0": "E chi scrive il suo nome\ndietro la cassetta, beh...",
+  "9.0": "quello è un dilettante vero.\nIo non lo farei mai.",
+  "11.0": "{s:20}Io il mio nome lo scrivo\nsulla console, mica sul gioco."
+ },
+ "room_05_06_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_05_07.lbs": {
+  "1.0": "Hai presente quando\nlo schermo scorre a tutta?",
+  "3.0": "{s:1f}È una bomba!",
+  "5.0": "Mi sento l'adrenalina\nche schizza a mille!",
+  "7.0": "Certo, va così veloce\nche cosa succeda...",
+  "9.0": "per una schiappa come me\nnegli sparatutto è un mistero."
+ },
+ "room_05_08.lbs": {
+  "3.0": "Evvai!",
+  "4.0": "Con questa le sfide\ndi 『Gun Duel』 sono finite!",
+  "6.0": "Chissà il prossimo gioco?\nNon sto più nella pelle!"
+ },
+ "room_05_08_b.lbs": {
+  "0.0": "Le sfide di 『Gun Duel』\nsaranno anche finite...",
+  "2.0": "{s:1f}ma la sfida al record\nè appena cominciata!{w:14}",
+  "4.0": "Quando ti va,\nrigiochiamo a 『Gun Duel』!"
+ },
+ "room_05_08_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_06_01.lbs": {
+  "2.0": "Eh?\nNiente sfida stavolta?",
+  "3.0": "Che delusione, però.",
+  "5.0": "E io che ho preso il seguito\ndi 『Il Caposezione Detective』.",
+  "8.1": "In 【Giochi】\nc'è un gioco nuovo...{e}『Il Caposezione Detective\n- Parte seconda』!{w:96}{s:16}",
+  "11.0": "Ho preso pure la rivista,\nper gli indizi dei misteri!",
+  "14.1": "Aggiunta in 【Riviste】:\n『Game Fan Magazine 8/{d8}{d7}』!{w:96}{s:16}",
+  "18.0": "Muoio dalla voglia di sapere\ncome va avanti la storia...",
+  "20.0": "Se non c'entra con le sfide,\npazienza......",
+  "21.0": "Chissà che gioco toccherà\nalla prossima sfida?",
+  "23.0": "Non vedo già l'ora!"
+ },
+ "room_06_02_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_06_04_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_06_06_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_06_08_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_07_02_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_07_04_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_07_06_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_07_08_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_07_01.lbs": {
+  "2.0": "{s:1f}Tadaaan!\nHo comprato il GameCon Mini!",
+  "3.0": "E il gioco, ovvio,\nè 『Triotos』!",
+  "6.1": "In 【Giochi】 c'è\nun gioco nuovo: 『Triotos』!{w:96}{s:16}",
+  "10.0": "{s:1e}Piccolo! È piccolissimo!\nE la cassetta.{w:a}.{w:a}.{w:a} {m:1,13,0}{s:1e}minuscola!!{w:2d}",
+  "12.0": "Così piccolo, e ci giochi\na dei giochi bellissimi!",
+  "13.0": "Già col floppy mi ero stupito\nche i giochi fossero piccoli...",
+  "15.0": "ma stavolta pure la console\nè diventata piccolissima.",
+  "17.0": "Questa sì che è un'invenzione!\nGli darei il premio Nobel!",
+  "19.0": "Ah, già... ho una notizia\nche ti farà felice!",
+  "20.0": "Il papà ha rimediato\nun GameCon Mini e Triotos.",
+  "22.0": "Da dove li abbia presi,\nnon l'ha mica detto.",
+  "24.0": "Così abbiamo due console\ne due giochi!",
+  "26.0": "Cioè, con Triotos\npossiamo sfidarci a due.",
+  "27.0": "Dopo ci scontriamo!",
+  "28.0": "Ho preso anche il nuovo\nGame Fan Magazine...",
+  "29.0": "è tutto pronto!",
+  "32.1": "Aggiunta in 【Riviste】:\n『Game Fan Magazine 7/{d8}{d9}』!{w:96}{s:16}",
+  "36.0": "Però... una console\ntutta per sé...",
+  "38.0": "Essere nato in un'epoca così...\nche emozione, davvero!",
+  "40.0": "Per non confonderla con altre,\nscrivo il nome sulla cassetta!"
+ },
+ "room_07_02.lbs": {
+  "3.0": "Grande!\nSfida superata!",
+  "5.0": "A forza di stare a testa bassa\nmi fa un po' male il collo.",
+  "6.0": "Comunque..."
+ },
+ "room_07_02_b.lbs": {
+  "1.0": "Il GameCon Mini è fortissimo!\nSi gioca dappertutto!",
+  "3.0": "Con questo puoi giocare\nanche fuori casa!",
+  "4.0": "E non devo più litigarmi\nla TV con la mamma.",
+  "6.0": "È un'invenzione!\nAnzi.{w:f}.{w:f}.{w:f} {m:1,c,0}{s:1e}una rivoluzione!!{w:2d}"
+ },
+ "room_07_03.lbs": {
+  "1.0": "La sfida?\nAspetta un attimo!",
+  "2.0": "In Triotos infinito\nsono arrivato a buon punto.",
+  "4.0": "{s:1e}Ah!!!!{w:2d}",
+  "6.0": "No! Le pile si scaricano!\nMamma! Portami le pile!",
+  "7.0": "Mamma! Presto! Sbrigati!\nNooo, si scarica, si scarica...",
+  "9.0": ".................\nAaah, pile scariche...",
+  "12.0": "Ultimamente consumi\ntroppe pile, tu!",
+  "13.0": "Le pile te le tolgo\ndalla paghetta!!",
+  "17.0": "In casa era meglio giocare\ncon l'alimentatore..."
+ },
+ "room_07_04.lbs": {
+  "3.0": "Un'altra superata!\nÈ uscita una roba pazzesca!"
+ },
+ "room_07_04_b.lbs": {
+  "0.0": "Niente da fare...\nNon c'è niente da fare...",
+  "2.0": "Triotos è pericoloso...",
+  "4.0": "Ha uno strano fascino,\nci giochi senza smettere mai.",
+  "6.0": "Pare che l'abbia inventato\nuno scienziato di Praga.",
+  "8.0": "Ma Praga, poi, dove sta\nrispetto al Giappone?",
+  "9.0.0": "A ovest!",
+  "9.0.1": "A est!",
+  "17.0": "Che sia a ovest o a est,\nsiccome la Terra è rotonda...",
+  "19.0": "{s:20}va bene in tutti e due i casi!\nNon rispondere a caso!!"
+ },
+ "room_07_05.lbs": {
+  "1.0": "Anche questo mese ho preso\nla rivista di giochi nuova.",
+  "4.1": "Aggiunta in 【Riviste】:\n『Game Fan Magazine 5/{d9}{d0}』!{w:96}{s:16}",
+  "7.0": "Finalmente da Wakuwaku Boy\nè arrivato QUEL gioco!",
+  "8.0": "Quel gioco, sì!\n『Star Prince SA』!!",
+  "10.0": "{s:1f}L'edizione speciale\nfatta apposta per i tornei!",
+  "13.1": "Da Wakuwaku Boy è arrivato\n『Star Prince SA』!{w:96}{s:16}",
+  "17.0": "Triotos l'ha fatto la Gears.\nQuelli di Haggleman!",
+  "19.0": "Tu da Wakuwaku Boy\nHaggleman l'hai provato?",
+  "21.0": "Pare che in Triotos ci sia pure\nun personaggio di Haggleman.",
+  "23.0": "Com'era... quella piccolina.\nEhm... come si chiamava...",
+  "25.0": "Coso-ina.\nSì! Coso-ina!",
+  "26.0": "Aveva il nome di un pezzo\ndi qualche macchinario...",
+  "28.0": "Dai, sparami a caso\nun pezzo di un macchinario!",
+  "29.0.0": "Pistoncina!",
+  "29.0.1": "Turbovalvolina!",
+  "35.0": "Mmh, non mi pare...",
+  "37.0": "Però suona carino.\nVa bene Pistoncina.",
+  "39.0": "D'ora in poi Mollina\nsi chiama Pistoncina!",
+  "47.0": "{s:20}E che pezzo sarebbe!?\nTroppo complicato!!",
+  "49.0": "E poi un nome lungo così...\n{m:1,15,0}{s:20}è nobile, per caso!?"
+ },
+ "room_07_06.lbs": {
+  "3.0": "{s:1e}Spariti!{w:1e}\nSpariti tutti in un colpo!!"
+ },
+ "room_07_06_b.lbs": {
+  "1.0": "La Line Spark è fortissima!",
+  "2.0": "Spariscono tutti i blocchi\ncon lo stesso simbolo!",
+  "4.0": "{s:1f}Che soddisfazione!\nTi senti proprio bene!",
+  "6.0": "Però quando ci provo io,\nesagero e ne impilo troppi...",
+  "8.0": "e finisco in\nGamme Ovvera...",
+  "9.0": "Forse vuol dire che fare\ngli ingordi non paga mai."
+ },
+ "room_07_07.lbs": {
+  "2.0": "La mamma mi ha sequestrato\nil GameCon Mini...",
+  "4.0": "No, no! Non è che\nmi ha sgridato o roba simile.",
+  "6.0": "La mamma è andata\nin fissa con Triotos...",
+  "8.0": "Il mio GameCon Mini\nse l'è preso tutto lei!",
+  "10.0": "L'altro giorno, in due,\nmi ha fatto a pezzi...{w:1e}",
+  "12.0": "La mamma...{w:14} è fortissima."
+ },
+ "room_07_08.lbs": {
+  "3.0": "L'avversario era tosto?\nIo perdo sempre...",
+  "4.0": "Lo so che devo allenarmi,\ne mi alleno sempre, però..."
+ },
+ "room_07_08_b.lbs": {
+  "1.0": "Niente da fare... pure in sogno\nsto lì a impilare triomini...",
+  "3.0": "Questo blocco lo metto qui...\npoi faccio sparire il prossimo...",
+  "5.0": "...ultimamente faccio\nsolo sogni così.",
+  "6.0": "E poi.{w:a}.{w:a}.{w:a}\nGamme Ovvera pure in sogno.",
+  "8.0": "Almeno nei sogni\npotrebbe andarmi bene, no?"
+ },
+ "room_08_01.lbs": {
+  "2.0": "Tieni. Ho comprato anche\nquesto mese il Game Fan.",
+  "5.1": "Aggiunta a 【Riviste】:\n『Game Fan Magazine 1/{d9}{d2}』!{w:96}{s:16}",
+  "9.0": "Eh eh eh......",
+  "11.0": "Lo so, lo so.{w:14}\nNon serve che lo dici.",
+  "13.0": "Ho capito cosa vuoi dire!",
+  "15.0": "È quella cosa che aspettavi\nda una vita, vero!?",
+  "16.0": "Ebbene...{w:a}...{w:a}...{w:14} {m:1,c,0}{s:1f}la stanza\nè stata rinnovata!!{w:2d}",
+  "18.0": "...Eh?\nTutto qui come reazione?",
+  "20.0": "C'è la TV nuova, no?\nCe ne sono di cose nuove!",
+  "31.0": "Ah... quello.\nCerto che l'ho comprato!",
+  "33.0": "Dopo un rinvio dietro l'altro,\n『Guadia Quest Saga』...",
+  "35.0": "{s:1e}Finalmente!{w:2d}",
+  "37.0": "{s:1e}Alla buon'ora!{w:2d}",
+  "39.0": "{s:1e}Era ora!!{w:2d}",
+  "41.0": "{s:1f}...è uscito~♪\nNon vedevo l'ora!",
+  "44.1": "Aggiunto a 【Giochi】:\n『Guadia Quest Saga』!{w:96}{s:16}",
+  "48.0": "『Guadia Quest』 1 e 2\nerano troppo belli, quindi...",
+  "50.0": "anche stavolta mi aspetto\ngrandi cose!",
+  "52.0": "È per il GameCon Mini Color,\nquindi è tutto a colori!",
+  "54.0": "È come portarsi dietro\nil GameCon!",
+  "56.0": "Dai, proviamolo subito!"
+ },
+ "room_08_02.lbs": {
+  "3.0": "Sfida superata!\nGrande, ce l'hai fatta!"
+ },
+ "room_08_02_b.lbs": {
+  "1.0": "Con questo gioco si possono\nscambiare i dati col cavo link.",
+  "3.0": "Si scambiano i Guadia,\nquindi proviamo, dai.",
+  "4.0": "La tua cassetta\nè la versione \"Luce\"...",
+  "5.0": "e la mia cassetta\nè la versione \"Ombra\".",
+  "7.0": "Pare che i Guadia che escono\nsiano un po' diversi, quindi...",
+  "9.0": "{s:1f}non vedo l'ora di scambiarli♪",
+  "11.0": "Due cassette diverse?\nPensavo fosse una fregatura...",
+  "13.0": "invece c'era questo bel gusto.{w:14}\nQuesta è una novità!"
+ },
+ "room_08_02_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_08_03.lbs": {
+  "1.0": "Ma perché gli eroi\ndi questo mondo...",
+  "3.0": "si beccano sempre\ni lavori più pericolosi?",
+  "5.0": "Sono troppo buoni?\nNon sanno proprio dire di no?",
+  "7.0": "Ogni tanto dovrebbero\nimparare a dire di no, dico io."
+ },
+ "room_08_04.lbs": {
+  "3.0": "Evvai~!\nUn'altra sfida superata!"
+ },
+ "room_08_04_b.lbs": {
+  "1.0": "Senti... tu che ne pensi\ndi far salire di livello?",
+  "2.0.0": "Che noia...",
+  "2.0.1": "Mi diverte!!",
+  "8.0": "Vero? Ci vuole\nuna vita, non se ne può più.",
+  "9.0": "Se invece di livellare\nvai in giro a esplorare...",
+  "10.0": "vai avanti più in fretta,\ne alla fine il livello sale...",
+  "12.0": "solo vantaggi, insomma.",
+  "14.0": "Cosa? Che succede\nse il gruppo viene sterminato?",
+  "16.0": "Chi se ne importa.",
+  "18.0": "Se hai paura di morire\nche avventura è{s:20}, scusa!?",
+  "26.0": "Vero? Livellare piano piano\nè uno spasso, eh!",
+  "27.0": "In Guadia Quest 1\nio sono arrivato al livello 50.",
+  "29.0": "Nessuno da battere, ormai,\nma ero diventato fortissimo!"
+ },
+ "room_08_04_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_08_05.lbs": {
+  "2.0": "1000 Mane, eh~.\nCome li mettiamo da parte?",
+  "3.0": "Però se superi questa sfida\nti restano i soldi, no?",
+  "5.0": "Già mi chiedo come spenderli,\nquei 1000 Mane~.",
+  "7.0": "Tu cosa compreresti prima,\nle armi o l'armatura?",
+  "8.0.0": "Le armi!",
+  "8.0.1": "L'armatura!",
+  "14.0": "Allora ti piace osare!",
+  "16.0": "Armi nuove e giù botte\na tutti i nemici!",
+  "23.0": "Allora vai sul sicuro!",
+  "24.0": "Armatura nuova, così\nl'avventura è più sicura.",
+  "27.0": "Ho proprio quello che\nfa al caso tuo!",
+  "28.0": "Il nuovo Game Fan!\nUsalo per la soluzione!",
+  "31.1": "Aggiunta a 【Riviste】:\n『Game Fan Magazine 3/{d9}{d2}』!{w:96}{s:16}"
+ },
+ "room_08_06.lbs": {
+  "3.0": "Che forza!\nUn'altra sfida superata!!"
+ },
+ "room_08_06_b.lbs": {
+  "0.0": "Facendo patti coi Guadia nuovi\nla squadra si allarga, ma...",
+  "1.0": "il primo che ho preso\nnon riesco proprio a toglierlo...",
+  "3.0": "Ne ho passate tante con lui...\nA te non succede?",
+  "4.0.0": "Anche a me...",
+  "4.0.1": "Cambio coi forti!",
+  "10.0": "Vero!?\nLo sapevo, succede!!",
+  "12.0": "È un gioco, quindi è meglio\nessere efficienti, però...",
+  "14.0": "contano anche i ricordi\ne roba del genere, no?",
+  "16.0": "...Poi alla fine ingoio le lacrime\ne lo cambio con uno più forte.",
+  "24.0": "Ragioni proprio da moderni~.\nChe cinismo!{w:14}"
+ },
+ "room_08_06_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_08_07.lbs": {
+  "2.0": "Io quando scappo dai nemici\npesto il tasto come un matto.",
+  "4.0": "Perché?{w:14} Ho l'impressione\nche così si scappi meglio.",
+  "5.0": "Faccio così fin da\nGuadia Quest 1.",
+  "6.0": "Ci sono cose che credi a tutti\ni costi, senza sapere perché.",
+  "8.0": "E non servono a niente......\nChe cosa sono, poi?",
+  "10.0": "È davvero un mistero~."
+ },
+ "room_08_08.lbs": {
+  "3.0": "Sfide di 『Guadia Quest Saga』\ntutte superate!"
+ },
+ "room_08_08_b.lbs": {
+  "1.0": "Anche stavolta Guadia\nha una storia grandiosa!",
+  "3.0": "Non vedo l'ora di sapere\ncome va a finire!",
+  "4.0": "Io intanto continuo\na giocarci un po' alla volta.",
+  "6.0": "Dicono che ci sono Guadia\nnascosti anche nella mappa...",
+  "8.0": "Questo gioco ha ancora\nun sacco da offrire!",
+  "10.0": "A proposito, nell'ultimo\nGame Fan Magazine c'era...",
+  "11.0": "il concorso dei Guadia in palio,\ne ho partecipato anch'io!",
+  "12.0": "Va be', se vinco\nlo faccio vedere anche a te!",
+  "14.0": "Scambiarlo?",
+  "16.0": "{s:20}Se lo scambio\nnon è più mio, no!?",
+  "18.0": "Se vinco, a te\nlo faccio solo vedere!!"
+ },
+ "room_08_08_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_09_01.lbs": {
+  "2.0": "Oggi ho un sacco di cose\nda farti vedere!",
+  "4.0": "Prima di tutto...\nl'ultimo numero di Game Fan...",
+  "7.1": "Aggiunta a 【Riviste】:\n『Game Fan Magazine {d1}{d0}/{d9}{d2}』!{w:96}{s:16}",
+  "10.0": "E il pezzo forte di oggi è...\n{m:1,c,0}{s:1e}questo!!!{w:2d}",
+  "11.0": "{s:1f}『Super Demon Returns』\ne il Super GameCon!!",
+  "13.0": "Il Super GameCon\nè super davvero!",
+  "14.0": "Grafica, sonoro...\nè tutto più potente!",
+  "16.0": "Non c'è paragone con\nil lettore di floppy di allora!",
+  "18.0": "Anche il prezzo è potenziato...\nCi stava un gioco solo...",
+  "20.0": "Ma con questo\nc'è da giocare per un pezzo!!",
+  "22.0": "Va be', detto da me\nnon sono molto convincente...",
+  "24.0": "quindi giocaci subito\ne guarda coi tuoi occhi!!",
+  "27.1": "Aggiunto a 【Giochi】:\n『Super Demon Returns』!{w:96}{s:16}"
+ },
+ "room_09_02.lbs": {
+  "3.0": "Grande!\nSfida superata!"
+ },
+ "room_09_02_b.lbs": {
+  "1.0": "Ma hai visto il titolo!?\nGira e fa {m:1,c,0}{s:1e}SCIAK!{w:2d}!!",
+  "3.0": "{s:1f}Un effetto così sul GameCon\nnon l'avevo mai visto!",
+  "4.0": "E poi escono\ncerti blocchi giganti...",
+  "6.0": "e romperli come niente\nè una goduria!",
+  "7.0": "Tirare fuori roba così grossa\ncome se niente fosse...",
+  "9.0": "e poterla distruggere\ncosì facilmente...",
+  "10.0": "Che gioco spettacolare~.",
+  "12.0": "Roba da Degoichi, cresciuta\nnelle grandi terre del nord!!"
+ },
+ "room_09_02_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_09_03.lbs": {
+  "3.0": "Ho... {w:a}ho vi...{w:a} vi...{w:a}\nvivivivivivivivi!!!{w:14}",
+  "10.0": "{s:1e}HO VINTOOOOOOOOO!!!{w:14}",
+  "11.0": "{s:1e}Ho vinto un Guadiaaaa!!{w:1e}",
+  "13.0": "Il concorso su Game Fan\ndi 『Guadia Quest Saga』...",
+  "15.0": "{s:1f}quello dei Guadia in palio...\nl'ho vinto!!{w:2d}",
+  "22.0": "E c'è pure\nuna bella notizia per te!!",
+  "23.0": "Ho partecipato anche\ncol nome della mamma, e...",
+  "25.0": "ha vinto anche quello!!",
+  "31.0": "Dei Guadia in regalo\nquindi ne ho due...",
+  "32.0": "uno lo do a te!",
+  "34.0": "Te lo passo la prossima\nvolta che facciamo scambi!"
+ },
+ "room_09_04.lbs": {
+  "3.0": "Evvai~!\nUn'altra sfida superata!"
+ },
+ "room_09_04_b.lbs": {
+  "1.0": "Però questo gioco è\nproprio un percorso a ostacoli.",
+  "3.0": "Sembra fattibile,{w:14} e invece no,{w:14}\nma forse in qualche modo sì...{w:14}",
+  "5.0": "Ti fa intravedere cose così,\ned è lì che ti frega~.",
+  "7.0": "E quando pensi \"ce la faccio?\"{w:1e}\ne ci provi...",
+  "9.0": "non ci arrivi per un pelo\ne ti fanno fuori...",
+  "11.0": "Con un'altra pensata\nforse ce la farei, però~.",
+  "12.0": "Nei livelli, oltre alle gemme,\npare ci sia altro di nascosto...",
+  "14.0": "quindi dove ti incuriosisce\ncontrolla bene dappertutto!"
+ },
+ "room_09_04_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_09_05.lbs": {
+  "2.0": "Da Wakuwaku Boy, in prova,\nc'era 『Triotos DX』!",
+  "3.0": "Quello a cui abbiamo giocato\nun sacco sul GameCon Mini...",
+  "5.0": "{s:1f}『Triotos』 potenziato,\nin versione Super GameCon!",
+  "6.0": "Dopo andiamo a provarlo.",
+  "9.1": "Aggiunto da Wakuwaku Boy:\n『Triotos DX』!{w:96}{s:16}",
+  "13.0": "A proposito, hanno rapito\ndi nuovo la principessa.",
+  "15.0": "Demon è davvero\nuna frana a stare attento.",
+  "17.0": "Non ha imparato niente\ndall'altra volta?",
+  "18.0": "La principessa la sa salvare,\nma proteggerla proprio no.",
+  "20.0": "Secondo te come si fa a\nnon fargliela rapire più?",
+  "21.0.0": "Fare piazza pulita",
+  "21.0.1": "Lasciarla...",
+  "27.0": "{s:1e}Che paura!{w:1e}\nMa che dici!",
+  "29.0": "{s:20}Risolvila in modo\nun po' più pacifico, dai.",
+  "37.0": "{s:20}Così non la proteggi!\nFai solo finta di non vedere.",
+  "39.0": "Appena diventa una seccatura\nla molli subito?",
+  "41.0": "Ma che ragionamento è?\nRoba da rubacuori!",
+  "45.1": "Aggiunta a 【Riviste】:\n『Game Fan Magazine {d1}{d1}/{d9}{d2}』!{w:96}{s:16}"
+ },
+ "room_09_06.lbs": {
+  "3.0": "Ce l'abbiamo fatta!\nSfida superata!!",
+  "5.0": "Si ingozza solo di mele...\nMa non si stufa mai?"
+ },
+ "room_09_06_b.lbs": {
+  "1.0": "A proposito...\nla usi la Super Spin?",
+  "2.0": "Quei blocchi giganti...",
+  "5.0": "{s:1e}BRUM BRUM BRUM BRUM!!!{w:2d}",
+  "8.0": "...e vanno in pezzi.\nChe goduria.",
+  "10.0": "{s:1f}Quella sì che è roba super~."
+ },
+ "room_09_06_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_09_07.lbs": {
+  "2.0": "『Super Demon Returns』\nè lungo da dire, eh.",
+  "3.0": "Meglio inventarsi\nun nome abbreviato.",
+  "5.0": "Tu come lo\nchiameresti?",
+  "6.0.0": "SuperRet",
+  "6.0.1": "Super Demon Re...",
+  "12.0": "E Demon dov'è finito?",
+  "13.0": "Il protagonista è un demone,\nquindi Demon va tenuto.",
+  "15.0": "Io dico \"Demon Returns\".\nSemplice, no?",
+  "21.0": "È tornato il titolo del primo.",
+  "29.0": "Aspetta aspetta aspetta!!\nHo appena detto che è lungo!",
+  "31.0": "{s:20}Non fissarti a chiamarlo\ncol nome ufficiale!"
+ },
+ "room_09_08.lbs": {
+  "3.0": "Anche il boss era più grosso\nche nel primo!",
+  "4.0": "Pensavo che stavolta\nci lasciassi le penne pure tu...",
+  "6.0": "e invece...\nsei un mito...!"
+ },
+ "room_09_08_b.lbs": {
+  "0.0": "Con questo anche le sfide\ndi questo gioco sono finite.",
+  "2.0": "{s:1f}Non per niente\nsi chiama Super!",
+  "3.0": "Però...",
+  "4.0": "ne è passato di tempo\nda quando stai qui da me...",
+  "6.0": "Se resti qui, poi riesci\na tornare nella tua epoca?",
+  "8.0": "Mi sto pian piano abituando\na vederti qui.",
+  "10.0": "Chissà quando riuscirai\na tornare indietro...{w:1e}",
+  "15.1": "Nelle 【Impostazioni】 c'è\nuna maglietta nuova: la #24!{w:96}{g:16}"
+ },
+ "room_09_08_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_10_01.lbs": {
+  "2.0": "Ah, così~.\nNon è ancora finita......",
+  "4.0": "『Wizman』... È da un pezzo\nche non ci gioco.",
+  "5.0": "Se non ti ricordi\nbene 『Wizman』...",
+  "7.0": "allenati per bene, eh.",
+  "8.0": "C'è anche il Game Fan nuovo,\nmagari ti torna utile.",
+  "11.1": "Aggiunta a 【Riviste】:\n『Game Fan Magazine 3/{d9}{d3}』!{w:96}{s:16}",
+  "15.0": "{s:1f}Resta ancora un po'\na giocare da me, dai."
+ },
+ "room_10_02.lbs": {
+  "3.0": "Grande!",
+  "4.0": "Qualunque cosa fai\nti riesce sempre bene~♪"
+ },
+ "room_10_02_b.lbs": {
+  "1.0": "Anche a giocarci oggi,\n『Wizman』 resta 『Wizman』!",
+  "3.0": "Però i giochi di una volta\nerano proprio semplici...",
+  "5.0": "Senza accorgercene, i giochi\nsono arrivati lontanissimo.",
+  "6.0": "Noi che giochiamo\nda sempre fino a oggi...",
+  "7.0": "e abbiamo vissuto in diretta\ntutti i progressi dei giochi...",
+  "9.0": "{s:1f}siamo, come dire,\ntestimoni viventi della storia!",
+  "11.0": "...Ho appena detto{w:14}\nuna gran bella frase, no?",
+  "13.0": "Puoi pure segnartela."
+ },
+ "room_10_02_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_10_03.lbs": {
+  "2.0": "{s:1e}Cambia il gioco!{w:2d}\nChe seccatura~.",
+  "4.0": "Io e te ci sfidiamo,\ne se vinci tu è fatta, giusto?",
+  "5.0.0": "Ti stendo!!",
+  "5.0.1": "Vacci piano!",
+  "12.0": "Oh!\nHai voglia di menare, eh!?",
+  "14.0": "Se la metti così, neanche io\nci andrò piano, sappilo!",
+  "16.0": "{s:20}Battiamoci lealmente,\nda veri sfidanti!!",
+  "24.0": "Piano?\nMa che stai dicendo?",
+  "26.0": "{s:20}Te lo scordi!",
+  "28.0": "Col mio pugno invincibile\n{s:1e}ti faccio fare BADABUM!{w:1e}"
+ },
+ "room_10_04.lbs": {
+  "3.0": "Ne hai fatta di strada~.",
+  "5.0": "Non ho più niente\nda insegnarti...!",
+  "11.0": "Anche se, a pensarci,\nnon ti ho mai insegnato nulla!"
+ },
+ "room_10_04_giveup.lbs": {
+  "9.0": "Finalmente hai capito\nche con me non puoi vincere!",
+  "11.0": "Però avevano detto che\nnon si poteva arrendersi...",
+  "12.0": "e invece, alla fine,\nla resa l'hanno accettata.",
+  "14.0": "Quindi si può fare, eh."
+ },
+ "room_10_05.lbs": {
+  "2.0": "Stavolta tocca a 『Gun Duel』.",
+  "4.0": "Si può fare anche in due:\nti aiuto a cercare i pannelli?",
+  "5.0.0": "Grazie!",
+  "5.0.1": "No, grazie...",
+  "11.0": "Evvai!",
+  "12.0": "Collaboriamo noi due\ne la superiamo in un attimo!",
+  "14.0": "Farò così tante faville\nche a te non resterà niente!",
+  "22.0": "Eeeh.\nMa dai, così no~.",
+  "23.0": "Anche per finta,\ndimmi di \"sì\", no?",
+  "25.0": "Ma che razza di amicizia è?"
+ },
+ "room_10_06.lbs": {
+  "3.0": "Evvai~!\nUn'altra sfida superata!!",
+  "4.0": "Trovare i pannelli nascosti\nè stata una bella faticaccia."
+ },
+ "room_10_06_b.lbs": {
+  "1.0": "A proposito, me l'ha detto\nun amico...",
+  "2.0": "i giochi cominceranno\na uscire su CD!",
+  "4.0": "E pare che usciranno\nun sacco di console nuove!",
+  "5.0": "Le chiamano\n\"le 32 bit\", a quanto pare.",
+  "7.0": "Ma cos'hanno di così\nspeciale \"le 32 bit\"?",
+  "8.0.0": "Che filmati!",
+  "8.0.1": "Che prezzi!",
+  "14.0": "Filmati? Che c'entrano?\nStiamo parlando di giochi.",
+  "16.0": "No, appunto, giochi.\nI filmati sono film, no?",
+  "18.0": "Non ci capiamo~.\nNon ha senso.",
+  "19.0": "Io sto parlando di giochi.",
+  "27.0": "I prezzi sono da paura?\nCioè... quanto costano?",
+  "33.0": "Caro! {s:1e}Carissimooo!!{w:14}\nCon la paghetta non ci arrivo!",
+  "34.0": "E di \"32 bit\" ce n'è di tanti\ntipi, una per ogni marca, no?",
+  "36.0": "Non so proprio\nquale comprare......",
+  "38.0": "È una scelta importante,\nche ti cambia la vita...!"
+ },
+ "room_10_06_giveup.lbs": {
+  "9.0": "Ti arrendi, eh?\nChe peccato......{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Alla prossima sfida\nci metti tutta la grinta e via!"
+ },
+ "room_10_07.lbs": {
+  "2.0": "Questa è l'ultima...",
+  "7.0": "Perché tu superi la sfida\ne torni nella tua epoca...",
+  "9.0": "ti do una mano io!\nNon devi preoccuparti!!",
+  "10.0": "Allora...{w:a}...{w:a}...{w:a} {m:1,c,0}{s:1f}diamoci dentro!{w:14}"
+ },
+ "room_10_08.lbs": {
+  "3.0": "{s:1f}Finito~!{w:2d}\nCosì è proprio tutto concluso!"
+ },
+ "room_10_08_b.lbs": {
+  "0.0": "Ah... già......",
+  "2.0": "Adesso te ne torni\na casa, vero...{w:3c}",
+  "4.0": "Me n'ero completamente\ndimenticato, fino a ora.",
+  "6.0": "Senti...\ne se non tornassi?",
+  "7.0": "Potresti restare qui\nper sempre.",
+  "9.0": "Ma sì!\nRestatene qui e basta.",
+  "10.0": "...{w:f}...{w:f}...{w:f}Scherzo.\n{m:1,11,0}Scherzo, scherzo!{w:14} Scherzavo!",
+  "11.0": "Non serve a niente\nmetterti in difficoltà.",
+  "12.0": "Giocare con {p}\nè stato proprio uno spasso.",
+  "14.0": "Questo è vero.",
+  "16.0": "Hai notato che ho appena\ndetto il tuo nome per bene?",
+  "17.0": "Non l'avevo mai detto\nguardandoti in faccia.",
+  "19.0": "Mi vergogno un po'.\nMi fa tipo il solletico.",
+  "20.0": "Ma tanto è l'ultima volta...\nquindi ci ho provato.",
+  "22.0": "Ehi, {p}...",
+  "24.0": "Oh, {p}!\n{p}{w:14} {p}!!{w:14}",
+  "26.0": "{p}――――――――――!!\n{w:1e}{p}――――――――――!!{w:1e}",
+  "28.0": "Ho recuperato in un colpo\ntutte le volte di prima.",
+  "30.0": "Adesso sono proprio sazio.\nIl tuo nome non lo dico più.{w:14}",
+  "32.0": "Allora, un giorno\ngiochiamo ancora insieme!",
+  "33.0": "Anche se saremo lontani,\nio e {p} siamo amici!",
+  "35.0": "Allora... ci vediamo♪",
+  "40.1": "Nuova voce \"Accendi!\" #45\nnelle 【Impostazioni】!{w:96}{g:16}"
+ },
+ "room_10_08_giveup.lbs": {
+  "9.0": "Che finale fiacco~.\nEra l'ultima, eh?{w:2d}",
+  "11.0": "Dai...{w:1e} non buttarti\ngiù così.",
+  "13.0": "Non ti faccio una colpa\nse non riesci a superarla.",
+  "15.0": "Nei giochi non conta\nsolo arrivare in fondo.",
+  "16.0": "Anche godersi solo le parti\nche ti piacciono va benissimo."
+ },
+ "room_11_01.lbs": {
+  "4.0": "Eh? Ma tu...{w:a}...{w:a}...{w:a}\nnon dovevi tornare a casa?",
+  "6.0": "Torna a casa, su!\nDai, va' a casa e basta.",
+  "8.0": "Non ho mica preparato\nla cena anche per te.",
+  "9.0": "Pensavo fosse l'ultima volta\ne ho fatto un sacco di cose.",
+  "11.0": "Tutto rovinato.",
+  "12.0": "Ho detto \"ci vediamo♪\" e...\n{m:1,15,0}ci {s:20}rivediamo subito!",
+  "14.0": "Uffa! Che figuraccia!\nMa dai! Che vergogna!!",
+  "15.0": "......................\n.....................",
+  "16.0": "Ma davvero non torni\ne resti qui?",
+  "18.0": "Non è che te ne andresti?",
+  "19.0.0": "Me ne vado!",
+  "19.0.1": "Resto qui!",
+  "21.0": "Dici così, ma tanto\nnon te ne vai, vero?",
+  "24.0": "No, basta,\nvattene a casa, su.",
+  "26.0.0": "Me ne vado!",
+  "26.0.1": "Resto qui!",
+  "28.0": "E come torni?\nLo sai come si fa?",
+  "30.0": "Se sapevi come tornare\nl'avresti fatto prima.",
+  "33.0": "Non torni~?\nEeeh, davvero~?",
+  "35.0.0": "Me ne vado!",
+  "35.0.1": "Resto qui!",
+  "36.0": "Non sai come tornare, vero?\nOrmai è impossibile.",
+  "39.0": "{s:20}Ma che ti prende?\nVuoi restare qui per sempre!?",
+  "42.0": "Ah, ecco~.\nNon puoi tornare~.",
+  "43.0": "Se non si può tornare,\npazienza...",
+  "45.0": "Allora...\nfacciamo un'altra partita?",
+  "47.0": "Sì, è la cosa migliore.\nGiochiamo, dai, giochiamo.",
+  "49.0": "Che tornassi qui...{w:a}...{w:a}...{w:a}\n{s:1f}sotto sotto ci speravo♪{w:14}"
+ },
+ "room_11_01_b.lbs": {
+  "2.0": "{s:20}Ma qui non è finito niente!",
+  "4.0": "Comunque... il finale\ndi tutti i giochi, eh~.",
+  "5.0": "E con i giochi più ostici\ncome si fa?",
+  "6.0": "Magari coi trucchi segreti...",
+  "8.0": "Ehi! Basta distrarsi,\nsi comincia a giocare!",
+  "9.0": "Come sempre,\nti do una mano io!",
+  "11.0": "Niente pensieri: tu\npensa solo alle sfide!"
+ },
+ "room_11_02.lbs": {
+  "3.0": "Evvai~!{w:1e}\nCosì hai superato tutto!",
+  "5.0": "Che ce la facessi davvero\nnon me l'aspettavo proprio.",
+  "6.0": "Adesso è finita davvero.\nVa bene che finisca, eh?",
+  "8.0": "Già~, è finita...{w:3c}\nNe sono successe di cose.",
+  "10.0": "Se chiudo gli occhi, tutto\nmi scorre davanti come...",
+  "12.0": "No no no!{w:2d}\n{m:1,15,0}{s:20}Quello succede quando muori!",
+  "13.0": "Vediamo...",
+  "15.0": "La mamma che si arrabbiava\nperché giocavamo troppo...",
+  "16.0": "La mamma fissata coi giochi\nche si prendeva la console...",
+  "18.0": "{s:20}Mamma, mamma!\nLa mamma lasciamola fuori.",
+  "20.0": "Mi sa che di bei ricordi\nnon me ne sono rimasti......",
+  "21.0": "Però, come dire...\nnon so spiegarlo bene, ma...",
+  "23.0": "{s:1f}mi sono divertito un sacco♪{w:1e}",
+  "28.1": "Nelle 【Impostazioni】 c'è\nuna maglietta nuova: la #25!{w:96}{g:16}",
+  "31.1": "Nel menu della schermata del\ntitolo c'è 【Test audio】!{w:96}{s:16}"
+ },
+ "save.lbs": {
+  "3.0": "Allora vuoi salvare i risultati\ndelle sfide fin qui?",
+  "4.0.0": "Salva!",
+  "4.0.1": "Anzi, no...",
+  "6.0": "D'accordo!\nAllora salvo!",
+  "11.0": "Ecco fatto!\nSalvataggio completato!",
+  "13.0": "Giochiamo ancora un po'?",
+  "14.0.0": "Giochiamo!",
+  "14.0.1": "Basta...",
+  "16.0": "Grande!\nE adesso a cosa giochiamo?",
+  "21.0": "Torna a giocare\ncon me, eh!",
+  "23.0": "Ciao, alla prossima!",
+  "28.0": "D'accordo.\nAllora niente salvataggio.",
+  "29.0": "Grande! Allora\ngiochiamo ancora un po'!"
+ },
+ "shop_01_01.lbs": {
+  "3.0": "『Cosmic Gate』all'inizio era\nun gioco da sala giochi, sai?",
+  "4.0": "Ho letto da qualche parte\nche esce anche per GameCon.",
+  "7.0": "Ma la versione GameCon\nè una semplice conversione.",
+  "8.0": "Questa versione MASA-X\ninvece è un po' diversa.",
+  "9.0": "I livelli sono scesi\nda 64 a 16.",
+  "13.0": "Eh!? Ma allora è più scarsa\ndell'originale!",
+  "16.0": "E invece no, non proprio.",
+  "17.0": "Il warp non salta più i livelli,\nma porta a livelli speciali...",
+  "18.0": "E poi, soprattutto,\nnella Zona Asteroidi...",
+  "19.0": "No no no!\nNon posso dire di più!",
+  "20.0": "Dovete scoprirlo da soli\ne restare a bocca aperta!!"
+ },
+ "shop_01_02.lbs": {
+  "3.0": "Il Cosmic Gate\nper MASA-X...",
+  "4.0": "dicono che è un'altra cosa\nrispetto alla sala giochi.",
+  "5.0": "La ditta che l'ha convertito,\nuna certa ASOBII...",
+  "7.0": "si è montata la testa e ci ha\nmesso un sacco di roba sua.",
+  "9.0": "I livelli sono di meno,\nil warp non c'è più...",
+  "10.0": "e hanno messo per conto loro\nlivelli warp e boss...",
+  "11.0": "Pare che abbiano litigato\ndi brutto con la TOMATO,{e}che aveva fatto l'originale.",
+  "13.0": "Io però dico che\nè forte lo stesso."
+ },
+ "shop_01_03.lbs": {
+  "3.0": "Il MASA-X è una gran console,\nma vende meno del GameCon.",
+  "4.0": "Allora, che ne dite?\nVe lo comprate, un MASA-X?",
+  "8.0": "Non ho mica tutti quei soldi.{w:1e}",
+  "10.0": "E poi il MASA-X ha una\ngrafica un po' stranina.",
+  "13.0": "La grafica è quella che è,\nma il sonoro è pazzesco!",
+  "14.0": "Mentre giocate, fermatevi\ne ascoltatelo per bene!"
+ },
+ "shop_01_04.lbs": {
+  "3.0": "Hai presente la Zona Asteroidi\ndove piovono tanti meteoriti?",
+  "4.0": "Lì c'è un nemico diverso\nda tutti quelli di prima...",
+  "6.0": "pare che esca un Big Boss\ngrosso in modo assurdo!!",
+  "7.0": "Non c'è né in sala giochi\nné nella versione GameCon...",
+  "9.0": "È una novità che c'è solo\nnella versione MASA-X!!{w:1e}"
+ },
+ "shop_01_05.lbs": {
+  "3.0": "In 『Cosmic Gate』 ogni tanto\nc'è un nemico che lampeggia.",
+  "5.0": "Lo sai cos'è?",
+  "6.0.0": "Certo che lo so!",
+  "6.0.1": "No...",
+  "12.0": "Che forza!\nSì, se lo abbatti per primo...",
+  "19.0": "Allora te lo dico io!\nSe lo abbatti per primo...",
+  "22.0": "sullo schermo spunta\nun portale warp!",
+  "23.0": "E se colpisci il portale\ncon un bel po' di colpi...",
+  "24.0": "finisci in un livello speciale.",
+  "26.0": "Se usi bene il portale warp\nfai un sacco di punti!"
+ },
+ "shop_01_06.lbs": {
+  "3.0": "Il potenziamento di\n『Cosmic Gate』 è utilissimo!",
+  "4.0": "Prima potevi sparare solo\ndue colpi alla volta...",
+  "6.0": "e ora puoi spararne tre!",
+  "7.0": "E per giunta il terzo colpo\nè perforante, mica male!",
+  "8.0": "Se coi colpi perforanti abbatti\ni nemici messi in fila...",
+  "10.0": "fai un sacco di punti!"
+ },
+ "shop_02_01.lbs": {
+  "3.0": "Vi state divertendo con\nHaggleman edizione Koume?",
+  "7.0": "Sì! È fortissimo!\nVero che piace anche a te?",
+  "12.0": "E allora a voi due...{w:14}",
+  "13.0": "insegno un trucco segreto\nper recuperare i danni.",
+  "14.0": "Entrate di fila, in ordine\ninverso, tipo C→B→A...",
+  "15.0": "in tre porte meccaniche\nuna dopo l'altra.",
+  "16.0": "Se la piccola Koume\nha preso dei colpi...",
+  "17.0": "le cadono le bende\ne i danni spariscono."
+ },
+ "shop_02_02.lbs": {
+  "3.0": "Pare che nei livelli warp di\nCosmic Gate compaia Wizun!",
+  "5.0": "Però non ho capito bene\nquando è che esce...",
+  "8.0": "Nei livelli normali, la cifra\ndelle migliaia del punteggio...",
+  "9.0": "deve essere dispari quando\nprendi il warp.",
+  "10.0": "Poi, nel livello warp,\nabbatti un certo nemico.",
+  "11.0": "A quel punto\nsalta fuori Wizun!",
+  "15.0": "E se abbatti Wizun quando\nesce, fai un sacco di punti!",
+  "17.0": "...Ma sarà giusto\nsparargli addosso?"
+ },
+ "shop_02_03.lbs": {
+  "3.0": "Haggleman edizione Koume\nè un gioco senza finale.",
+  "4.0": "Se superi i livelli uno dopo\nl'altro e vai sempre avanti...",
+  "5.0": "a un certo punto ti ritrovi\ndi nuovo al primo livello.",
+  "6.0": "Prova a vedere fin dove\nriesci ad arrivare...",
+  "7.0": "è una bella sfida!",
+  "11.0": "Ma allora la principessa\nnon la salvi mai!"
+ },
+ "shop_02_04.lbs": {
+  "3.0": "Haggleman edizione Koume\nnon si trova in giro, giusto?",
+  "5.0": "Ma tu, come hai fatto\na procurartela?",
+  "8.0": "Ovvio, sono iscritto\nal fan club!",
+  "9.0": "Oltre a questo gioco\nti mandano tanti gadget...",
+  "10.0": "e la mia collezione,\nil mio orgoglio, si allarga!",
+  "11.0": "Raccolgo qualsiasi gadget\nche parli di videogiochi.",
+  "12.0": "E se li metto in vetrina,\nattirano anche i clienti!",
+  "16.0": "Wow!\nTu sì che ci tieni al lavoro!",
+  "19.0": "Ma che lavoro!\nÈ solo la mia passione!!"
+ },
+ "shop_02_05.lbs": {
+  "3.0": "In Haggleman, se resti troppo\nsullo stesso piano...",
+  "5.0": "arriva in volo una roba strana.\nCome si fa a farla fuori?",
+  "8.0": "Ecco... quella si abbatte\nsolo con le pergamene.",
+  "13.0": "{s:66}Ehhh!?\nE allora come si fa?",
+  "17.0": "O ti nascondi in una porta\no scappi su un altro piano."
+ },
+ "shop_02_06.lbs": {
+  "3.0": "Le porte di Haggleman, non\nho capito come si usano.",
+  "4.0": "Se ci entri cambiano colore\ne i nemici non li becco più.",
+  "7.0": "Per quei casi c'è un trucco\nsegreto. Vuoi che te lo dica?",
+  "12.0": "{s:66}Cosa!? C'è un trucco così?\nDimmelo! Dimmelo subito!!",
+  "15.0": "Entrate di fila, in ordine\nnormale, tipo A→B→C...",
+  "16.0": "in tre porte meccaniche\nuna dopo l'altra.",
+  "17.0": "Così le porte meccaniche\nhanno tutte lo stesso colore!",
+  "18.0": "In questo modo è\nmolto più comodo, no?"
+ },
+ "shop_03_01.lbs": {
+  "3.0": "Non mi viene un buon tempo.\nC'è un modo per migliorare?",
+  "6.0": "Allora vi insegno\nuna bella tecnica!",
+  "7.0": "Ed è.{w:a}.{w:a}.{w:a}\nla partenza sprint!",
+  "12.0": "La partenza sprint?",
+  "15.0": "Prima del via parte il conto\nalla rovescia, 3, 2, 1, giusto?",
+  "16.0": "Se poco prima del 2\ncominci a tenere premuto A...",
+  "17.0": "appena si parte schizzi\nsubito alla velocità massima!",
+  "22.0": "Cosa!? Pazzesco!!",
+  "24.0": "Meglio che partire normale,\nil tempo scende di sicuro!"
+ },
+ "shop_03_02.lbs": {
+  "3.0": "『Rally King EX』\nha tre categorie.",
+  "4.0": "La 1000cc è lenta, va bene\nanche per chi comincia.",
+  "5.0": "La 1500cc va più o meno\ncome il Rally King originale.",
+  "6.0": "La 2000cc invece.{w:a}.{w:a}.{w:a}\n{m:1,c,0}va velocissima!!"
+ },
+ "shop_03_03.lbs": {
+  "3.0": "Questo『Rally King EX』è una\nversione speciale per i tornei.",
+  "4.0": "Nei negozi non si trova.",
+  "8.0": "E allora com'è che sta qui?",
+  "9.0": "Le conoscenze di questo\nnegoziante sono un mistero..."
+ },
+ "shop_03_04.lbs": {
+  "3.0": "『Rally King EX』 è pieno\ndi accorgimenti...",
+  "4.0": "per sfidarsi sul tempo.",
+  "5.0": "Per esempio il tuo record\ndiventa un'auto fantasma.",
+  "6.0": "L'auto fantasma rifà il giro\ndel tuo record precedente.",
+  "7.0": "Se superi te stesso\nil nuovo record è garantito!!",
+  "12.0": "Quando si parla di Rally King\nil negoziante si gasa un sacco.",
+  "15.0": "Per forza!\nIo adoro Rally King!"
+ },
+ "shop_03_05.lbs": {
+  "3.0": "『Rally King EX』 è pieno\ndi accorgimenti...",
+  "4.0": "per sfidarsi sul tempo.",
+  "5.0": "Per esempio, quando hai\nsalvato un tempo migliore...",
+  "6.0": "se aspetti un po' sul titolo\nparte un replay!",
+  "7.0": "È il replay del tuo\ntempo migliore...",
+  "8.0": "quindi se lo guardi bene, trovi\nidee per abbassare il tempo!",
+  "13.0": "Quando si parla di Rally King\nil negoziante si gasa un sacco.",
+  "16.0": "Per forza!\nIo adoro Rally King!"
+ },
+ "shop_03_06.lbs": {
+  "3.0": "Tu che adori Rally King,\nposso chiederti una cosa?",
+  "5.0": "Quando slitto perdo tempo.\nNon ci si può fare niente?",
+  "8.0": "Se l'auto sta per slittare per\nun rivale o una pozzanghera...",
+  "9.0": "gira lo sterzo dalla parte\nopposta a quella dove slitta!",
+  "10.0": "Così l'auto smette\nsubito di slittare!",
+  "14.0": "Dalla parte opposta...?\nNon ci ho capito niente.",
+  "16.0": "{s:66}Ho capito!!!",
+  "18.0": "In pratica basta smanettare\ncome un matto sulla croce!"
+ },
+ "shop_04_01.lbs": {
+  "3.0": "{s:67}Ooooh!{w:2d}",
+  "5.0": "C'è il controller con l'autofire\napposta per Star Prince!{w:3c}",
+  "11.0": "Tu che ormai giochi solo a\n『Gun Duel』 forse non lo sai...",
+  "13.0": "ma in『Star Prince』 il fuoco\nautomatico non esisteva mica.",
+  "16.0": "Prima che uscisse questo\ncontroller con l'autofire...",
+  "17.0": "tutti quanti sparavano\npremendo il pulsante a raffica."
+ },
+ "shop_04_02.lbs": {
+  "3.0": "Durante il torneo è venuto\nanche qui il Maestro Abe.",
+  "8.0": "{s:66}C-cosa!?{w:1e}\nIl Maestro Abe è venuto qui!?",
+  "10.0": "{s:68}E perché non me\nl'hai detto subito!?",
+  "12.0": "Allora anche questo controller\nl'ha usato il Maestro Abe?",
+  "15.0": "Ah... sì, certo.",
+  "19.0": "Ora che ci penso, il controller\nè ancora tiepido del Maestro...",
+  "23.0": "{s:68}Ma figurati se è tiepido."
+ },
+ "shop_04_03.lbs": {
+  "3.0": "Lo sai? In『Star Prince』\nc'è, udite udite...",
+  "5.0": "un bonus gigante\nda un milione e mezzo!",
+  "6.0": "Se abbatti i nemici in fretta,\npoi ti arriva un bonus enorme!",
+  "7.0": "Con questa tecnica, anche\nin『Star Prince SA』...",
+  "10.0": "In『Star Prince SA』\nquel bonus non si prende.",
+  "14.0": "Eh? Sul serio!?",
+  "17.0": "Neanche nel modo 5 minuti\nsi arriva fin dove c'è il bonus.",
+  "18.0": "Però più in fretta li abbatti,\npiù in fretta arrivano gli altri...",
+  "19.0": "e alla fine è quello\nil segreto per fare punti."
+ },
+ "shop_04_04.lbs": {
+  "3.0": "In『Star Prince SA』 il segreto\nper fare un sacco di punti è...",
+  "4.0": "Eccolo!{w:14} Il Booster Flash!",
+  "9.0": "Il Booster Flash?",
+  "12.0": "Se il booster non lo prendi\nma lo distruggi sparandogli...",
+  "13.0": "distrugge tutti i nemici\ne i proiettili sullo schermo.",
+  "14.0": "Questo è il Booster Flash.",
+  "15.0": "Più roba distruggi in quel\nmomento, più punti fai!"
+ },
+ "shop_04_05.lbs": {
+  "3.0": "Bene! Oggi in\n『Star Prince SA』...",
+  "5.0": "l'autofire è vietato!",
+  "13.0": "Si gioca sparando a raffica\ncol pulsante A o B a mano!",
+  "15.0": "Fammi vedere come\nspari a raffica tu!",
+  "17.0": "Tamburelli come sul piano?\nO strofini il pulsante?"
+ },
+ "shop_04_06.lbs": {
+  "3.0": "Per sparare in Star Prince\nci vuole la M o la P!",
+  "5.0": "{s:67}Danno tutta un'altra goduria!",
+  "8.0": "Però se li distruggi insieme\na volte ti danno un bonus...",
+  "9.0": "e in quei casi secondo me\nla B o la S sono più comode."
+ },
+ "shop_05_01.lbs": {
+  "3.0": "『Triotos』 è arrivato a colori\nsul Super GameCon!",
+  "4.0": "E non è solo a colori,\nè migliorato in tante cose.",
+  "5.0": "Cosa sia migliorato...\n{m:1,15,0}{s:68}provalo e scoprilo da te!"
+ },
+ "shop_05_02.lbs": {
+  "3.0": "In『Triotos DX』 dicono\nche c'è una cosa detta Hold.",
+  "4.0": "Pare che serva a mettere\nda parte un triomino...",
+  "6.0": "ma non ho mica capito\ncome si usa.",
+  "9.0": "Ti tieni da parte un pezzo che\nti aiuta a fare un Line Spark.",
+  "10.0": "Tipo un blocco multicolore."
+ },
+ "shop_05_03.lbs": {
+  "3.0": "Nel VS Rivale ci sono tutti\ni personaggi di Haggleman!",
+  "5.0": "...Però ho come la sensazione\nche manchi qualcuno.",
+  "7.0": "Chi sarà?",
+  "8.0.0": "Il Daimyo Bullo!",
+  "8.0.1": "Haggleman Lady!",
+  "13.0": "Ah, ma quello era\nun personaggio fisso?",
+  "20.0": "Ora che ci penso, è vero.\nLei non c'è.",
+  "24.0": "Però, se rispetti una certa\ncondizione e vinci il VS...",
+  "25.0": "No no!\nPiù di così non posso dirti!"
+ },
+ "shop_05_04.lbs": {
+  "3.0": "In『Triotos DX』 ci sono\ni personaggi di Haggleman...",
+  "5.0": "e l'aria cecoslovacca\nè sparita del tutto."
+ },
+ "shop_05_05.lbs": {
+  "3.0": "Anche se ormai è uscito\nil Super GameCon...",
+  "4.0": "vengono in tanti a comprare\ni vecchi giochi del GameCon.",
+  "8.0": "Come mai?",
+  "10.0": "Io dico che i giochi\nnuovi sono meglio...",
+  "12.0": "Anche tu vorresti\ni giochi nuovi, giusto?",
+  "13.0.0": "Vero!!",
+  "13.0.1": "Retrogaming...",
+  "19.0": "Esatto! Uno vuole giocare\ncoi giochi più nuovi!",
+  "26.0": "Retrogaming...?\nE che roba è?",
+  "27.0": "I giochi del GameCon,\ni giochi di questi anni...",
+  "29.0": "nel futuro si chiamano così...\nE vanno pure forte!",
+  "31.0": "In un certo senso\nmi fa piacere!",
+  "32.0": "Vuol dire che i nostri giochi\nvalgono anche nel futuro, no?"
+ },
+ "shop_05_06.lbs": {
+  "3.0": "Ovvio che in『Triotos DX』\nsi può giocare in sfida!",
+  "5.0": "Se ti va di sfidarmi,\nio ci sto, eh!",
+  "7.0": "{s:68}Ti faccio vedere come sono\ndiventato forte con『Triotos』!"
+ },
+ "tel_01_01.lbs": {
+  "1.0": "Con『Wizman』 finisco sempre\nsubito in Gamme Ovvera...",
+  "2.0": "Se c'è qualche trucchetto,\nme lo dici?",
+  "5.0": "Allora ti dico una bella cosa.",
+  "6.0": "Le magie che lancia Wizun,\nle fai sparire per bene?",
+  "7.0": "Le magie che puoi avere\nin campo sono contate.",
+  "8.0": "Se fai sparire per bene\nquelle che non servono...",
+  "9.0": "non ti capita di restare senza\nmagie proprio sul più bello.",
+  "10.0": "Tiri fuori e rimetti a posto...\nCome a riordinare la camera.",
+  "14.0": "Questa sì che è una dritta!\nGrazie!",
+  "16.0": "Allora...{w:14} Ciaooo!",
+  "26.0": "Bella dritta, eh!\nSpero che ti sia utile."
+ },
+ "tel_01_02.lbs": {
+  "1.0": "Ehi, ehi! Hai letto il\nGame Fan di questo mese?",
+  "4.0": "Game Fan?\nMa davvero leggi quella roba?",
+  "5.0": "Adesso va forte il NewGe,\nil Computer Game News.",
+  "6.0": "Ci sono le notizie sui giochi\ndi tutte le console.",
+  "7.0": "Però è un po' da fissati\ne non vende tanto...",
+  "8.0": "quindi nelle librerie qui intorno\nnon si trova, ed è un peccato.",
+  "12.0": "Ah, ecco...",
+  "13.0": "Ecco perché tu sai\ncose che io non so.",
+  "15.0": "Allora...{w:14} Ciaooo!",
+  "25.0": "Mi sarebbe piaciuto leggerlo.\nAnche a te, vero?"
+ },
+ "tel_01_03.lbs": {
+  "0.0": "La TOMATO, la ditta\nche ha fatto『Wizman』...",
+  "2.0": "che altri giochi\nha fatto?",
+  "5.0": "Vediamo... Il più famoso\nè di sicuro『Cosmic Gate』!",
+  "7.0": "È uno sparatutto: combatti\ngli alieni con un caccia!",
+  "8.0": "A Wakuwaku Boy c'è la\nversione MASA-X, provalo!",
+  "9.0": "Ah, e poi in『Cosmic Gate』\nc'è pure Wizun.",
+  "10.0": "La ditta è la stessa, quindi\nsarà un'apparizione speciale.",
+  "14.0": "Ma dai!\nQuesta è una balla, di sicuro!",
+  "17.0": "È vero, giuro!\nIn『Cosmic Gate』...",
+  "21.0": "Ehi!\nNon dire altro!",
+  "23.0": "Sennò ci rovini il gusto\ndi vederlo coi nostri occhi!",
+  "25.0": "Allora...{w:14} Ciaooo!",
+  "35.0": "I personaggi segreti uno\nvuole vederli coi suoi occhi."
+ },
+ "tel_01_04.lbs": {
+  "1.0": "Con『Wizman』 finisco sempre\nsubito in Gamme Ovvera...",
+  "2.0": "Se c'è qualche trucchetto,\nme lo dici?",
+  "5.0": "Allora ti dico una bella cosa.",
+  "6.0": "Le magie che lancia Wizun,\nle fai sparire per bene?",
+  "7.0": "Le magie che puoi avere\nin campo sono contate.",
+  "8.0": "Se fai sparire per bene\nquelle che non servono...",
+  "9.0": "non ti capita di restare senza\nmagie proprio sul più bello.",
+  "10.0": "Tiri fuori e rimetti a posto...\nCome a riordinare la camera.",
+  "14.0": "Questa sì che è una dritta!\nGrazie!",
+  "16.0": "Allora...{w:14} Ciaooo!",
+  "26.0": "Bella dritta, eh!\nSpero che ti sia utile."
+ },
+ "tel_01_05.lbs": {
+  "1.0": "Ehi, ehi! Hai letto il\nGame Fan di questo mese?",
+  "4.0": "Game Fan?\nMa davvero leggi quella roba?",
+  "5.0": "Adesso va forte il NewGe,\nil Computer Game News.",
+  "6.0": "Ci sono le notizie sui giochi\ndi tutte le console.",
+  "7.0": "Però è un po' da fissati\ne non vende tanto...",
+  "8.0": "quindi nelle librerie qui intorno\nnon si trova, ed è un peccato.",
+  "12.0": "Ah, ecco...",
+  "13.0": "Ecco perché tu sai\ncose che io non so.",
+  "15.0": "Allora...{w:14} Ciaooo!",
+  "25.0": "Mi sarebbe piaciuto leggerlo.\nAnche a te, vero?"
+ },
+ "tel_01_06.lbs": {
+  "0.0": "La TOMATO, la ditta\nche ha fatto『Wizman』...",
+  "2.0": "che altri giochi\nha fatto?",
+  "5.0": "Vediamo... Il più famoso\nè di sicuro『Cosmic Gate』!",
+  "7.0": "È uno sparatutto: combatti\ngli alieni con un caccia!",
+  "8.0": "A Wakuwaku Boy c'è la\nversione MASA-X, provalo!",
+  "9.0": "Ah, e poi in『Cosmic Gate』\nc'è pure Wizun.",
+  "10.0": "La ditta è la stessa, quindi\nsarà un'apparizione speciale.",
+  "14.0": "Ma dai!\nQuesta è una balla, di sicuro!",
+  "17.0": "È vero, giuro!\nIn『Cosmic Gate』...",
+  "21.0": "Ehi!\nNon dire altro!",
+  "23.0": "Sennò ci rovini il gusto\ndi vederlo coi nostri occhi!",
+  "25.0": "Allora...{w:14} Ciaooo!",
+  "35.0": "I personaggi segreti uno\nvuole vederli coi suoi occhi."
+ },
+ "tel_02_01.lbs": {
+  "1.0": "In『Kung Fu』 ci sono gli uccelli.\nQuelli non li sopporto proprio.",
+  "3.0": "Come si fa a farli fuori bene?",
+  "6.0": "Ma che li abbatti a fare?\nBasta abbassarsi e schivarli.",
+  "14.0": "Non ci avevo proprio pensato!\nMa certo! Basta schivarli!",
+  "16.0": "Allora...{w:14} Ciaooo!",
+  "26.0": "Bella dritta, eh!\nSpero che ti sia utile."
+ },
+ "tel_02_02.lbs": {
+  "2.0": "Che c'è!?\nGuarda che ho da fare.",
+  "3.0": "Sogno il Pugno Invincibile\ne mi sto allenando al kung fu.",
+  "7.0": "Che allenamento di kung fu?\nChe stai facendo?",
+  "10.0": "Mi alleno a combattere con\nuna sedia... da vero maestro.",
+  "14.0": "Sembra una cosa sbagliata...\nma anche giustissima...",
+  "16.0": "Se è così, allora anch'io\nmi sto allenando!",
+  "17.0": "Col.{w:a}.{w:a}.{w:a} {s:1e}{m:1,c,0}nunchaku!\nMa uno vero costa troppo...",
+  "18.0": "e mi alleno con una gruccia.",
+  "20.0": "Allora...{w:14} Ciaooo!",
+  "30.0": "E tu che allenamento\nstai facendo?"
+ },
+ "tel_02_03.lbs": {
+  "1.0": "A casa tua,\ncosa c'è per cena stasera?",
+  "4.0": "Curry!\nTi rode, eh!!",
+  "8.0": "Eeeh!?\nChe bello, mi gaso già!",
+  "9.0": "Mandane un po' anche a noi!",
+  "11.0": "Allora...{w:14} Ciaooo!",
+  "21.0": "E tu... ti piace il curry?"
+ },
+ "tel_03_01.lbs": {
+  "2.0": "Mio papà mi ha comprato\nun altro gioco!",
+  "6.0": "Ma dai!\nChe fortuna.",
+  "7.0": "Tuo papà\nè proprio generoso.",
+  "10.0": "Però... quel gioco...\nè una ciofeca pazzesca.",
+  "11.0": "Quando papà mi chiede\n\"Ti piace?\"...",
+  "12.0": "non posso dirgli che fa schifo,\ne non so cosa rispondere.",
+  "16.0": "Anche noi bambini dobbiamo\nstare attenti ai grandi, eh.",
+  "18.0": "Allora...{w:14} Ciaooo!",
+  "28.0": "Eh, non si può mica dirgli\nche fa schifo..."
+ },
+ "tel_02_04.lbs": {
+  "1.0": "In『Kung Fu』 ci sono gli uccelli.\nQuelli non li sopporto proprio.",
+  "3.0": "Come si fa a farli fuori bene?",
+  "6.0": "Ma che li abbatti a fare?\nBasta abbassarsi e schivarli.",
+  "14.0": "Non ci avevo proprio pensato!\nMa certo! Basta schivarli!",
+  "16.0": "Allora...{w:14} Ciaooo!",
+  "26.0": "Bella dritta, eh!\nSpero che ti sia utile."
+ },
+ "tel_02_05.lbs": {
+  "2.0": "Che c'è!?\nGuarda che ho da fare.",
+  "3.0": "Sogno il Pugno Invincibile\ne mi sto allenando al kung fu.",
+  "7.0": "Che allenamento di kung fu?\nChe stai facendo?",
+  "10.0": "Mi alleno a combattere con\nuna sedia... da vero maestro.",
+  "14.0": "Sembra una cosa sbagliata...\nma anche giustissima...",
+  "16.0": "Se è così, allora anch'io\nmi sto allenando!",
+  "17.0": "Col.{w:a}.{w:a}.{w:a} {s:1e}{m:1,c,0}nunchaku!\nMa uno vero costa troppo...",
+  "18.0": "e mi alleno con una gruccia.",
+  "20.0": "Allora...{w:14} Ciaooo!",
+  "30.0": "E tu che allenamento\nstai facendo?"
+ },
+ "tel_02_06.lbs": {
+  "1.0": "A casa tua,\ncosa c'è per cena stasera?",
+  "4.0": "Curry!\nTi rode, eh!!",
+  "8.0": "Eeeh!?\nChe bello, mi gaso già!",
+  "9.0": "Mandane un po' anche a noi!",
+  "11.0": "Allora...{w:14} Ciaooo!",
+  "21.0": "E tu... ti piace il curry?"
+ },
+ "tel_03_04.lbs": {
+  "2.0": "Mio papà mi ha comprato\nun altro gioco!",
+  "6.0": "Ma dai!\nChe fortuna.",
+  "7.0": "Tuo papà\nè proprio generoso.",
+  "10.0": "Però... quel gioco...\nè una ciofeca pazzesca.",
+  "11.0": "Quando papà mi chiede\n\"Ti piace?\"...",
+  "12.0": "non posso dirgli che fa schifo,\ne non so cosa rispondere.",
+  "16.0": "Anche noi bambini dobbiamo\nstare attenti ai grandi, eh.",
+  "18.0": "Allora...{w:14} Ciaooo!",
+  "28.0": "Eh, non si può mica dirgli\nche fa schifo..."
+ },
+ "tel_03_02.lbs": {
+  "1.0": "In『Demon Returns』, quale\nnemico si cavalca meglio?",
+  "3.0": "Per me il granchio.\nCosì i nemici li batti facile!",
+  "6.0": "Sei proprio un dilettante.\nIo uso la lumaca di mare.",
+  "10.0": "Però sono tutti\npesci e molluschi.",
+  "12.0": "Sarà perché la ditta è\ndell'Hokkaido, terra di pesce?",
+  "14.0": "Allora...{w:14} Ciaooo!",
+  "24.0": "Mi piacerebbe tanto\nandare in Hokkaido..."
+ },
+ "tel_03_03.lbs": {
+  "1.0": "Mi insegni qualche tecnica\ndi『Demon Returns』?",
+  "4.0": "Vediamo... Che ne dici del\nsuper salto pestando i nemici?",
+  "8.0": "Oh! E che roba è?\nDimmelo, dai!",
+  "11.0": "Se pesti un nemico\ntenendo premuto A...",
+  "12.0": "salti più in alto\ndel solito!",
+  "16.0": "Davvero?\nChe forza! Grazie!",
+  "18.0": "Allora...{w:14} Ciaooo!",
+  "28.0": "Bella dritta, eh!\nSpero che ti sia utile."
+ },
+ "tel_03_05.lbs": {
+  "1.0": "In『Demon Returns』, quale\nnemico si cavalca meglio?",
+  "3.0": "Per me il granchio.\nCosì i nemici li batti facile!",
+  "6.0": "Sei proprio un dilettante.\nIo uso la lumaca di mare.",
+  "10.0": "Però sono tutti\npesci e molluschi.",
+  "12.0": "Sarà perché la ditta è\ndell'Hokkaido, terra di pesce?",
+  "14.0": "Allora...{w:14} Ciaooo!",
+  "24.0": "Mi piacerebbe tanto\nandare in Hokkaido..."
+ },
+ "tel_03_06.lbs": {
+  "1.0": "Mi insegni qualche tecnica\ndi『Demon Returns』?",
+  "4.0": "Vediamo... Che ne dici del\nsuper salto pestando i nemici?",
+  "8.0": "Oh! E che roba è?\nDimmelo, dai!",
+  "11.0": "Se pesti un nemico\ntenendo premuto A...",
+  "12.0": "salti più in alto\ndel solito!",
+  "16.0": "Davvero?\nChe forza! Grazie!",
+  "18.0": "Allora...{w:14} Ciaooo!",
+  "28.0": "Bella dritta, eh!\nSpero che ti sia utile."
+ },
+ "tel_04_01.lbs": {
+  "0.0": "In『Il Caposezione Detective』\na che punto sei arrivato?",
+  "2.0": "Io non riesco proprio\na trovare il sospetto...",
+  "5.0": "A che punto? Ah, lì.\nAllora, lì devi...",
+  "9.0": "Aspetta un attimo!\nC'è qui una persona amica.",
+  "11.0": "Gioca anche lei al gioco,\nnon dire come va avanti!",
+  "13.0": "Sennò addio sorpresa!",
+  "15.0": "Allora...{w:14} Ciaooo!",
+  "25.0": "Mica posso rovinarti\nla sorpresa, no?"
+ },
+ "tel_04_02.lbs": {
+  "1.0": "Nel『Caposezione Detective』\nnon ricordo chi è legato a chi.",
+  "2.0": "Non c'è qualcosa che\nmi aiuti a capirci qualcosa?",
+  "5.0": "È colpa tua\nche leggi Game Fan.",
+  "6.0": "La rivista che leggo io, per\n『Il Caposezione Detective』...",
+  "7.0": "regalava un sottomano con\nlo schema dei personaggi!",
+  "8.0": "Ti rode, eh?",
+  "12.0": "{s:1e}C-cosa!?\nC'è una roba del genere?",
+  "15.0": "Allora smetti anche tu\ndi comprare Game Fan.",
+  "19.0": "Mmm... Già... Gli articoli\ndi Game Fan sono forti...",
+  "20.0": "ma regali non ne fa mai...\n{m:1,a,0}No no no!!",
+  "21.0": "Dopo tutto questo tempo\nnon posso tradire Game Fan!",
+  "23.0": "Io continuerò a comprare\nGame Fan Magazine!!",
+  "25.0": "Allora...{w:14} Ciaooo!",
+  "35.0": "Game Fan resta\nla rivista più forte, eh!"
+ },
+ "tel_04_03.lbs": {
+  "1.0": "C'è una cosa che volevo\ndirti da un sacco di tempo.",
+  "2.0": "La mia gomma nuova, quando\nte la presto, parti dall'angolo...",
+  "3.0": "Ecco, potresti smetterla?",
+  "6.0": "E mi telefoni per questo!?",
+  "15.0": "Mi ha attaccato in faccia..."
+ },
+ "tel_base.lbs": {
+  "7.0": "Chi chiamiamo?",
+  "9.0.0": "Chiama un amico!",
+  "9.0.1": "Chiama Arinoh...",
+  "11.0": "Grande!\nAllora adesso telefono!",
+  "12.0": "Chiedo ai miei amici qualche\ntrucco per te!",
+  "18.0": "Pronto?\nSono Arino.",
+  "21.0": "Va bene, allora provo\na telefonare ad Arinoh!"
+ },
+ "tel_arino_def.lbs": {
+  "3.0": "Ah, pronto? Arinoh?",
+  "4.0": "{p} dice che vuole\ngettare la spugna.",
+  "8.0": "Sapevo che avresti chiamaTO.\nTi stavo aspettanDO.",
+  "9.0": "Lo sapevo che questa sfida\nera troppo per TE...",
+  "10.0": "Se proprio ci tieni tanto\na gettare la spugNA...",
+  "11.0": "potrei anche concederti\ndi arrenderTI...",
+  "12.0": "Ma occhio: se ti arrendi,\nla stessa sfida non potrai...",
+  "13.0": "MAI PIÙ! Ripeto: MAI PIÙ!\nNon potrai ritentarLA!",
+  "14.0": "Vuoi arrenderti lo STESSO?",
+  "16.0.0": "Non mi arrendo!",
+  "16.0.1": "Mi arrendo...",
+  "18.0": "Ah, sì? EppuRE...",
+  "19.0": "quella sfida non potrai\nritentarla mai PIÙ, sai?",
+  "20.0": "Vuoi davvero arrenderti\nlo STESSO?",
+  "22.0.0": "Non mi arrendo!",
+  "22.0.1": "Mi arrendo...",
+  "24.0": "Ma proprio proprio davvero\nvuoi gettare la spugNA?",
+  "26.0.0": "Non mi arrendo!",
+  "26.0.1": "Mi arrendo...",
+  "28.0": "Non è che ci stai ripensanDO,\no qualcosa del geneRE?",
+  "30.0.0": "Non mi arrendo!",
+  "30.0.1": "Mi arrendo...",
+  "32.0": "Di' la veriTÀ...\nmi stai prendendo in giRO?",
+  "34.0.0": "Non mi arrendo!",
+  "34.0.1": "Mi arrendo...",
+  "36.0": "Non cambi idea, eh...\nE allora, ultima conferMA.",
+  "37.0": "Se ti arrendi, quella sfida\nnon la potrai mai più rifaRE.",
+  "38.0": "E poi non si torna indietro.\nASSOLUTAMENTE no, capiTO?",
+  "39.0": "Vuoi davvero arrenderti\nlo STESSO?",
+  "41.0.0": "Non mi arrendo!",
+  "41.0.1": "Mi arrendo...",
+  "43.0": "Mi hai proprio deluSO.",
+  "44.0": "Pensavo che mi avresti fatto\ndivertire un po' di PIÙ...",
+  "45.0": "Fino alla prossima sfida,\nmastica questa amarezZA!",
+  "46.0": "Alla prossiMA!",
+  "51.0": "Questa sfida è davvero\ncosì difficiLE...",
+  "52.0": "I vostri sforzi li riconosco.\nLi riconosco, PERÒ...",
+  "53.0": "Perché non ci riprovi\nalmeno un'altra volTA?",
+  "54.0": "Per arrenderti c'è sempre\ntempo dopo, NO?",
+  "58.0": "Il numero da lei chiamaTO...",
+  "59.0": "è al momento fuori copertura\no non raggiungibiLE...",
+  "60.0": "oppure ha il telefono spenTO.\nRiprovi più tarDI.",
+  "64.0": "{s:20}Ma quale copertura!{w:1e}",
+  "65.0": "Quel tizio.{w:a}.{w:a}.{w:a}.{w:a}.{w:a}.{w:a}",
+  "67.0": "fa finta di non esserci!",
+  "71.0": "Lo so anch'io che pure tu\nhai le tue debolezZE.",
+  "72.0": "Ma...\nsiamo appena all'iniZIO!",
+  "73.0": "Impegnati un po' di PIÙ!",
+  "77.0": "Lo so anch'io che pure tu\nhai le tue debolezZE.",
+  "78.0": "Ma...\nsiamo appena all'iniZIO!",
+  "79.0": "Non è questa l'educazione\nche ti ho daTO!",
+  "82.0": "InaudiTO!\nIncrediBILE!",
+  "83.0": "Io le sfide me le studio\ncon tanto impegNO......",
+  "84.0": "almeno gioca una volta\nprima di arrenderTI!",
+  "85.0": "Su, forZA!\nTorna subito alla sfiDA!",
+  "88.0": "Così si fa, {p}!\nCosì mi piaCE!",
+  "89.0": "Allora punta alla vittoria\ne datti da fare più che puOI!!",
+  "100.0": "Allora proviamo ancora un po'\na superare la sfida!"
+ },
+ "tel_arino_last.lbs": {
+  "2.0": "Ah, pronto? Arinoh?",
+  "5.0": "Vuoi rivedere i titoli\ndi coDA?",
+  "6.0": "O stavolta preferisci\nvedere l'epiloGO?",
+  "10.0": "Allora, titoli di coDA?\nO l'epiloGO?",
+  "11.0.0": "Titoli di coda!",
+  "11.0.1": "Epilogo!",
+  "12.0": "Sai, dicono che c'è una 'mossa\nrotolante' per schivare al volo.",
+  "13.0": "Prova a premere qualche tasto\ne vedi che succede!",
+  "15.0": "Arinoh! {p} vuole\nvedere i titoli di coda!",
+  "18.0": "E allora titoli di coda!\nSi comincia subiTO!!",
+  "26.0": "Vuole vedere l'epilogo!",
+  "29.0": "E allora ti rifaccio vedere\nl'epilogo pieno di ricorDI!!"
+ },
+ "tel_arino_staff.lbs": {
+  "2.0": "Ah, pronto? Arinoh?",
+  "5.0": "Che c'è? Non ricordi più\ncosa dice la sfiDA?",
+  "6.0": "O vuoi rivedere i titoli\ndi coDA?",
+  "10.0": "Allora, titoli di coDA?\nO ripassiamo la sfiDA?",
+  "11.0.0": "Titoli di coda!",
+  "11.0.1": "Dimmi la sfida!",
+  "12.0": "Sai, dicono che c'è una 'mossa\nrotolante' per schivare al volo.",
+  "13.0": "Prova a premere qualche tasto\ne vedi che succede!",
+  "15.0": "Arinoh! {p} vuole\nvedere i titoli di coda!",
+  "18.0": "E allora titoli di coda!\nSi comincia subiTO!!",
+  "26.0": "Vuole ripassare cosa\ndice la sfida!",
+  "29.0": "La sfida ti è già\nuscita di tesTA?",
+  "30.0": "Non c'è niente da faRE...",
+  "31.0": "Adesso te la ricordo io,\naspetta un attimo LÌ!!"
+ },
+ "tel_04_04.lbs": {
+  "0.0": "Fin dove sei arrivato con\n『Il Caposezione Detective』?",
+  "2.0": "Io non riesco proprio a trovare\nqualcuno di sospetto...",
+  "5.0": "Dove sei bloccato? Ah, lì.\nAllora, devi...",
+  "9.0": "Ferma, ferma!\nAdesso ho compagnia.",
+  "11.0": "Anche chi è qui gioca al\n『Caposezione』: zitto!",
+  "13.0": "Sennò si rovina tutto il bello!",
+  "15.0": "Allora{w:14} ciaooo!",
+  "25.0": "Non posso mica rovinarti\nil gusto della sorpresa!"
+ },
+ "tel_04_05.lbs": {
+  "1.0": "Nel 『Caposezione』 non mi\nricordo chi è legato a chi.",
+  "2.0": "Ci vorrebbe qualcosa che\nlo spieghi per bene...",
+  "5.0": "È colpa tua che leggi\nquel Game Fan.",
+  "6.0": "La rivista che compro io col\n『Caposezione Detective』...",
+  "7.0": "in regalo c'era un sottomano\ncon lo schema dei personaggi!",
+  "8.0": "Rosica, eh?",
+  "12.0": "{s:1e}Co-cosa?!\nEsiste roba del genere?",
+  "15.0": "Già che ci sei, smetti\ndi comprare Game Fan.",
+  "19.0": "Mmm... in effetti... Game Fan\nha bei articoli, però...",
+  "20.0": "di regali neanche l'ombra...\n{m:1,a,0}No no no!!",
+  "21.0": "Dopo tutto questo tempo\nnon posso tradire Game Fan!",
+  "23.0": "Io Game Fan Magazine lo\ncomprerò sempre!!",
+  "25.0": "Allora{w:14} ciaooo!",
+  "35.0": "Il più bello resta\nGame Fan, vero?"
+ },
+ "tel_04_06.lbs": {
+  "1.0": "C'è una cosa che volevo\ndirti da un sacco di tempo.",
+  "2.0": "Quando ti presto la gomma\nnuova, la usi dagli spigoli, eh?",
+  "3.0": "Puoi smetterla, per favore?",
+  "6.0": "E mi telefoni per questo?!",
+  "15.0": "Mi ha messo giù il telefono..."
+ },
+ "tel_05_01.lbs": {
+  "1.0": "Lo sai questa?",
+  "2.0": "In 『Gun Duel』 c'è un nemico\nche si chiama Spycam...",
+  "4.0": "Se lo abbatti, poi\nescono meno nemici!",
+  "7.0": "Ma che dici?",
+  "8.0": "Lasciarlo scappare è la base\nper fare il record!",
+  "9.0": "Più nemici escono,\npiù punti ti porti a casa.",
+  "13.0": "Ah... ecco come funziona.",
+  "15.0": "Allora{w:14} ciaooo!",
+  "25.0": "Bella dritta, eh?\nSpero che ti sia utile."
+ },
+ "tel_05_04.lbs": {
+  "1.0": "Lo sai questa?",
+  "2.0": "In 『Gun Duel』 c'è un nemico\nche si chiama Spycam...",
+  "4.0": "Se lo abbatti, poi\nescono meno nemici!",
+  "7.0": "Ma che dici?",
+  "8.0": "Lasciarlo scappare è la base\nper fare il record!",
+  "9.0": "Più nemici escono,\npiù punti ti porti a casa.",
+  "13.0": "Ah... ecco come funziona.",
+  "15.0": "Allora{w:14} ciaooo!",
+  "25.0": "Bella dritta, eh?\nSpero che ti sia utile."
+ },
+ "tel_05_02.lbs": {
+  "1.0": "Ma è vero che il Maestro Abe\nti ha fatto l'autografo?",
+  "4.0": "Verissimo!\nRosichi, eh?",
+  "8.0": "N-non rosico per niente...!\nNon rosico... sì che rosico!",
+  "11.0": "Visto che rosichi?",
+  "15.0": "Ma dai, solo tu!\nNon vale!",
+  "17.0": "Vero? Non vale, no?",
+  "19.0": "Poi l'autografo fammelo\nvedere, eh!",
+  "21.0": "Allora{w:14} ciaooo!",
+  "31.0": "L'autografo del Maestro Abe...\nlo vorresti anche tu, eh?"
+ },
+ "tel_05_05.lbs": {
+  "1.0": "Ma è vero che il Maestro Abe\nti ha fatto l'autografo?",
+  "4.0": "Verissimo!\nRosichi, eh?",
+  "8.0": "N-non rosico per niente...!\nNon rosico... sì che rosico!",
+  "11.0": "Visto che rosichi?",
+  "15.0": "Ma dai, solo tu!\nNon vale!",
+  "17.0": "Vero? Non vale, no?",
+  "19.0": "Poi l'autografo fammelo\nvedere, eh!",
+  "21.0": "Allora{w:14} ciaooo!",
+  "31.0": "L'autografo del Maestro Abe...\nlo vorresti anche tu, eh?"
+ },
+ "tel_05_03.lbs": {
+  "1.0": "Pronto?\nEhi, ehi, senti, oggi...",
+  "2.0": "Ah, mi scusi.\nMe lo può passare?",
+  "3.0": "Ah, non c'è...",
+  "4.0": "Va bene.\nRichiamo dopo.",
+  "5.0": ".................",
+  "14.0": "Ha risposto sua mamma."
+ },
+ "tel_05_06.lbs": {
+  "1.0": "Pronto?\nEhi, ehi, senti, oggi...",
+  "2.0": "Ah, mi scusi.\nMe lo può passare?",
+  "3.0": "Ah, non c'è...",
+  "4.0": "Va bene.\nRichiamo dopo.",
+  "5.0": ".................",
+  "14.0": "Ha risposto sua mamma."
+ },
+ "tel_07_01.lbs": {
+  "2.0": "Ehi! Ho fatto\nuna scoperta pazzesca!",
+  "6.0": "Che c'è, tutto d'un tratto...",
+  "9.0": "Il GameCon Mini va a pile, no?",
+  "10.0": "Passa subito\na quelle ricaricabili!!",
+  "11.0": "Le pile le ricarichi\nquante volte vuoi...",
+  "12.0": "e non spendi più\nun soldo in pile!!",
+  "16.0": "{s:1e}C-cosaaa!! Questa sì\nche è una scoperta epocale!!",
+  "17.0": "La dico subito\nanche agli altri!",
+  "19.0": "Allora{w:14} ciaooo!",
+  "28.0": "Le pile ricaricabili...\nChe scoperta pazzesca!!",
+  "29.0.0": "Che scoperta!",
+  "29.0.1": "Ok ok, mitico...",
+  "31.0": "Questa bisogna\ndirla a tutti!",
+  "35.0": "{s:20}Ma che ti prende?!\nChe mortorio!",
+  "36.0": "{s:21}Ah, ho capito!",
+  "38.0": "Mi invidi la scoperta\ndel secolo, vero?"
+ },
+ "tel_07_04.lbs": {
+  "2.0": "Ehi! Ho fatto\nuna scoperta pazzesca!",
+  "6.0": "Che c'è, tutto d'un tratto...",
+  "9.0": "Il GameCon Mini va a pile, no?",
+  "10.0": "Passa subito\na quelle ricaricabili!!",
+  "11.0": "Le pile le ricarichi\nquante volte vuoi...",
+  "12.0": "e non spendi più\nun soldo in pile!!",
+  "16.0": "{s:1e}C-cosaaa!! Questa sì\nche è una scoperta epocale!!",
+  "17.0": "La dico subito\nanche agli altri!",
+  "19.0": "Allora{w:14} ciaooo!",
+  "28.0": "Le pile ricaricabili...\nChe scoperta pazzesca!!",
+  "29.0.0": "Che scoperta!",
+  "29.0.1": "Ok ok, mitico...",
+  "31.0": "Questa bisogna\ndirla a tutti!",
+  "35.0": "{s:20}Ma che ti prende?!\nChe mortorio!",
+  "36.0": "{s:21}Ah, ho capito!",
+  "38.0": "Mi invidi la scoperta\ndel secolo, vero?"
+ },
+ "tel_07_02.lbs": {
+  "1.0": "Hai qualche trucco\nper 『Triotos』?",
+  "3.0": "Quando sale il livello\ne va tutto più veloce...",
+  "4.0": "o i blocchi si ammucchiano\ne non c'è più spazio...",
+  "6.0": "finisco subito\na Gamme Ovvera.",
+  "9.0": "In quei casi devi\nruotare i blocchi.",
+  "10.0": "Quando posi un triomino\nfa CRASH!, giusto?",
+  "11.0": "Finché non senti quel rumore,\nil triomino si può ruotare.",
+  "12.0": "Se lo giri finché non\nprende la forma giusta...",
+  "13.0": "magari riesci\na cavartela.",
+  "17.0": "Ah, bella dritta.\nGrazie!",
+  "19.0": "Allora{w:14} ciaooo!",
+  "29.0": "Bella dritta, eh?\nSpero che ti sia utile."
+ },
+ "tel_07_05.lbs": {
+  "1.0": "Hai qualche trucco\nper 『Triotos』?",
+  "3.0": "Quando sale il livello\ne va tutto più veloce...",
+  "4.0": "o i blocchi si ammucchiano\ne non c'è più spazio...",
+  "6.0": "finisco subito\na Gamme Ovvera.",
+  "9.0": "In quei casi devi\nruotare i blocchi.",
+  "10.0": "Quando posi un triomino\nfa CRASH!, giusto?",
+  "11.0": "Finché non senti quel rumore,\nil triomino si può ruotare.",
+  "12.0": "Se lo giri finché non\nprende la forma giusta...",
+  "13.0": "magari riesci\na cavartela.",
+  "17.0": "Ah, bella dritta.\nGrazie!",
+  "19.0": "Allora{w:14} ciaooo!",
+  "29.0": "Bella dritta, eh?\nSpero che ti sia utile."
+ },
+ "tel_07_03.lbs": {
+  "1.0": "Ah! Pronto?!",
+  "2.0": "Eh? {m:1,a,0}No, no, no.{w:3c}\n{m:1,9,0}Sì, sì. Esatto.",
+  "4.0": "{s:1e}Davvero?{w:1e} Sul serio?{w:1e}\n{m:1,12,0}Ah, ecco.{w:14} Capisco.{w:1e}",
+  "6.0": "Allora{w:14} ciaooo!",
+  "15.0": "Ho chiamato per sbaglio\nun signore che non conosco."
+ },
+ "tel_07_06.lbs": {
+  "1.0": "Ah! Pronto?!",
+  "2.0": "Eh? {m:1,a,0}No, no, no.{w:3c}\n{m:1,9,0}Sì, sì. Esatto.",
+  "4.0": "{s:1e}Davvero?{w:1e} Sul serio?{w:1e}\n{m:1,12,0}Ah, ecco.{w:14} Capisco.{w:1e}",
+  "6.0": "Allora{w:14} ciaooo!",
+  "15.0": "Ho chiamato per sbaglio\nun signore che non conosco."
+ },
+ "tel_08_01.lbs": {
+  "0.0": "『Guadia Quest Saga』 è molto\ndiverso da quelli di prima.",
+  "2.0": "È forte che le mosse cambino\na seconda del Guadia!",
+  "5.0": "Ma la novità più grossa...",
+  "6.0": "è che nel nome gli accenti non\ncontano più come una lettera!",
+  "7.0": "Finalmente ci sta tutto\nanche il mio nome!",
+  "11.0": "Mah. Io questo problema\nnon ce l'avevo.",
+  "13.0": "Allora{w:14} ciaooo!",
+  "23.0": "Eh, ognuno ha\ni suoi problemi..."
+ },
+ "tel_08_04.lbs": {
+  "0.0": "『Guadia Quest Saga』 è molto\ndiverso da quelli di prima.",
+  "2.0": "È forte che le mosse cambino\na seconda del Guadia!",
+  "5.0": "Ma la novità più grossa...",
+  "6.0": "è che nel nome gli accenti non\ncontano più come una lettera!",
+  "7.0": "Finalmente ci sta tutto\nanche il mio nome!",
+  "11.0": "Mah. Io questo problema\nnon ce l'avevo.",
+  "13.0": "Allora{w:14} ciaooo!",
+  "23.0": "Eh, ognuno ha\ni suoi problemi..."
+ },
+ "tel_08_02.lbs": {
+  "0.0": "Pronto?\nSai, in 『Guadia Quest Saga』...",
+  "2.0": "oltre ai primi tre, è vero che\nsi unisce un quarto compagno?",
+  "5.0": "Sì! Devi battere uno che\nsi chiama Maestro Guadia.",
+  "6.0": "E pare che ce ne\nsiano parecchi!",
+  "10.0": "{s:1f}Che forza!\nE che tipi si uniscono?",
+  "13.0": "Uno serio, uno gentile...\ninsomma, di tutto un po'!",
+  "16.0": "Ah... ehm, ok.",
+  "18.0": "Allora{w:14} ciaooo!",
+  "28.0": "Non mi sembra che ci\nservirà granché..."
+ },
+ "tel_08_05.lbs": {
+  "0.0": "Pronto?\nSai, in 『Guadia Quest Saga』...",
+  "2.0": "oltre ai primi tre, è vero che\nsi unisce un quarto compagno?",
+  "5.0": "Sì! Devi battere uno che\nsi chiama Maestro Guadia.",
+  "6.0": "E pare che ce ne\nsiano parecchi!",
+  "10.0": "{s:1f}Che forza!\nE che tipi si uniscono?",
+  "13.0": "Uno serio, uno gentile...\ninsomma, di tutto un po'!",
+  "16.0": "Ah... ehm, ok.",
+  "18.0": "Allora{w:14} ciaooo!",
+  "28.0": "Non mi sembra che ci\nservirà granché..."
+ },
+ "tel_08_03.lbs": {
+  "1.0": "Pronto?!\nSai, in 『Guadia Quest Saga』...",
+  "4.0": "......\n............",
+  "8.0": "Che c'è?\nPerché stai zitto?",
+  "11.0": "Mi hanno prestato un gioco,\ne i salvataggi dell'amico...",
+  "12.0": "li ho sovrascritti\ne cancellati...",
+  "16.0": "Uh! Brutta storia.\nQui non si rimedia più.",
+  "19.0": "Secondo te che devo fare?",
+  "23.0": "'Secondo te che devo fare?'...\nE lo chiedi a me...",
+  "25.0": "Secondo te che deve fare?",
+  "26.0.0": "Chiedere scusa!",
+  "26.0.1": "Zitto e ridallo",
+  "33.0": "Chi è qui con me dice\nche devi chiedergli scusa.",
+  "35.0": "Anch'io penso che sia meglio.",
+  "36.0": "Se chiedi scusa sinceramente,\nvedrai che ti perdona.",
+  "39.0": "...Hai ragione!\nÈ la cosa migliore!",
+  "40.0": "Arino! Scusa! Ti ho\ncancellato il salvataggio!",
+  "44.0": "{s:1e}NON TI PERDONOOO!!!{w:3c}",
+  "54.0": "Ah...! Mi sono scordato\ndi farmelo ridare!",
+  "63.0": "Chi è qui con me dice di\nridarlo senza dire niente.",
+  "66.0": "Giusto! In quel gioco i\nsalvataggi si perdono facile...",
+  "67.0": "Se lo ridò zitto zitto,\nmagari non se ne accorge!",
+  "68.0": "Ah... a proposito,\ncambiando discorso...",
+  "69.0": "il gioco che mi hai prestato,\nArino, te lo ridò presto!",
+  "73.0": "Com'era? Ti è piaciuto?\nPortalo quando vieni da me!",
+  "75.0": "Allora{w:14} ciaooo!",
+  "85.0": "...C'è qualcosa\nche non mi torna."
+ },
+ "tel_08_06.lbs": {
+  "1.0": "Pronto?!\nSai, in 『Guadia Quest Saga』...",
+  "4.0": "......\n............",
+  "8.0": "Che c'è?\nPerché stai zitto?",
+  "11.0": "Mi hanno prestato un gioco,\ne i salvataggi dell'amico...",
+  "12.0": "li ho sovrascritti\ne cancellati...",
+  "16.0": "Uh! Brutta storia.\nQui non si rimedia più.",
+  "19.0": "Secondo te che devo fare?",
+  "23.0": "'Secondo te che devo fare?'...\nE lo chiedi a me...",
+  "25.0": "Secondo te che deve fare?",
+  "26.0.0": "Chiedere scusa!",
+  "26.0.1": "Zitto e ridallo",
+  "33.0": "Chi è qui con me dice\nche devi chiedergli scusa.",
+  "35.0": "Anch'io penso che sia meglio.",
+  "36.0": "Se chiedi scusa sinceramente,\nvedrai che ti perdona.",
+  "39.0": "...Hai ragione!\nÈ la cosa migliore!",
+  "40.0": "Arino! Scusa! Ti ho\ncancellato il salvataggio!",
+  "44.0": "{s:1e}NON TI PERDONOOO!!!{w:3c}",
+  "54.0": "Ah...! Mi sono scordato\ndi farmelo ridare!",
+  "63.0": "Chi è qui con me dice di\nridarlo senza dire niente.",
+  "66.0": "Giusto! In quel gioco i\nsalvataggi si perdono facile...",
+  "67.0": "Se lo ridò zitto zitto,\nmagari non se ne accorge!",
+  "68.0": "Ah... a proposito,\ncambiando discorso...",
+  "69.0": "il gioco che mi hai prestato,\nArino, te lo ridò presto!",
+  "73.0": "Com'era? Ti è piaciuto?\nPortalo quando vieni da me!",
+  "75.0": "Allora{w:14} ciaooo!",
+  "85.0": "...C'è qualcosa\nche non mi torna."
+ },
+ "tel_09_01.lbs": {
+  "0.0": "『Super Demon Returns』\nlo finisco che è un piacere.",
+  "2.0": "Sarà che coi videogiochi\nci so proprio fare...",
+  "5.0": "Ma che stai dicendo?",
+  "6.0": "Scommetto che non hai\npreso tutte le stelle.",
+  "10.0": "Stelle?{w:2d}\n{m:1,1d,0}Tu ne sai qualcosa?{w:1e}",
+  "13.0": "Ci sono quelle cose luccicanti\ncon sopra una lettera.",
+  "15.0": "Se ne prendi 5 per livello,\nallora sì che l'hai finito.",
+  "16.0": "Il tuo è ancora\nun finale da principianti!",
+  "20.0": "Come?!{w:2d}\nLe prendo subito tutte!!",
+  "22.0": "Allora{w:14} ciaooo!",
+  "32.0": "Le stelle\nle lascio a te."
+ },
+ "tel_09_04.lbs": {
+  "0.0": "『Super Demon Returns』\nlo finisco che è un piacere.",
+  "2.0": "Sarà che coi videogiochi\nci so proprio fare...",
+  "5.0": "Ma che stai dicendo?",
+  "6.0": "Scommetto che non hai\npreso tutte le stelle.",
+  "10.0": "Stelle?{w:2d}\n{m:1,1d,0}Tu ne sai qualcosa?{w:1e}",
+  "13.0": "Ci sono quelle cose luccicanti\ncon sopra una lettera.",
+  "15.0": "Se ne prendi 5 per livello,\nallora sì che l'hai finito.",
+  "16.0": "Il tuo è ancora\nun finale da principianti!",
+  "20.0": "Come?!{w:2d}\nLe prendo subito tutte!!",
+  "22.0": "Allora{w:14} ciaooo!",
+  "32.0": "Le stelle\nle lascio a te."
+ },
+ "tel_09_02.lbs": {
+  "1.0": "『Super Demon Returns』\nha un nome lunghissimo.",
+  "3.0": "Tu come lo abbrevi?",
+  "6.0": "Io lo chiamo SuDeRe.",
+  "10.0": "{s:20}Ma che roba! Sudere...\nSembra roba da palestra.",
+  "12.0": "Allora{w:14} ciaooo!",
+  "22.0": "Ognuno lo abbrevia\na modo suo, eh..."
+ },
+ "tel_09_05.lbs": {
+  "1.0": "『Super Demon Returns』\nha un nome lunghissimo.",
+  "3.0": "Tu come lo abbrevi?",
+  "6.0": "Io lo chiamo SuDeRe.",
+  "10.0": "{s:20}Ma che roba! Sudere...\nSembra roba da palestra.",
+  "12.0": "Allora{w:14} ciaooo!",
+  "22.0": "Ognuno lo abbrevia\na modo suo, eh..."
+ },
+ "tel_09_03.lbs": {
+  "0.0": "In 『Super Demon Returns』\nsi può andare dappertutto...",
+  "2.0": "Ci si arriva qui?{w:3c}\n{m:1,8,0}E là, ci si arriva?",
+  "3.0": "E mentre esploro il livello,\n{m:1,b,0}finiscono le mele e addio.",
+  "6.0": "Pure io...",
+  "7.0": "Chi l'ha fatto\nci ha fregati per bene.",
+  "8.0": "La curiosità mi ammazza.",
+  "12.0": "Stiamo attenti tutti e due.\nAllora{w:14} ciaooo!",
+  "22.0": "『Super Demon Returns』...\npiace un sacco anche a lui."
+ },
+ "tel_09_06.lbs": {
+  "0.0": "In 『Super Demon Returns』\nsi può andare dappertutto...",
+  "2.0": "Ci si arriva qui?{w:3c}\n{m:1,8,0}E là, ci si arriva?",
+  "3.0": "E mentre esploro il livello,\n{m:1,b,0}finiscono le mele e addio.",
+  "6.0": "Pure io...",
+  "7.0": "Chi l'ha fatto\nci ha fregati per bene.",
+  "8.0": "La curiosità mi ammazza.",
+  "12.0": "Stiamo attenti tutti e due.\nAllora{w:14} ciaooo!",
+  "22.0": "『Super Demon Returns』...\npiace un sacco anche a lui."
+ },
+ "tel_10_01.lbs": {
+  "2.0": "Papà?",
+  "6.0": "Non sono papà.\nSono Arino.",
+  "9.0": "Fratellone!\nC'è uno che sembra Arino.",
+  "12.0": "E quello chi era?",
+  "15.0": "Scusa, scusa.\nEra mio fratello, messere.",
+  "18.0": "Tuo fratello, messere?",
+  "20.0": "Ma cos'è 'sto messere?\nVa di moda solo a casa tua.",
+  "22.0": "Allora{w:14} ciaooo!",
+  "32.0": "Un pochino mi incuriosisce,\nmessere."
+ },
+ "tel_10_04.lbs": {
+  "2.0": "Papà?",
+  "6.0": "Non sono papà.\nSono Arino.",
+  "9.0": "Fratellone!\nC'è uno che sembra Arino.",
+  "12.0": "E quello chi era?",
+  "15.0": "Scusa, scusa.\nEra mio fratello, messere.",
+  "18.0": "Tuo fratello, messere?",
+  "20.0": "Ma cos'è 'sto messere?\nVa di moda solo a casa tua.",
+  "22.0": "Allora{w:14} ciaooo!",
+  "32.0": "Un pochino mi incuriosisce,\nmessere."
+ },
+ "tel_10_02.lbs": {
+  "1.0": "Per me la console migliore\nresta il Super GameCon.",
+  "4.0": "Dici?",
+  "5.0": "Guarda che l'ENTER-M3500\nè molto più potente, eh!?",
+  "9.0": "Però ha pochi giochi.",
+  "11.0": "Il Super GameCon ha un sacco\ndi giochi diversi: è meglio!",
+  "14.0": "Ma che dici!",
+  "15.0": "Avrà pochi giochi,\nma ognuno è una bomba!",
+  "19.0": "Cosaaa?!",
+  "20.0": "Rispetto al Super GameCon,\nl'ENTER-M3500 è solo...",
+  "21.0": "{s:20}＃＄％＆＃％!!",
+  "24.0": "Come hai detto?!",
+  "25.0": "E allora il Super GameCon è\n{s:20}％％＃＆＄＆＃＆!!",
+  "29.0": "Basta, non ti sopporto più!\nNon ti telefono mai più!",
+  "32.0": "E chi ti vuole!",
+  "33.0": "Scemo, scemo!\nDel Kansaaai!",
+  "37.0": "{s:20}Sei del Kansai anche tu!!",
+  "47.0": "E tu,\nquale preferisci?"
+ },
+ "tel_10_05.lbs": {
+  "1.0": "Per me la console migliore\nresta il Super GameCon.",
+  "4.0": "Dici?",
+  "5.0": "Guarda che l'ENTER-M3500\nè molto più potente, eh!?",
+  "9.0": "Però ha pochi giochi.",
+  "11.0": "Il Super GameCon ha un sacco\ndi giochi diversi: è meglio!",
+  "14.0": "Ma che dici!",
+  "15.0": "Avrà pochi giochi,\nma ognuno è una bomba!",
+  "19.0": "Cosaaa?!",
+  "20.0": "Rispetto al Super GameCon,\nl'ENTER-M3500 è solo...",
+  "21.0": "{s:20}＃＄％＆＃％!!",
+  "24.0": "Come hai detto?!",
+  "25.0": "E allora il Super GameCon è\n{s:20}％％＃＆＄＆＃＆!!",
+  "29.0": "Basta, non ti sopporto più!\nNon ti telefono mai più!",
+  "32.0": "E chi ti vuole!",
+  "33.0": "Scemo, scemo!\nDel Kansaaai!",
+  "37.0": "{s:20}Sei del Kansai anche tu!!",
+  "47.0": "E tu,\nquale preferisci?"
+ },
+ "tel_10_03.lbs": {
+  "1.0": "Escono voci su voci\nsulle console nuove...",
+  "3.0": "e tu sei ancora fissato\ncon quella console perdente?",
+  "6.0": "{s:20}Non chiamarla perdente!\nÈ l'ENTER-M3500!!",
+  "9.0": "Pure la sua famosa potenza,\ncontro le 32 bit, fa pena.",
+  "12.0": "Ma per questo ci attacchi le\nespansioni e la potenzi!!",
+  "13.0": "Attacchi pezzi sopra, sotto,\na destra e a sinistra...",
+  "14.0": "e tiene testa alle 32 bit!",
+  "15.0": "Una console non è fatta\ndi tecnologia...",
+  "16.0": "{s:1f}È fatta di SOGNI!!",
+  "20.0": "Ah, sì? Certo, certo.",
+  "30.0": "Beh, basta che i giochi\nsiano belli, no?"
+ },
+ "tel_10_06.lbs": {
+  "1.0": "Escono voci su voci\nsulle console nuove...",
+  "3.0": "e tu sei ancora fissato\ncon quella console perdente?",
+  "6.0": "{s:20}Non chiamarla perdente!\nÈ l'ENTER-M3500!!",
+  "9.0": "Pure la sua famosa potenza,\ncontro le 32 bit, fa pena.",
+  "12.0": "Ma per questo ci attacchi le\nespansioni e la potenzi!!",
+  "13.0": "Attacchi pezzi sopra, sotto,\na destra e a sinistra...",
+  "14.0": "e tiene testa alle 32 bit!",
+  "15.0": "Una console non è fatta\ndi tecnologia...",
+  "16.0": "{s:1f}È fatta di SOGNI!!",
+  "20.0": "Ah, sì? Certo, certo.",
+  "30.0": "Beh, basta che i giochi\nsiano belli, no?"
+ },
+ "tel_11_01.lbs": {
+  "2.0": "{s:20}Se mi stappo gli occhi,\nsuccede un disastro!",
+  "3.0": "Insomma, basta superare\ntutti i giochi che ho in casa.",
+  "5.0": "Diamoci dentro!!"
+ }
+}

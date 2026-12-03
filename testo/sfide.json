@@ -1,0 +1,3087 @@
+{
+ "chal_letter_01_01_01.lbs": {
+  "0.0": "Sconfiggi 16 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 16 nemici! Col game over il conteggio\nriparte da zero. Alterna le 2 verghe, rossa e\nblu, e colpisci i punti deboli!"
+ },
+ "chal_letter_01_01_02.lbs": {
+  "0.0": "Sconfiggi 32 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 32 nemici! Col game over il conteggio\nriparte da zero. Alterna le 2 verghe, rossa e\nblu, e colpisci i punti deboli!"
+ },
+ "chal_letter_01_01_03.lbs": {
+  "0.0": "Sconfiggi 48 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 48 nemici! Col game over il conteggio\nriparte da zero. Alterna le 2 verghe, rossa e\nblu, e colpisci i punti deboli!"
+ },
+ "chal_letter_01_01_04.lbs": {
+  "0.0": "Sconfiggi 64 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 64 nemici! Col game over il conteggio\nriparte da zero. Alterna le 2 verghe, rossa e\nblu, e colpisci i punti deboli!"
+ },
+ "chal_letter_01_01_05.lbs": {
+  "0.0": "Sconfiggi 80 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 80 nemici! Col game over il conteggio\nriparte da zero. Alterna le 2 verghe, rossa e\nblu, e colpisci i punti deboli!"
+ },
+ "chal_letter_01_01_06.lbs": {
+  "0.0": "Sconfiggi 96 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 96 nemici! Col game over il conteggio\nriparte da zero. Alterna le 2 verghe, rossa e\nblu, e colpisci i punti deboli!"
+ },
+ "chal_letter_01_01_07.lbs": {
+  "0.0": "Sconfiggi 112 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 112 nemici! Col game over il conteggio\nriparte da zero. Alterna le 2 verghe, rossa e\nblu, e colpisci i punti deboli!"
+ },
+ "chal_letter_01_01_08.lbs": {
+  "0.0": "Sconfiggi 128 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 128 nemici! Col game over il conteggio\nriparte da zero. Alterna le 2 verghe, rossa e\nblu, e colpisci i punti deboli!"
+ },
+ "chal_letter_01_02_01.lbs": {
+  "0.0": "Punta a 50000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n50000 punti! Prendi in ordine i cristalli\ngrandi che brillano per alzare il\nmoltiplicatore, e sfrutta gemme e campane!"
+ },
+ "chal_letter_01_02_02.lbs": {
+  "0.0": "Punta a 100000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n100000 punti! Prendi in ordine i cristalli\ngrandi che brillano per alzare il\nmoltiplicatore, e sfrutta gemme e campane!"
+ },
+ "chal_letter_01_02_03.lbs": {
+  "0.0": "Punta a 150000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n150000 punti! Prendi in ordine i cristalli\ngrandi che brillano per alzare il\nmoltiplicatore, e sfrutta gemme e campane!"
+ },
+ "chal_letter_01_02_04.lbs": {
+  "0.0": "Punta a 200000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n200000 punti! Prendi in ordine i cristalli\ngrandi che brillano per alzare il\nmoltiplicatore, e sfrutta gemme e campane!"
+ },
+ "chal_letter_01_02_05.lbs": {
+  "0.0": "Punta a 250000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n250000 punti! Prendi in ordine i cristalli\ngrandi che brillano per alzare il\nmoltiplicatore, e sfrutta gemme e campane!"
+ },
+ "chal_letter_01_02_06.lbs": {
+  "0.0": "Punta a 300000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n300000 punti! Prendi in ordine i cristalli\ngrandi che brillano per alzare il\nmoltiplicatore, e sfrutta gemme e campane!"
+ },
+ "chal_letter_01_02_07.lbs": {
+  "0.0": "Punta a 350000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n350000 punti! Prendi in ordine i cristalli\ngrandi che brillano per alzare il\nmoltiplicatore, e sfrutta gemme e campane!"
+ },
+ "chal_letter_01_02_08.lbs": {
+  "0.0": "Punta a 400000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n400000 punti! Prendi in ordine i cristalli\ngrandi che brillano per alzare il\nmoltiplicatore, e sfrutta gemme e campane!"
+ },
+ "chal_letter_01_03_01.lbs": {
+  "0.0": "Al piano 4 senza battere nemici!",
+  "2.0": "Superi la sfida se arrivi al piano 4 senza\nsconfiggere nemici! Se ne batti uno per\nsbaglio, resetta e ricomincia. Studia piani e\nnemici e prendi i cristalli con astuzia!"
+ },
+ "chal_letter_01_03_02.lbs": {
+  "0.0": "Al piano 8 senza battere nemici!",
+  "2.0": "Superi la sfida se arrivi al piano 8 senza\nsconfiggere nemici! Se ne batti uno per\nsbaglio, resetta e ricomincia. Studia piani e\nnemici e prendi i cristalli con astuzia!"
+ },
+ "chal_letter_01_03_03.lbs": {
+  "0.0": "Al piano 12 senza battere nemici!",
+  "2.0": "Superi la sfida se arrivi al piano 12 senza\nsconfiggere nemici! Se ne batti uno per\nsbaglio, resetta e ricomincia. Studia piani e\nnemici e prendi i cristalli con astuzia!"
+ },
+ "chal_letter_01_03_04.lbs": {
+  "0.0": "Al piano 16 senza battere nemici!",
+  "2.0": "Superi la sfida se arrivi al piano 16 senza\nsconfiggere nemici! Se ne batti uno per\nsbaglio, resetta e ricomincia. Studia piani e\nnemici e prendi i cristalli con astuzia!"
+ },
+ "chal_letter_01_03_05.lbs": {
+  "0.0": "Al piano 20 senza battere nemici!",
+  "2.0": "Superi la sfida se arrivi al piano 20 senza\nsconfiggere nemici! Se ne batti uno per\nsbaglio, resetta e ricomincia. Studia piani e\nnemici e prendi i cristalli con astuzia!"
+ },
+ "chal_letter_01_03_06.lbs": {
+  "0.0": "Al piano 24 senza battere nemici!",
+  "2.0": "Superi la sfida se arrivi al piano 24 senza\nsconfiggere nemici! Se ne batti uno per\nsbaglio, resetta e ricomincia. Studia piani e\nnemici e prendi i cristalli con astuzia!"
+ },
+ "chal_letter_01_03_07.lbs": {
+  "0.0": "Al piano 28 senza battere nemici!",
+  "2.0": "Superi la sfida se arrivi al piano 28 senza\nsconfiggere nemici! Se ne batti uno per\nsbaglio, resetta e ricomincia. Studia piani e\nnemici e prendi i cristalli con astuzia!"
+ },
+ "chal_letter_01_03_08.lbs": {
+  "0.0": "Al piano 32 senza battere nemici!",
+  "2.0": "Superi la sfida se arrivi al piano 32 senza\nsconfiggere nemici! Se ne batti uno per\nsbaglio, resetta e ricomincia. Studia piani e\nnemici e prendi i cristalli con astuzia!"
+ },
+ "chal_letter_01_04_01.lbs": {
+  "0.0": "Prendi 100 monete bonus!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 100 monete bonus! Col game over il\nconteggio riparte da zero. Gioca con prudenza,\nma anche con coraggio!"
+ },
+ "chal_letter_01_04_02.lbs": {
+  "0.0": "Prendi 200 monete bonus!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 200 monete bonus! Col game over il\nconteggio riparte da zero. Gioca con prudenza,\nma anche con coraggio!"
+ },
+ "chal_letter_01_04_03.lbs": {
+  "0.0": "Prendi 300 monete bonus!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 300 monete bonus! Col game over il\nconteggio riparte da zero. Gioca con prudenza,\nma anche con coraggio!"
+ },
+ "chal_letter_01_04_04.lbs": {
+  "0.0": "Prendi 400 monete bonus!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 400 monete bonus! Col game over il\nconteggio riparte da zero. Gioca con prudenza,\nma anche con coraggio!"
+ },
+ "chal_letter_01_04_05.lbs": {
+  "0.0": "Prendi 500 monete bonus!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 500 monete bonus! Col game over il\nconteggio riparte da zero. Gioca con prudenza,\nma anche con coraggio!"
+ },
+ "chal_letter_01_04_06.lbs": {
+  "0.0": "Prendi 600 monete bonus!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 600 monete bonus! Col game over il\nconteggio riparte da zero. Gioca con prudenza,\nma anche con coraggio!"
+ },
+ "chal_letter_01_04_07.lbs": {
+  "0.0": "Prendi 700 monete bonus!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 700 monete bonus! Col game over il\nconteggio riparte da zero. Gioca con prudenza,\nma anche con coraggio!"
+ },
+ "chal_letter_01_04_08.lbs": {
+  "0.0": "Prendi 800 monete bonus!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 800 monete bonus! Col game over il\nconteggio riparte da zero. Gioca con prudenza,\nma anche con coraggio!"
+ },
+ "chal_letter_01_05_01.lbs": {
+  "0.0": "Apri i forzieri e prendi corone: 1!",
+  "2.0": "Superi la sfida se con le chiavi apri i\nforzieri dei nemici dei piani multipli di 4.\nCorone da prendere: 1! La 1a chiave ce l'ha un\nnemico del piano 2!"
+ },
+ "chal_letter_01_05_02.lbs": {
+  "0.0": "Apri i forzieri e prendi corone: 2!",
+  "2.0": "Superi la sfida se con le chiavi apri i\nforzieri dei nemici dei piani multipli di 4.\nCorone da prendere: 2! La 2a chiave ce l'ha un\nnemico del piano 6!"
+ },
+ "chal_letter_01_05_03.lbs": {
+  "0.0": "Apri i forzieri e prendi corone: 3!",
+  "2.0": "Superi la sfida se con le chiavi apri i\nforzieri dei nemici dei piani multipli di 4.\nCorone da prendere: 3! La 3a chiave ce l'ha un\nnemico del piano 10!"
+ },
+ "chal_letter_01_05_04.lbs": {
+  "0.0": "Apri i forzieri e prendi corone: 4!",
+  "2.0": "Superi la sfida se con le chiavi apri i\nforzieri dei nemici dei piani multipli di 4.\nCorone da prendere: 4! La 4a chiave ce l'ha un\nnemico del piano 14!"
+ },
+ "chal_letter_01_05_05.lbs": {
+  "0.0": "Apri i forzieri e prendi corone: 5!",
+  "2.0": "Superi la sfida se con le chiavi apri i\nforzieri dei nemici dei piani multipli di 4.\nCorone da prendere: 5! La 5a chiave ce l'ha un\nnemico del piano 18!"
+ },
+ "chal_letter_01_05_06.lbs": {
+  "0.0": "Apri i forzieri e prendi corone: 6!",
+  "2.0": "Superi la sfida se con le chiavi apri i\nforzieri dei nemici dei piani multipli di 4.\nCorone da prendere: 6! La 6a chiave ce l'ha un\nnemico del piano 22!"
+ },
+ "chal_letter_01_05_07.lbs": {
+  "0.0": "Apri i forzieri e prendi corone: 7!",
+  "2.0": "Superi la sfida se con le chiavi apri i\nforzieri dei nemici dei piani multipli di 4.\nCorone da prendere: 7! La 7a chiave ce l'ha un\nnemico del piano 26!"
+ },
+ "chal_letter_01_05_08.lbs": {
+  "0.0": "Apri i forzieri e prendi corone: 8!",
+  "2.0": "Superi la sfida se con le chiavi apri i\nforzieri dei nemici dei piani multipli di 4.\nCorone da prendere: 8! La 8a chiave ce l'ha un\nnemico del piano 30!"
+ },
+ "chal_letter_02_01_01.lbs": {
+  "0.0": "Abbatti 80 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 80 nemici! Col game over il conteggio\nriparte da zero. Potenziato, il 3° colpo a\nraffica è perforante: sfruttalo!"
+ },
+ "chal_letter_02_01_02.lbs": {
+  "0.0": "Abbatti 160 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 160 nemici! Col game over il conteggio\nriparte da zero. Potenziato, il 3° colpo a\nraffica è perforante: sfruttalo!"
+ },
+ "chal_letter_02_01_03.lbs": {
+  "0.0": "Abbatti 240 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 240 nemici! Col game over il conteggio\nriparte da zero. Potenziato, il 3° colpo a\nraffica è perforante: sfruttalo!"
+ },
+ "chal_letter_02_01_04.lbs": {
+  "0.0": "Abbatti 320 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 320 nemici! Col game over il conteggio\nriparte da zero. Potenziato, il 3° colpo a\nraffica è perforante: sfruttalo!"
+ },
+ "chal_letter_02_01_05.lbs": {
+  "0.0": "Abbatti 400 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 400 nemici! Col game over il conteggio\nriparte da zero. Potenziato, il 3° colpo a\nraffica è perforante: sfruttalo!"
+ },
+ "chal_letter_02_01_06.lbs": {
+  "0.0": "Abbatti 480 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 480 nemici! Col game over il conteggio\nriparte da zero. Potenziato, il 3° colpo a\nraffica è perforante: sfruttalo!"
+ },
+ "chal_letter_02_01_07.lbs": {
+  "0.0": "Abbatti 560 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 560 nemici! Col game over il conteggio\nriparte da zero. Potenziato, il 3° colpo a\nraffica è perforante: sfruttalo!"
+ },
+ "chal_letter_02_01_08.lbs": {
+  "0.0": "Abbatti 640 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 640 nemici! Col game over il conteggio\nriparte da zero. Potenziato, il 3° colpo a\nraffica è perforante: sfruttalo!"
+ },
+ "chal_letter_02_02_01.lbs": {
+  "0.0": "Punta a 10000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n10000 punti! Nei livelli del portale a volte\nappaiono personaggi segreti che valgono tanto:\napri i portali e usali!"
+ },
+ "chal_letter_02_02_02.lbs": {
+  "0.0": "Punta a 40000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n40000 punti! Nei livelli del portale a volte\nappaiono personaggi segreti che valgono tanto:\napri i portali e usali!"
+ },
+ "chal_letter_02_02_03.lbs": {
+  "0.0": "Punta a 80000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n80000 punti! Nei livelli del portale a volte\nappaiono personaggi segreti che valgono tanto:\napri i portali e usali!"
+ },
+ "chal_letter_02_02_04.lbs": {
+  "0.0": "Punta a 120000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n120000 punti! Nei livelli del portale a volte\nappaiono personaggi segreti che valgono tanto:\napri i portali e usali!"
+ },
+ "chal_letter_02_02_05.lbs": {
+  "0.0": "Punta a 240000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n240000 punti! Nei livelli del portale a volte\nappaiono personaggi segreti che valgono tanto:\napri i portali e usali!"
+ },
+ "chal_letter_02_02_06.lbs": {
+  "0.0": "Punta a 300000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n300000 punti! Nei livelli del portale a volte\nappaiono personaggi segreti che valgono tanto:\napri i portali e usali!"
+ },
+ "chal_letter_02_02_07.lbs": {
+  "0.0": "Punta a 360000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n360000 punti! Nei livelli del portale a volte\nappaiono personaggi segreti che valgono tanto:\napri i portali e usali!"
+ },
+ "chal_letter_02_02_08.lbs": {
+  "0.0": "Punta a 420000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n420000 punti! Nei livelli del portale a volte\nappaiono personaggi segreti che valgono tanto:\napri i portali e usali!"
+ },
+ "chal_letter_02_03_01.lbs": {
+  "0.0": "Supera il livello 2 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 2 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Studia i colpi\nnemici e pensa solo a schivare!"
+ },
+ "chal_letter_02_03_02.lbs": {
+  "0.0": "Supera il livello 4 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 4 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Studia i colpi\nnemici e pensa solo a schivare!"
+ },
+ "chal_letter_02_03_03.lbs": {
+  "0.0": "Supera il livello 6 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 6 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Studia i colpi\nnemici e pensa solo a schivare!"
+ },
+ "chal_letter_02_03_04.lbs": {
+  "0.0": "Supera il livello 8 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 8 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Studia i colpi\nnemici e pensa solo a schivare!"
+ },
+ "chal_letter_02_03_05.lbs": {
+  "0.0": "Supera il livello 10 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 10 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Studia i colpi\nnemici e pensa solo a schivare!"
+ },
+ "chal_letter_02_03_06.lbs": {
+  "0.0": "Supera il livello 12 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 12 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Studia i colpi\nnemici e pensa solo a schivare!"
+ },
+ "chal_letter_02_03_07.lbs": {
+  "0.0": "Supera il livello 14 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 14 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Studia i colpi\nnemici e pensa solo a schivare!"
+ },
+ "chal_letter_02_03_08.lbs": {
+  "0.0": "Supera il livello 16 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 16 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Studia i colpi\nnemici e pensa solo a schivare!"
+ },
+ "chal_letter_02_04_01.lbs": {
+  "0.0": "Usa 2 volte un portale!",
+  "2.0": "Superi la sfida se in 1 partita usi 2 volte un\nportale! Appare se abbatti per primo il nemico\nminore che entra brillando: colpiscilo quando\nè in formazione!"
+ },
+ "chal_letter_02_04_02.lbs": {
+  "0.0": "Usa 4 volte un portale!",
+  "2.0": "Superi la sfida se in 1 partita usi 4 volte un\nportale! Appare se abbatti per primo il nemico\nminore che entra brillando: colpiscilo quando\nè in formazione!"
+ },
+ "chal_letter_02_04_03.lbs": {
+  "0.0": "Usa 6 volte un portale!",
+  "2.0": "Superi la sfida se in 1 partita usi 6 volte un\nportale! Appare se abbatti per primo il nemico\nminore che entra brillando: colpiscilo quando\nè in formazione!"
+ },
+ "chal_letter_02_04_04.lbs": {
+  "0.0": "Usa 8 volte un portale!",
+  "2.0": "Superi la sfida se in 1 partita usi 8 volte un\nportale! Appare se abbatti per primo il nemico\nminore che entra brillando: colpiscilo quando\nè in formazione!"
+ },
+ "chal_letter_02_04_05.lbs": {
+  "0.0": "Usa 9 volte un portale!",
+  "2.0": "Superi la sfida se in 1 partita usi 9 volte un\nportale! Appare se abbatti per primo il nemico\nminore che entra brillando: colpiscilo quando\nè in formazione!"
+ },
+ "chal_letter_02_04_06.lbs": {
+  "0.0": "Usa 10 volte un portale!",
+  "2.0": "Superi la sfida se in 1 partita usi 10 volte\nun portale! Appare se abbatti per primo il\nnemico minore che entra brillando: colpiscilo\nquando è in formazione!"
+ },
+ "chal_letter_02_04_07.lbs": {
+  "0.0": "Usa 11 volte un portale!",
+  "2.0": "Superi la sfida se in 1 partita usi 11 volte\nun portale! Appare se abbatti per primo il\nnemico minore che entra brillando: colpiscilo\nquando è in formazione!"
+ },
+ "chal_letter_02_04_08.lbs": {
+  "0.0": "Usa 12 volte un portale!",
+  "2.0": "Superi la sfida se in 1 partita usi 12 volte\nun portale! Appare se abbatti per primo il\nnemico minore che entra brillando: colpiscilo\nquando è in formazione!"
+ },
+ "chal_letter_02_05_01.lbs": {
+  "0.0": "Zona Asteroidi: abbatti 10 meteoriti!",
+  "2.0": "Superi la sfida se in 1 partita distruggi in\ntutto 10 meteoriti nella Zona Asteroidi! Col\ngame over il conteggio riparte da zero. Punta\nai livelli multipli di 4!"
+ },
+ "chal_letter_02_05_02.lbs": {
+  "0.0": "Zona Asteroidi: abbatti 20 meteoriti!",
+  "2.0": "Superi la sfida se in 1 partita distruggi in\ntutto 20 meteoriti nella Zona Asteroidi! Col\ngame over il conteggio riparte da zero. Punta\nai livelli multipli di 4!"
+ },
+ "chal_letter_02_05_03.lbs": {
+  "0.0": "Zona Asteroidi: abbatti 30 meteoriti!",
+  "2.0": "Superi la sfida se in 1 partita distruggi in\ntutto 30 meteoriti nella Zona Asteroidi! Col\ngame over il conteggio riparte da zero. Punta\nai livelli multipli di 4!"
+ },
+ "chal_letter_02_05_04.lbs": {
+  "0.0": "Zona Asteroidi: abbatti 40 meteoriti!",
+  "2.0": "Superi la sfida se in 1 partita distruggi in\ntutto 40 meteoriti nella Zona Asteroidi! Col\ngame over il conteggio riparte da zero. Punta\nai livelli multipli di 4!"
+ },
+ "chal_letter_02_05_05.lbs": {
+  "0.0": "Zona Asteroidi: abbatti 50 meteoriti!",
+  "2.0": "Superi la sfida se in 1 partita distruggi in\ntutto 50 meteoriti nella Zona Asteroidi! Col\ngame over il conteggio riparte da zero. Punta\nai livelli multipli di 4!"
+ },
+ "chal_letter_02_05_06.lbs": {
+  "0.0": "Zona Asteroidi: abbatti 60 meteoriti!",
+  "2.0": "Superi la sfida se in 1 partita distruggi in\ntutto 60 meteoriti nella Zona Asteroidi! Col\ngame over il conteggio riparte da zero. Punta\nai livelli multipli di 4!"
+ },
+ "chal_letter_02_05_07.lbs": {
+  "0.0": "Zona Asteroidi: abbatti 70 meteoriti!",
+  "2.0": "Superi la sfida se in 1 partita distruggi in\ntutto 70 meteoriti nella Zona Asteroidi! Col\ngame over il conteggio riparte da zero. Punta\nai livelli multipli di 4!"
+ },
+ "chal_letter_02_05_08.lbs": {
+  "0.0": "Zona Asteroidi: abbatti 80 meteoriti!",
+  "2.0": "Superi la sfida se in 1 partita distruggi in\ntutto 80 meteoriti nella Zona Asteroidi! Col\ngame over il conteggio riparte da zero. Punta\nai livelli multipli di 4!"
+ },
+ "chal_letter_03_01_01.lbs": {
+  "0.0": "Abbatti 20 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 20 nemici! Col game over il conteggio\nriparte da zero. Ricorda: finito un livello,\nla vita torna al massimo!"
+ },
+ "chal_letter_03_01_02.lbs": {
+  "0.0": "Abbatti 40 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 40 nemici! Col game over il conteggio\nriparte da zero. Ricorda: finito un livello,\nla vita torna al massimo!"
+ },
+ "chal_letter_03_01_03.lbs": {
+  "0.0": "Abbatti 60 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 60 nemici! Col game over il conteggio\nriparte da zero. Ricorda: finito un livello,\nla vita torna al massimo!"
+ },
+ "chal_letter_03_01_04.lbs": {
+  "0.0": "Abbatti 80 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 80 nemici! Col game over il conteggio\nriparte da zero. Ricorda: finito un livello,\nla vita torna al massimo!"
+ },
+ "chal_letter_03_01_05.lbs": {
+  "0.0": "Abbatti 100 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 100 nemici! Col game over il conteggio\nriparte da zero. Ricorda: finito un livello,\nla vita torna al massimo!"
+ },
+ "chal_letter_03_01_06.lbs": {
+  "0.0": "Abbatti 120 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 120 nemici! Col game over il conteggio\nriparte da zero. Ricorda: finito un livello,\nla vita torna al massimo!"
+ },
+ "chal_letter_03_01_07.lbs": {
+  "0.0": "Abbatti 140 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 140 nemici! Col game over il conteggio\nriparte da zero. Ricorda: finito un livello,\nla vita torna al massimo!"
+ },
+ "chal_letter_03_01_08.lbs": {
+  "0.0": "Abbatti 160 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 160 nemici! Col game over il conteggio\nriparte da zero. Ricorda: finito un livello,\nla vita torna al massimo!"
+ },
+ "chal_letter_03_02_01.lbs": {
+  "0.0": "Punta a 5000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n5000 punti! Se un nemico lanciato ne travolge\naltri, i punti si moltiplicano per 2! Fai\nvolare i nemici e alza il punteggio!"
+ },
+ "chal_letter_03_02_02.lbs": {
+  "0.0": "Punta a 10000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n10000 punti! Se un nemico lanciato ne travolge\naltri, i punti si moltiplicano per 2! Fai\nvolare i nemici e alza il punteggio!"
+ },
+ "chal_letter_03_02_03.lbs": {
+  "0.0": "Punta a 15000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n15000 punti! Se un nemico lanciato ne travolge\naltri, i punti si moltiplicano per 2! Fai\nvolare i nemici e alza il punteggio!"
+ },
+ "chal_letter_03_02_04.lbs": {
+  "0.0": "Punta a 20000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n20000 punti! Se un nemico lanciato ne travolge\naltri, i punti si moltiplicano per 2! Fai\nvolare i nemici e alza il punteggio!"
+ },
+ "chal_letter_03_02_05.lbs": {
+  "0.0": "Punta a 25000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n25000 punti! Se un nemico lanciato ne travolge\naltri, i punti si moltiplicano per 2! Fai\nvolare i nemici e alza il punteggio!"
+ },
+ "chal_letter_03_02_06.lbs": {
+  "0.0": "Punta a 30000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n30000 punti! Se un nemico lanciato ne travolge\naltri, i punti si moltiplicano per 2! Fai\nvolare i nemici e alza il punteggio!"
+ },
+ "chal_letter_03_02_07.lbs": {
+  "0.0": "Punta a 35000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n35000 punti! Se un nemico lanciato ne travolge\naltri, i punti si moltiplicano per 2! Fai\nvolare i nemici e alza il punteggio!"
+ },
+ "chal_letter_03_02_08.lbs": {
+  "0.0": "Punta a 40000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n40000 punti! Se un nemico lanciato ne travolge\naltri, i punti si moltiplicano per 2! Fai\nvolare i nemici e alza il punteggio!"
+ },
+ "chal_letter_03_03_01.lbs": {
+  "0.0": "Livello 1: miniboss senza errori!",
+  "2.0": "Superi la sfida se batti il miniboss del\nlivello 1 senza errori! Se perdi anche 1 sola\nvita hai fallito: resetta e ricomincia. Fino\nal miniboss non sprecare vita!"
+ },
+ "chal_letter_03_03_02.lbs": {
+  "0.0": "Livello 1: boss senza errori!",
+  "2.0": "Superi la sfida se batti il boss del livello 1\nsenza errori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Fino al boss\nnon sprecare vita!"
+ },
+ "chal_letter_03_03_03.lbs": {
+  "0.0": "Livello 2: miniboss senza errori!",
+  "2.0": "Superi la sfida se batti il miniboss del\nlivello 2 senza errori! Se perdi anche 1 sola\nvita hai fallito: resetta e ricomincia. Fino\nal miniboss non sprecare vita!"
+ },
+ "chal_letter_03_03_04.lbs": {
+  "0.0": "Livello 2: boss senza errori!",
+  "2.0": "Superi la sfida se batti il boss del livello 2\nsenza errori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Fino al boss\nnon sprecare vita!"
+ },
+ "chal_letter_03_03_05.lbs": {
+  "0.0": "Livello 3: miniboss senza errori!",
+  "2.0": "Superi la sfida se batti il miniboss del\nlivello 3 senza errori! Se perdi anche 1 sola\nvita hai fallito: resetta e ricomincia. Fino\nal miniboss non sprecare vita!"
+ },
+ "chal_letter_03_03_06.lbs": {
+  "0.0": "Livello 3: boss senza errori!",
+  "2.0": "Superi la sfida se batti il boss del livello 3\nsenza errori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Fino al boss\nnon sprecare vita!"
+ },
+ "chal_letter_03_03_07.lbs": {
+  "0.0": "Livello 4: miniboss senza errori!",
+  "2.0": "Superi la sfida se batti il miniboss del\nlivello 4 senza errori! Se perdi anche 1 sola\nvita hai fallito: resetta e ricomincia. Fino\nal miniboss non sprecare vita!"
+ },
+ "chal_letter_03_03_08.lbs": {
+  "0.0": "Livello 4: boss senza errori!",
+  "2.0": "Superi la sfida se batti il boss del livello 4\nsenza errori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Fino al boss\nnon sprecare vita!"
+ },
+ "chal_letter_03_04_01.lbs": {
+  "0.0": "Prendi in tutto 8 segni Ki!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 8 segni Ki! Col game over il conteggio\nriparte da zero. Lancia un nemico sugli altri:\nchi viene travolto lascia un segno Ki!"
+ },
+ "chal_letter_03_04_02.lbs": {
+  "0.0": "Prendi in tutto 12 segni Ki!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 12 segni Ki! Col game over il conteggio\nriparte da zero. Lancia un nemico sugli altri:\nchi viene travolto lascia un segno Ki!"
+ },
+ "chal_letter_03_04_03.lbs": {
+  "0.0": "Prendi in tutto 16 segni Ki!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 16 segni Ki! Col game over il conteggio\nriparte da zero. Lancia un nemico sugli altri:\nchi viene travolto lascia un segno Ki!"
+ },
+ "chal_letter_03_04_04.lbs": {
+  "0.0": "Prendi in tutto 20 segni Ki!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 20 segni Ki! Col game over il conteggio\nriparte da zero. Lancia un nemico sugli altri:\nchi viene travolto lascia un segno Ki!"
+ },
+ "chal_letter_03_04_05.lbs": {
+  "0.0": "Prendi in tutto 24 segni Ki!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 24 segni Ki! Col game over il conteggio\nriparte da zero. Lancia un nemico sugli altri:\nchi viene travolto lascia un segno Ki!"
+ },
+ "chal_letter_03_04_06.lbs": {
+  "0.0": "Prendi in tutto 28 segni Ki!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 28 segni Ki! Col game over il conteggio\nriparte da zero. Lancia un nemico sugli altri:\nchi viene travolto lascia un segno Ki!"
+ },
+ "chal_letter_03_04_07.lbs": {
+  "0.0": "Prendi in tutto 32 segni Ki!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 32 segni Ki! Col game over il conteggio\nriparte da zero. Lancia un nemico sugli altri:\nchi viene travolto lascia un segno Ki!"
+ },
+ "chal_letter_03_04_08.lbs": {
+  "0.0": "Prendi in tutto 36 segni Ki!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 36 segni Ki! Col game over il conteggio\nriparte da zero. Lancia un nemico sugli altri:\nchi viene travolto lascia un segno Ki!"
+ },
+ "chal_letter_03_05_01.lbs": {
+  "0.0": "Lancia nemici e travolgine 10!",
+  "2.0": "Superi la sfida se in 1 partita travolgi in\ntutto 10 nemici lanciandoci contro altri\nnemici! Col game over il conteggio riparte da\nzero. Fai volare i nemici senza sosta!"
+ },
+ "chal_letter_03_05_02.lbs": {
+  "0.0": "Lancia nemici e travolgine 20!",
+  "2.0": "Superi la sfida se in 1 partita travolgi in\ntutto 20 nemici lanciandoci contro altri\nnemici! Col game over il conteggio riparte da\nzero. Fai volare i nemici senza sosta!"
+ },
+ "chal_letter_03_05_03.lbs": {
+  "0.0": "Lancia nemici e travolgine 30!",
+  "2.0": "Superi la sfida se in 1 partita travolgi in\ntutto 30 nemici lanciandoci contro altri\nnemici! Col game over il conteggio riparte da\nzero. Fai volare i nemici senza sosta!"
+ },
+ "chal_letter_03_05_04.lbs": {
+  "0.0": "Lancia nemici e travolgine 40!",
+  "2.0": "Superi la sfida se in 1 partita travolgi in\ntutto 40 nemici lanciandoci contro altri\nnemici! Col game over il conteggio riparte da\nzero. Fai volare i nemici senza sosta!"
+ },
+ "chal_letter_03_05_05.lbs": {
+  "0.0": "Lancia nemici e travolgine 50!",
+  "2.0": "Superi la sfida se in 1 partita travolgi in\ntutto 50 nemici lanciandoci contro altri\nnemici! Col game over il conteggio riparte da\nzero. Fai volare i nemici senza sosta!"
+ },
+ "chal_letter_03_05_06.lbs": {
+  "0.0": "Lancia nemici e travolgine 60!",
+  "2.0": "Superi la sfida se in 1 partita travolgi in\ntutto 60 nemici lanciandoci contro altri\nnemici! Col game over il conteggio riparte da\nzero. Fai volare i nemici senza sosta!"
+ },
+ "chal_letter_03_05_07.lbs": {
+  "0.0": "Lancia nemici e travolgine 70!",
+  "2.0": "Superi la sfida se in 1 partita travolgi in\ntutto 70 nemici lanciandoci contro altri\nnemici! Col game over il conteggio riparte da\nzero. Fai volare i nemici senza sosta!"
+ },
+ "chal_letter_03_05_08.lbs": {
+  "0.0": "Lancia nemici e travolgine 80!",
+  "2.0": "Superi la sfida se in 1 partita travolgi in\ntutto 80 nemici lanciandoci contro altri\nnemici! Col game over il conteggio riparte da\nzero. Fai volare i nemici senza sosta!"
+ },
+ "chal_letter_04_01_01.lbs": {
+  "0.0": "Sconfiggi 10 nemici con le porte!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 10 nemici con le porte! Col game over il\nconteggio riparte da zero. Se giri una porta,\ngirano tutte quelle del suo colore!"
+ },
+ "chal_letter_04_01_02.lbs": {
+  "0.0": "Sconfiggi 20 nemici con le porte!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 20 nemici con le porte! Col game over il\nconteggio riparte da zero. Se giri una porta,\ngirano tutte quelle del suo colore!"
+ },
+ "chal_letter_04_01_03.lbs": {
+  "0.0": "Sconfiggi 30 nemici con le porte!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 30 nemici con le porte! Col game over il\nconteggio riparte da zero. Se giri una porta,\ngirano tutte quelle del suo colore!"
+ },
+ "chal_letter_04_01_04.lbs": {
+  "0.0": "Sconfiggi 40 nemici con le porte!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 40 nemici con le porte! Col game over il\nconteggio riparte da zero. Se giri una porta,\ngirano tutte quelle del suo colore!"
+ },
+ "chal_letter_04_01_05.lbs": {
+  "0.0": "Sconfiggi 60 nemici con le porte!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 60 nemici con le porte! Col game over il\nconteggio riparte da zero. Se giri una porta,\ngirano tutte quelle del suo colore!"
+ },
+ "chal_letter_04_01_06.lbs": {
+  "0.0": "Sconfiggi 80 nemici con le porte!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 80 nemici con le porte! Col game over il\nconteggio riparte da zero. Se giri una porta,\ngirano tutte quelle del suo colore!"
+ },
+ "chal_letter_04_01_07.lbs": {
+  "0.0": "Sconfiggi 100 nemici con le porte!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 100 nemici con le porte! Col game over\nil conteggio riparte da zero. Se giri una\nporta, girano tutte quelle del suo colore!"
+ },
+ "chal_letter_04_01_08.lbs": {
+  "0.0": "Sconfiggi 120 nemici con le porte!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 120 nemici con le porte! Col game over\nil conteggio riparte da zero. Se giri una\nporta, girano tutte quelle del suo colore!"
+ },
+ "chal_letter_04_02_01.lbs": {
+  "0.0": "Punta a 5000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n5000 punti! Se finisci un piano senza subire\ndanni, alla fine ricevi punti bonus: non\nlasciarteli scappare!"
+ },
+ "chal_letter_04_02_02.lbs": {
+  "0.0": "Punta a 10000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n10000 punti! Se finisci un piano senza subire\ndanni, alla fine ricevi punti bonus: non\nlasciarteli scappare!"
+ },
+ "chal_letter_04_02_03.lbs": {
+  "0.0": "Punta a 20000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n20000 punti! Se finisci un piano senza subire\ndanni, alla fine ricevi punti bonus: non\nlasciarteli scappare!"
+ },
+ "chal_letter_04_02_04.lbs": {
+  "0.0": "Punta a 30000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n30000 punti! Se finisci un piano senza subire\ndanni, alla fine ricevi punti bonus: non\nlasciarteli scappare!"
+ },
+ "chal_letter_04_02_05.lbs": {
+  "0.0": "Punta a 40000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n40000 punti! Se finisci un piano senza subire\ndanni, alla fine ricevi punti bonus: non\nlasciarteli scappare!"
+ },
+ "chal_letter_04_02_06.lbs": {
+  "0.0": "Punta a 60000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n60000 punti! Se finisci un piano senza subire\ndanni, alla fine ricevi punti bonus: non\nlasciarteli scappare!"
+ },
+ "chal_letter_04_02_07.lbs": {
+  "0.0": "Punta a 80000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n80000 punti! Se finisci un piano senza subire\ndanni, alla fine ricevi punti bonus: non\nlasciarteli scappare!"
+ },
+ "chal_letter_04_02_08.lbs": {
+  "0.0": "Punta a 100000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n100000 punti! Se finisci un piano senza subire\ndanni, alla fine ricevi punti bonus: non\nlasciarteli scappare!"
+ },
+ "chal_letter_04_03_01.lbs": {
+  "0.0": "Supera il piano 2 senza errori!",
+  "2.0": "Superi la sfida se finisci il piano 2 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Se ti\ncolpiscono, il trucco delle porte ti cura!"
+ },
+ "chal_letter_04_03_02.lbs": {
+  "0.0": "Supera il piano 4 senza errori!",
+  "2.0": "Superi la sfida se finisci il piano 4 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Se ti\ncolpiscono, il trucco delle porte ti cura!"
+ },
+ "chal_letter_04_03_03.lbs": {
+  "0.0": "Supera il piano 6 senza errori!",
+  "2.0": "Superi la sfida se finisci il piano 6 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Se ti\ncolpiscono, il trucco delle porte ti cura!"
+ },
+ "chal_letter_04_03_04.lbs": {
+  "0.0": "Supera il piano 8 senza errori!",
+  "2.0": "Superi la sfida se finisci il piano 8 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Se ti\ncolpiscono, il trucco delle porte ti cura!"
+ },
+ "chal_letter_04_03_05.lbs": {
+  "0.0": "Supera il piano 10 senza errori!",
+  "2.0": "Superi la sfida se finisci il piano 10 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Se ti\ncolpiscono, il trucco delle porte ti cura!"
+ },
+ "chal_letter_04_03_06.lbs": {
+  "0.0": "Supera il piano 12 senza errori!",
+  "2.0": "Superi la sfida se finisci il piano 12 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Se ti\ncolpiscono, il trucco delle porte ti cura!"
+ },
+ "chal_letter_04_03_07.lbs": {
+  "0.0": "Supera il piano 14 senza errori!",
+  "2.0": "Superi la sfida se finisci il piano 14 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Se ti\ncolpiscono, il trucco delle porte ti cura!"
+ },
+ "chal_letter_04_03_08.lbs": {
+  "0.0": "Supera il piano 16 senza errori!",
+  "2.0": "Superi la sfida se finisci il piano 16 senza\nerrori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Se ti\ncolpiscono, il trucco delle porte ti cura!"
+ },
+ "chal_letter_04_04_01.lbs": {
+  "0.0": "Prendi in tutto 5 rotoli!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 5 rotoli! Col game over il conteggio\nriparte da zero. I rotoli sono dietro le\nporte: in 1 piano ce ne sono fino a 3!"
+ },
+ "chal_letter_04_04_02.lbs": {
+  "0.0": "Prendi in tutto 10 rotoli!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 10 rotoli! Col game over il conteggio\nriparte da zero. I rotoli sono dietro le\nporte: in 1 piano ce ne sono fino a 3!"
+ },
+ "chal_letter_04_04_03.lbs": {
+  "0.0": "Prendi in tutto 15 rotoli!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 15 rotoli! Col game over il conteggio\nriparte da zero. I rotoli sono dietro le\nporte: in 1 piano ce ne sono fino a 3!"
+ },
+ "chal_letter_04_04_04.lbs": {
+  "0.0": "Prendi in tutto 20 rotoli!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 20 rotoli! Col game over il conteggio\nriparte da zero. I rotoli sono dietro le\nporte: in 1 piano ce ne sono fino a 3!"
+ },
+ "chal_letter_04_04_05.lbs": {
+  "0.0": "Prendi in tutto 25 rotoli!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 25 rotoli! Col game over il conteggio\nriparte da zero. I rotoli sono dietro le\nporte: in 1 piano ce ne sono fino a 3!"
+ },
+ "chal_letter_04_04_06.lbs": {
+  "0.0": "Prendi in tutto 30 rotoli!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 30 rotoli! Col game over il conteggio\nriparte da zero. I rotoli sono dietro le\nporte: in 1 piano ce ne sono fino a 3!"
+ },
+ "chal_letter_04_04_07.lbs": {
+  "0.0": "Prendi in tutto 35 rotoli!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 35 rotoli! Col game over il conteggio\nriparte da zero. I rotoli sono dietro le\nporte: in 1 piano ce ne sono fino a 3!"
+ },
+ "chal_letter_04_04_08.lbs": {
+  "0.0": "Prendi in tutto 40 rotoli!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 40 rotoli! Col game over il conteggio\nriparte da zero. I rotoli sono dietro le\nporte: in 1 piano ce ne sono fino a 3!"
+ },
+ "chal_letter_04_05_01.lbs": {
+  "0.0": "Sconfiggi 12 nemici pestandoli!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 12 nemici pestandoli! Col game over il\nconteggio riparte da zero. Fermali con lo\nshuriken a cuore e pestali!"
+ },
+ "chal_letter_04_05_02.lbs": {
+  "0.0": "Sconfiggi 24 nemici pestandoli!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 24 nemici pestandoli! Col game over il\nconteggio riparte da zero. Fermali con lo\nshuriken a cuore e pestali!"
+ },
+ "chal_letter_04_05_03.lbs": {
+  "0.0": "Sconfiggi 36 nemici pestandoli!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 36 nemici pestandoli! Col game over il\nconteggio riparte da zero. Fermali con lo\nshuriken a cuore e pestali!"
+ },
+ "chal_letter_04_05_04.lbs": {
+  "0.0": "Sconfiggi 48 nemici pestandoli!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 48 nemici pestandoli! Col game over il\nconteggio riparte da zero. Fermali con lo\nshuriken a cuore e pestali!"
+ },
+ "chal_letter_04_05_05.lbs": {
+  "0.0": "Sconfiggi 60 nemici pestandoli!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 60 nemici pestandoli! Col game over il\nconteggio riparte da zero. Fermali con lo\nshuriken a cuore e pestali!"
+ },
+ "chal_letter_04_05_06.lbs": {
+  "0.0": "Sconfiggi 72 nemici pestandoli!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 72 nemici pestandoli! Col game over il\nconteggio riparte da zero. Fermali con lo\nshuriken a cuore e pestali!"
+ },
+ "chal_letter_04_05_07.lbs": {
+  "0.0": "Sconfiggi 84 nemici pestandoli!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 84 nemici pestandoli! Col game over il\nconteggio riparte da zero. Fermali con lo\nshuriken a cuore e pestali!"
+ },
+ "chal_letter_04_05_08.lbs": {
+  "0.0": "Sconfiggi 96 nemici pestandoli!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 96 nemici pestandoli! Col game over il\nconteggio riparte da zero. Fermali con lo\nshuriken a cuore e pestali!"
+ },
+ "chal_letter_05_01_01.lbs": {
+  "0.0": "Sconfiggi 10 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 10 nemici! Col game over il conteggio\nriparte da zero. Colpisci con lo Spin Claw e\ncalcia i nemici capovolti che girano!"
+ },
+ "chal_letter_05_01_02.lbs": {
+  "0.0": "Sconfiggi 20 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 20 nemici! Col game over il conteggio\nriparte da zero. Colpisci con lo Spin Claw e\ncalcia i nemici capovolti che girano!"
+ },
+ "chal_letter_05_01_03.lbs": {
+  "0.0": "Sconfiggi 30 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 30 nemici! Col game over il conteggio\nriparte da zero. Colpisci con lo Spin Claw e\ncalcia i nemici capovolti che girano!"
+ },
+ "chal_letter_05_01_04.lbs": {
+  "0.0": "Sconfiggi 40 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 40 nemici! Col game over il conteggio\nriparte da zero. Colpisci con lo Spin Claw e\ncalcia i nemici capovolti che girano!"
+ },
+ "chal_letter_05_01_05.lbs": {
+  "0.0": "Sconfiggi 50 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 50 nemici! Col game over il conteggio\nriparte da zero. Colpisci con lo Spin Claw e\ncalcia i nemici capovolti che girano!"
+ },
+ "chal_letter_05_01_06.lbs": {
+  "0.0": "Sconfiggi 60 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 60 nemici! Col game over il conteggio\nriparte da zero. Colpisci con lo Spin Claw e\ncalcia i nemici capovolti che girano!"
+ },
+ "chal_letter_05_01_07.lbs": {
+  "0.0": "Sconfiggi 70 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 70 nemici! Col game over il conteggio\nriparte da zero. Colpisci con lo Spin Claw e\ncalcia i nemici capovolti che girano!"
+ },
+ "chal_letter_05_01_08.lbs": {
+  "0.0": "Sconfiggi 80 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 80 nemici! Col game over il conteggio\nriparte da zero. Colpisci con lo Spin Claw e\ncalcia i nemici capovolti che girano!"
+ },
+ "chal_letter_05_02_01.lbs": {
+  "0.0": "Punta a 50000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n50000 punti! Più in alto prendi la Parola di\nLuce a fine livello, più vale! Salta in Devil\nRide e poi fai il salto di sgancio!"
+ },
+ "chal_letter_05_02_02.lbs": {
+  "0.0": "Punta a 100000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n100000 punti! Più in alto prendi la Parola di\nLuce a fine livello, più vale! Salta in Devil\nRide e poi fai il salto di sgancio!"
+ },
+ "chal_letter_05_02_03.lbs": {
+  "0.0": "Punta a 150000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n150000 punti! Più in alto prendi la Parola di\nLuce a fine livello, più vale! Salta in Devil\nRide e poi fai il salto di sgancio!"
+ },
+ "chal_letter_05_02_04.lbs": {
+  "0.0": "Punta a 200000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n200000 punti! Più in alto prendi la Parola di\nLuce a fine livello, più vale! Salta in Devil\nRide e poi fai il salto di sgancio!"
+ },
+ "chal_letter_05_02_05.lbs": {
+  "0.0": "Punta a 250000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n250000 punti! Più in alto prendi la Parola di\nLuce a fine livello, più vale! Salta in Devil\nRide e poi fai il salto di sgancio!"
+ },
+ "chal_letter_05_02_06.lbs": {
+  "0.0": "Punta a 300000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n300000 punti! Più in alto prendi la Parola di\nLuce a fine livello, più vale! Salta in Devil\nRide e poi fai il salto di sgancio!"
+ },
+ "chal_letter_05_02_07.lbs": {
+  "0.0": "Punta a 350000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n350000 punti! Più in alto prendi la Parola di\nLuce a fine livello, più vale! Salta in Devil\nRide e poi fai il salto di sgancio!"
+ },
+ "chal_letter_05_02_08.lbs": {
+  "0.0": "Punta a 400000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n400000 punti! Più in alto prendi la Parola di\nLuce a fine livello, più vale! Salta in Devil\nRide e poi fai il salto di sgancio!"
+ },
+ "chal_letter_05_03_01.lbs": {
+  "0.0": "Supera il livello 1-2 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 1-2\nsenza errori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Col salto di\nsgancio eviti di finire nei buchi!"
+ },
+ "chal_letter_05_03_02.lbs": {
+  "0.0": "Supera il livello 1-4 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 1-4\nsenza errori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Col salto di\nsgancio eviti di finire nei buchi!"
+ },
+ "chal_letter_05_03_03.lbs": {
+  "0.0": "Supera il livello 2-2 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 2-2\nsenza errori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Col salto di\nsgancio eviti di finire nei buchi!"
+ },
+ "chal_letter_05_03_04.lbs": {
+  "0.0": "Supera il livello 2-4 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 2-4\nsenza errori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Col salto di\nsgancio eviti di finire nei buchi!"
+ },
+ "chal_letter_05_03_05.lbs": {
+  "0.0": "Supera il livello 3-2 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 3-2\nsenza errori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Col salto di\nsgancio eviti di finire nei buchi!"
+ },
+ "chal_letter_05_03_06.lbs": {
+  "0.0": "Supera il livello 3-4 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 3-4\nsenza errori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Col salto di\nsgancio eviti di finire nei buchi!"
+ },
+ "chal_letter_05_03_07.lbs": {
+  "0.0": "Supera il livello 4-2 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 4-2\nsenza errori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Col salto di\nsgancio eviti di finire nei buchi!"
+ },
+ "chal_letter_05_03_08.lbs": {
+  "0.0": "Supera il livello 4-4 senza errori!",
+  "2.0": "Superi la sfida se finisci il livello 4-4\nsenza errori! Se perdi anche 1 sola vita hai\nfallito: resetta e ricomincia. Col salto di\nsgancio eviti di finire nei buchi!"
+ },
+ "chal_letter_05_04_01.lbs": {
+  "0.0": "Prendi in tutto 50 anime!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 50 anime! Col game over il conteggio\nriparte da zero. Le anime si trovano anche nei\nblocchi e nei Vasi Diavolo!"
+ },
+ "chal_letter_05_04_02.lbs": {
+  "0.0": "Prendi in tutto 100 anime!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 100 anime! Col game over il conteggio\nriparte da zero. Le anime si trovano anche nei\nblocchi e nei Vasi Diavolo!"
+ },
+ "chal_letter_05_04_03.lbs": {
+  "0.0": "Prendi in tutto 150 anime!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 150 anime! Col game over il conteggio\nriparte da zero. Le anime si trovano anche nei\nblocchi e nei Vasi Diavolo!"
+ },
+ "chal_letter_05_04_04.lbs": {
+  "0.0": "Prendi in tutto 200 anime!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 200 anime! Col game over il conteggio\nriparte da zero. Le anime si trovano anche nei\nblocchi e nei Vasi Diavolo!"
+ },
+ "chal_letter_05_04_05.lbs": {
+  "0.0": "Prendi in tutto 250 anime!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 250 anime! Col game over il conteggio\nriparte da zero. Le anime si trovano anche nei\nblocchi e nei Vasi Diavolo!"
+ },
+ "chal_letter_05_04_06.lbs": {
+  "0.0": "Prendi in tutto 300 anime!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 300 anime! Col game over il conteggio\nriparte da zero. Le anime si trovano anche nei\nblocchi e nei Vasi Diavolo!"
+ },
+ "chal_letter_05_04_07.lbs": {
+  "0.0": "Prendi in tutto 400 anime!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 400 anime! Col game over il conteggio\nriparte da zero. Le anime si trovano anche nei\nblocchi e nei Vasi Diavolo!"
+ },
+ "chal_letter_05_04_08.lbs": {
+  "0.0": "Prendi in tutto 500 anime!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 500 anime! Col game over il conteggio\nriparte da zero. Le anime si trovano anche nei\nblocchi e nei Vasi Diavolo!"
+ },
+ "chal_letter_05_05_01.lbs": {
+  "0.0": "Prendi 2 Mele d'Oro!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 2 Mele d'Oro! Col game over il conteggio\nriparte da zero. Per prima cosa, scopri dove\nsono!"
+ },
+ "chal_letter_05_05_02.lbs": {
+  "0.0": "Prendi 4 Mele d'Oro!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 4 Mele d'Oro! Col game over il conteggio\nriparte da zero. Per prima cosa, scopri dove\nsono!"
+ },
+ "chal_letter_05_05_03.lbs": {
+  "0.0": "Prendi 6 Mele d'Oro!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 6 Mele d'Oro! Col game over il conteggio\nriparte da zero. Per prima cosa, scopri dove\nsono!"
+ },
+ "chal_letter_05_05_04.lbs": {
+  "0.0": "Prendi 8 Mele d'Oro!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 8 Mele d'Oro! Col game over il conteggio\nriparte da zero. Per prima cosa, scopri dove\nsono!"
+ },
+ "chal_letter_05_05_05.lbs": {
+  "0.0": "Prendi 10 Mele d'Oro!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 10 Mele d'Oro! Col game over il\nconteggio riparte da zero. Per prima cosa,\nscopri dove sono!"
+ },
+ "chal_letter_05_05_06.lbs": {
+  "0.0": "Prendi 12 Mele d'Oro!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 12 Mele d'Oro! Col game over il\nconteggio riparte da zero. Per prima cosa,\nscopri dove sono!"
+ },
+ "chal_letter_05_05_07.lbs": {
+  "0.0": "Prendi 14 Mele d'Oro!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 14 Mele d'Oro! Col game over il\nconteggio riparte da zero. Per prima cosa,\nscopri dove sono!"
+ },
+ "chal_letter_05_05_08.lbs": {
+  "0.0": "Prendi 16 Mele d'Oro!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 16 Mele d'Oro! Col game over il\nconteggio riparte da zero. Per prima cosa,\nscopri dove sono!"
+ },
+ "chal_letter_06_01_01.lbs": {
+  "0.0": "1000cc: al traguardo entro 2:25!",
+  "2.0": "Superi la sfida se a 1000cc tagli il traguardo\nentro 2:25! Usa il drift boost per limare il\ntempo. Ma un drift boost fatto a caso ti fa\nperdere secondi!"
+ },
+ "chal_letter_06_01_02.lbs": {
+  "0.0": "1000cc: al traguardo entro 2:20!",
+  "2.0": "Superi la sfida se a 1000cc tagli il traguardo\nentro 2:20! Usa il drift boost per limare il\ntempo. Ma un drift boost fatto a caso ti fa\nperdere secondi!"
+ },
+ "chal_letter_06_01_03.lbs": {
+  "0.0": "1000cc: al traguardo entro 2:15!",
+  "2.0": "Superi la sfida se a 1000cc tagli il traguardo\nentro 2:15! Usa il drift boost per limare il\ntempo. Ma un drift boost fatto a caso ti fa\nperdere secondi!"
+ },
+ "chal_letter_06_01_04.lbs": {
+  "0.0": "1000cc: al traguardo entro 2:10!",
+  "2.0": "Superi la sfida se a 1000cc tagli il traguardo\nentro 2:10! Usa il drift boost per limare il\ntempo. Ma un drift boost fatto a caso ti fa\nperdere secondi!"
+ },
+ "chal_letter_06_01_05.lbs": {
+  "0.0": "1000cc: al traguardo entro 2:05!",
+  "2.0": "Superi la sfida se a 1000cc tagli il traguardo\nentro 2:05! Usa il drift boost per limare il\ntempo. Ma un drift boost fatto a caso ti fa\nperdere secondi!"
+ },
+ "chal_letter_06_01_06.lbs": {
+  "0.0": "1000cc: al traguardo entro 2:00!",
+  "2.0": "Superi la sfida se a 1000cc tagli il traguardo\nentro 2:00! Usa il drift boost per limare il\ntempo. Ma un drift boost fatto a caso ti fa\nperdere secondi!"
+ },
+ "chal_letter_06_01_07.lbs": {
+  "0.0": "1000cc: al traguardo entro 1:55!",
+  "2.0": "Superi la sfida se a 1000cc tagli il traguardo\nentro 1:55! Usa il drift boost per limare il\ntempo. Ma un drift boost fatto a caso ti fa\nperdere secondi!"
+ },
+ "chal_letter_06_01_08.lbs": {
+  "0.0": "1000cc: al traguardo entro 1:50!",
+  "2.0": "Superi la sfida se a 1000cc tagli il traguardo\nentro 1:50! Usa il drift boost per limare il\ntempo. Ma un drift boost fatto a caso ti fa\nperdere secondi!"
+ },
+ "chal_letter_06_02_01.lbs": {
+  "0.0": "1500cc: al traguardo entro 2:00!",
+  "2.0": "Superi la sfida se a 1500cc tagli il traguardo\nentro 2:00! Concatena i drift boost fino al\ntraguardo. Studia bene il percorso e decidi\ndove usarli!"
+ },
+ "chal_letter_06_02_02.lbs": {
+  "0.0": "1500cc: al traguardo entro 1:55!",
+  "2.0": "Superi la sfida se a 1500cc tagli il traguardo\nentro 1:55! Concatena i drift boost fino al\ntraguardo. Studia bene il percorso e decidi\ndove usarli!"
+ },
+ "chal_letter_06_02_03.lbs": {
+  "0.0": "1500cc: al traguardo entro 1:50!",
+  "2.0": "Superi la sfida se a 1500cc tagli il traguardo\nentro 1:50! Concatena i drift boost fino al\ntraguardo. Studia bene il percorso e decidi\ndove usarli!"
+ },
+ "chal_letter_06_02_04.lbs": {
+  "0.0": "1500cc: al traguardo entro 1:45!",
+  "2.0": "Superi la sfida se a 1500cc tagli il traguardo\nentro 1:45! Concatena i drift boost fino al\ntraguardo. Studia bene il percorso e decidi\ndove usarli!"
+ },
+ "chal_letter_06_02_05.lbs": {
+  "0.0": "1500cc: al traguardo entro 1:40!",
+  "2.0": "Superi la sfida se a 1500cc tagli il traguardo\nentro 1:40! Concatena i drift boost fino al\ntraguardo. Studia bene il percorso e decidi\ndove usarli!"
+ },
+ "chal_letter_06_02_06.lbs": {
+  "0.0": "1500cc: al traguardo entro 1:37!",
+  "2.0": "Superi la sfida se a 1500cc tagli il traguardo\nentro 1:37! Concatena i drift boost fino al\ntraguardo. Studia bene il percorso e decidi\ndove usarli!"
+ },
+ "chal_letter_06_02_07.lbs": {
+  "0.0": "1500cc: al traguardo entro 1:33!",
+  "2.0": "Superi la sfida se a 1500cc tagli il traguardo\nentro 1:33! Concatena i drift boost fino al\ntraguardo. Studia bene il percorso e decidi\ndove usarli!"
+ },
+ "chal_letter_06_02_08.lbs": {
+  "0.0": "1500cc: al traguardo entro 1:30!",
+  "2.0": "Superi la sfida se a 1500cc tagli il traguardo\nentro 1:30! Concatena i drift boost fino al\ntraguardo. Studia bene il percorso e decidi\ndove usarli!"
+ },
+ "chal_letter_06_03_01.lbs": {
+  "0.0": "1500cc: 4 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 1500cc fai 4 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_03_02.lbs": {
+  "0.0": "1500cc: 8 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 1500cc fai 8 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_03_03.lbs": {
+  "0.0": "1500cc: 12 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 1500cc fai 12 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_03_04.lbs": {
+  "0.0": "1500cc: 16 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 1500cc fai 16 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_03_05.lbs": {
+  "0.0": "1500cc: 24 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 1500cc fai 24 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_03_06.lbs": {
+  "0.0": "1500cc: 32 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 1500cc fai 32 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_03_07.lbs": {
+  "0.0": "1500cc: 40 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 1500cc fai 40 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_03_08.lbs": {
+  "0.0": "1500cc: 60 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 1500cc fai 60 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_04_01.lbs": {
+  "0.0": "2000cc: al traguardo entro 1:35!",
+  "2.0": "Superi la sfida se a 2000cc tagli il traguardo\nentro 1:35! Concatena i drift boost. Si va\nforte: leggi al volo percorso e avversari e\nscegli la traiettoria migliore!"
+ },
+ "chal_letter_06_04_02.lbs": {
+  "0.0": "2000cc: al traguardo entro 1:30!",
+  "2.0": "Superi la sfida se a 2000cc tagli il traguardo\nentro 1:30! Concatena i drift boost. Si va\nforte: leggi al volo percorso e avversari e\nscegli la traiettoria migliore!"
+ },
+ "chal_letter_06_04_03.lbs": {
+  "0.0": "2000cc: al traguardo entro 1:25!",
+  "2.0": "Superi la sfida se a 2000cc tagli il traguardo\nentro 1:25! Concatena i drift boost. Si va\nforte: leggi al volo percorso e avversari e\nscegli la traiettoria migliore!"
+ },
+ "chal_letter_06_04_04.lbs": {
+  "0.0": "2000cc: al traguardo entro 1:20!",
+  "2.0": "Superi la sfida se a 2000cc tagli il traguardo\nentro 1:20! Concatena i drift boost. Si va\nforte: leggi al volo percorso e avversari e\nscegli la traiettoria migliore!"
+ },
+ "chal_letter_06_04_05.lbs": {
+  "0.0": "2000cc: al traguardo entro 1:18!",
+  "2.0": "Superi la sfida se a 2000cc tagli il traguardo\nentro 1:18! Concatena i drift boost. Si va\nforte: leggi al volo percorso e avversari e\nscegli la traiettoria migliore!"
+ },
+ "chal_letter_06_04_06.lbs": {
+  "0.0": "2000cc: al traguardo entro 1:15!",
+  "2.0": "Superi la sfida se a 2000cc tagli il traguardo\nentro 1:15! Concatena i drift boost. Si va\nforte: leggi al volo percorso e avversari e\nscegli la traiettoria migliore!"
+ },
+ "chal_letter_06_04_07.lbs": {
+  "0.0": "2000cc: al traguardo entro 1:12!",
+  "2.0": "Superi la sfida se a 2000cc tagli il traguardo\nentro 1:12! Concatena i drift boost. Si va\nforte: leggi al volo percorso e avversari e\nscegli la traiettoria migliore!"
+ },
+ "chal_letter_06_04_08.lbs": {
+  "0.0": "2000cc: al traguardo entro 1:10!",
+  "2.0": "Superi la sfida se a 2000cc tagli il traguardo\nentro 1:10! Concatena i drift boost. Si va\nforte: leggi al volo percorso e avversari e\nscegli la traiettoria migliore!"
+ },
+ "chal_letter_06_05_01.lbs": {
+  "0.0": "2000cc: 3 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 2000cc fai 3 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_05_02.lbs": {
+  "0.0": "2000cc: 6 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 2000cc fai 6 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_05_03.lbs": {
+  "0.0": "2000cc: 9 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 2000cc fai 9 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_05_04.lbs": {
+  "0.0": "2000cc: 12 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 2000cc fai 12 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_05_05.lbs": {
+  "0.0": "2000cc: 20 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 2000cc fai 20 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_05_06.lbs": {
+  "0.0": "2000cc: 28 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 2000cc fai 28 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_05_07.lbs": {
+  "0.0": "2000cc: 36 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 2000cc fai 36 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_06_05_08.lbs": {
+  "0.0": "2000cc: 44 drift boost in 2 giri!",
+  "2.0": "Superi la sfida se a 2000cc fai 44 drift boost\nin 2 giri! Sopra una certa velocità lascia un\nattimo l'acceleratore e sterza: derapi. Tieni\nl'angolo per 1 secondo circa e scatti!"
+ },
+ "chal_letter_07_01_01.lbs": {
+  "0.0": "Abbatti 100 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 100 nemici! Col game over il conteggio\nriparte da zero. Ogni nemico, in aria o a\nterra, conta 1."
+ },
+ "chal_letter_07_01_02.lbs": {
+  "0.0": "Abbatti 200 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 200 nemici! Col game over il conteggio\nriparte da zero. Ogni nemico, in aria o a\nterra, conta 1."
+ },
+ "chal_letter_07_01_03.lbs": {
+  "0.0": "Abbatti 300 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 300 nemici! Col game over il conteggio\nriparte da zero. Ogni nemico, in aria o a\nterra, conta 1."
+ },
+ "chal_letter_07_01_04.lbs": {
+  "0.0": "Abbatti 400 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 400 nemici! Col game over il conteggio\nriparte da zero. Ogni nemico, in aria o a\nterra, conta 1."
+ },
+ "chal_letter_07_01_05.lbs": {
+  "0.0": "Abbatti 500 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 500 nemici! Col game over il conteggio\nriparte da zero. Ogni nemico, in aria o a\nterra, conta 1."
+ },
+ "chal_letter_07_01_06.lbs": {
+  "0.0": "Abbatti 600 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 600 nemici! Col game over il conteggio\nriparte da zero. Ogni nemico, in aria o a\nterra, conta 1."
+ },
+ "chal_letter_07_01_07.lbs": {
+  "0.0": "Abbatti 700 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 700 nemici! Col game over il conteggio\nriparte da zero. Ogni nemico, in aria o a\nterra, conta 1."
+ },
+ "chal_letter_07_01_08.lbs": {
+  "0.0": "Abbatti 800 nemici!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 800 nemici! Col game over il conteggio\nriparte da zero. Ogni nemico, in aria o a\nterra, conta 1."
+ },
+ "chal_letter_07_02_01.lbs": {
+  "0.0": "Punta a 250000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n250000 punti! Non perderti Pannelli Speciali e\nbonus. Per un punteggio alto, tieni apposta la\nCondizione su RED!"
+ },
+ "chal_letter_07_02_02.lbs": {
+  "0.0": "Punta a 500000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n500000 punti! Non perderti Pannelli Speciali e\nbonus. Per un punteggio alto, tieni apposta la\nCondizione su RED!"
+ },
+ "chal_letter_07_02_03.lbs": {
+  "0.0": "Punta a 750000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n750000 punti! Non perderti Pannelli Speciali e\nbonus. Per un punteggio alto, tieni apposta la\nCondizione su RED!"
+ },
+ "chal_letter_07_02_04.lbs": {
+  "0.0": "Punta a 1000000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n1000000 punti! Non perderti Pannelli Speciali\ne bonus. Per un punteggio alto, tieni apposta\nla Condizione su RED!"
+ },
+ "chal_letter_07_02_05.lbs": {
+  "0.0": "Punta a 1250000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n1250000 punti! Non perderti Pannelli Speciali\ne bonus. Per un punteggio alto, tieni apposta\nla Condizione su RED!"
+ },
+ "chal_letter_07_02_06.lbs": {
+  "0.0": "Punta a 1500000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n1500000 punti! Non perderti Pannelli Speciali\ne bonus. Per un punteggio alto, tieni apposta\nla Condizione su RED!"
+ },
+ "chal_letter_07_02_07.lbs": {
+  "0.0": "Punta a 2000000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n2000000 punti! Non perderti Pannelli Speciali\ne bonus. Per un punteggio alto, tieni apposta\nla Condizione su RED!"
+ },
+ "chal_letter_07_02_08.lbs": {
+  "0.0": "Punta a 2500000 punti!",
+  "2.0": "Superi la sfida se in 1 partita fai più di\n2500000 punti! Non perderti Pannelli Speciali\ne bonus. Per un punteggio alto, tieni apposta\nla Condizione su RED!"
+ },
+ "chal_letter_07_03_01.lbs": {
+  "0.0": "Colonia 1: boss di terra senza errori!",
+  "2.0": "Superi la sfida se distruggi il boss di terra\ndella Colonia 1 senza errori! Se perdi anche 1\nsola vita hai fallito: resetta e ricomincia.\nNiente rischi, gioca sul sicuro!"
+ },
+ "chal_letter_07_03_02.lbs": {
+  "0.0": "Colonia 1: batti il boss senza errori!",
+  "2.0": "Superi la sfida se distruggi il boss della\nColonia 1 senza errori! Se perdi anche 1 sola\nvita hai fallito: resetta e ricomincia. Niente\nrischi, gioca sul sicuro!"
+ },
+ "chal_letter_07_03_03.lbs": {
+  "0.0": "Colonia 2: boss di terra senza errori!",
+  "2.0": "Superi la sfida se distruggi il boss di terra\ndella Colonia 2 senza errori! Se perdi anche 1\nsola vita hai fallito: resetta e ricomincia.\nNiente rischi, gioca sul sicuro!"
+ },
+ "chal_letter_07_03_04.lbs": {
+  "0.0": "Colonia 2: batti il boss senza errori!",
+  "2.0": "Superi la sfida se distruggi il boss della\nColonia 2 senza errori! Se perdi anche 1 sola\nvita hai fallito: resetta e ricomincia. Niente\nrischi, gioca sul sicuro!"
+ },
+ "chal_letter_07_03_05.lbs": {
+  "0.0": "Colonia 3: boss di terra senza errori!",
+  "2.0": "Superi la sfida se distruggi il boss di terra\ndella Colonia 3 senza errori! Se perdi anche 1\nsola vita hai fallito: resetta e ricomincia.\nNiente rischi, gioca sul sicuro!"
+ },
+ "chal_letter_07_03_06.lbs": {
+  "0.0": "Colonia 3: batti il boss senza errori!",
+  "2.0": "Superi la sfida se distruggi il boss della\nColonia 3 senza errori! Se perdi anche 1 sola\nvita hai fallito: resetta e ricomincia. Niente\nrischi, gioca sul sicuro!"
+ },
+ "chal_letter_07_03_07.lbs": {
+  "0.0": "Colonia 4: boss di terra senza errori!",
+  "2.0": "Superi la sfida se distruggi il boss di terra\ndella Colonia 4 senza errori! Se perdi anche 1\nsola vita hai fallito: resetta e ricomincia.\nNiente rischi, gioca sul sicuro!"
+ },
+ "chal_letter_07_03_08.lbs": {
+  "0.0": "Colonia 4: batti il boss senza errori!",
+  "2.0": "Superi la sfida se distruggi il boss della\nColonia 4 senza errori! Se perdi anche 1 sola\nvita hai fallito: resetta e ricomincia. Niente\nrischi, gioca sul sicuro!"
+ },
+ "chal_letter_07_04_01.lbs": {
+  "0.0": "Prendi 20 Gun Unit!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 20 Gun Unit! Col game over il conteggio\nriparte da zero. Prendi più Gun Unit che puoi!"
+ },
+ "chal_letter_07_04_02.lbs": {
+  "0.0": "Prendi 40 Gun Unit!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 40 Gun Unit! Col game over il conteggio\nriparte da zero. Prendi più Gun Unit che puoi!"
+ },
+ "chal_letter_07_04_03.lbs": {
+  "0.0": "Prendi 60 Gun Unit!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 60 Gun Unit! Col game over il conteggio\nriparte da zero. Prendi più Gun Unit che puoi!"
+ },
+ "chal_letter_07_04_04.lbs": {
+  "0.0": "Prendi 80 Gun Unit!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 80 Gun Unit! Col game over il conteggio\nriparte da zero. Prendi più Gun Unit che puoi!"
+ },
+ "chal_letter_07_04_05.lbs": {
+  "0.0": "Prendi 90 Gun Unit!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 90 Gun Unit! Col game over il conteggio\nriparte da zero. Prendi più Gun Unit che puoi!"
+ },
+ "chal_letter_07_04_06.lbs": {
+  "0.0": "Prendi 100 Gun Unit!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 100 Gun Unit! Col game over il conteggio\nriparte da zero. Prendi più Gun Unit che puoi!"
+ },
+ "chal_letter_07_04_07.lbs": {
+  "0.0": "Prendi 110 Gun Unit!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 110 Gun Unit! Col game over il conteggio\nriparte da zero. Prendi più Gun Unit che puoi!"
+ },
+ "chal_letter_07_04_08.lbs": {
+  "0.0": "Prendi 120 Gun Unit!",
+  "2.0": "Superi la sfida se in 1 partita prendi in\ntutto 120 Gun Unit! Col game over il conteggio\nriparte da zero. Prendi più Gun Unit che puoi!"
+ },
+ "chal_letter_07_05_01.lbs": {
+  "0.0": "Abbatti 3 Droni Spia!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 3 Droni Spia! Col game over il conteggio\nriparte da zero. Sono i nemici che entrano dai\nlati e poi tornano indietro!"
+ },
+ "chal_letter_07_05_02.lbs": {
+  "0.0": "Abbatti 6 Droni Spia!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 6 Droni Spia! Col game over il conteggio\nriparte da zero. Sono i nemici che entrano dai\nlati e poi tornano indietro!"
+ },
+ "chal_letter_07_05_03.lbs": {
+  "0.0": "Abbatti 9 Droni Spia!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 9 Droni Spia! Col game over il conteggio\nriparte da zero. Sono i nemici che entrano dai\nlati e poi tornano indietro!"
+ },
+ "chal_letter_07_05_04.lbs": {
+  "0.0": "Abbatti 12 Droni Spia!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 12 Droni Spia! Col game over il\nconteggio riparte da zero. Sono i nemici che\nentrano dai lati e poi tornano indietro!"
+ },
+ "chal_letter_07_05_05.lbs": {
+  "0.0": "Abbatti 16 Droni Spia!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 16 Droni Spia! Col game over il\nconteggio riparte da zero. Sono i nemici che\nentrano dai lati e poi tornano indietro!"
+ },
+ "chal_letter_07_05_06.lbs": {
+  "0.0": "Abbatti 18 Droni Spia!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 18 Droni Spia! Col game over il\nconteggio riparte da zero. Sono i nemici che\nentrano dai lati e poi tornano indietro!"
+ },
+ "chal_letter_07_05_07.lbs": {
+  "0.0": "Abbatti 21 Droni Spia!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 21 Droni Spia! Col game over il\nconteggio riparte da zero. Sono i nemici che\nentrano dai lati e poi tornano indietro!"
+ },
+ "chal_letter_07_05_08.lbs": {
+  "0.0": "Abbatti 24 Droni Spia!",
+  "2.0": "Superi la sfida se in 1 partita abbatti in\ntutto 24 Droni Spia! Col game over il\nconteggio riparte da zero. Sono i nemici che\nentrano dai lati e poi tornano indietro!"
+ },
+ "chal_letter_08_01_01.lbs": {
+  "0.0": "3 MIN: punta a 100000 punti!",
+  "2.0": "Superi la sfida se in 3 MINUTES MODE fai più\ndi 100000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_01_02.lbs": {
+  "0.0": "3 MIN: punta a 150000 punti!",
+  "2.0": "Superi la sfida se in 3 MINUTES MODE fai più\ndi 150000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_01_03.lbs": {
+  "0.0": "3 MIN: punta a 200000 punti!",
+  "2.0": "Superi la sfida se in 3 MINUTES MODE fai più\ndi 200000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_01_04.lbs": {
+  "0.0": "3 MIN: punta a 250000 punti!",
+  "2.0": "Superi la sfida se in 3 MINUTES MODE fai più\ndi 250000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_01_05.lbs": {
+  "0.0": "3 MIN: punta a 300000 punti!",
+  "2.0": "Superi la sfida se in 3 MINUTES MODE fai più\ndi 300000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_01_06.lbs": {
+  "0.0": "3 MIN: punta a 400000 punti!",
+  "2.0": "Superi la sfida se in 3 MINUTES MODE fai più\ndi 400000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_01_07.lbs": {
+  "0.0": "3 MIN: punta a 600000 punti!",
+  "2.0": "Superi la sfida se in 3 MINUTES MODE fai più\ndi 600000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_01_08.lbs": {
+  "0.0": "3 MIN: punta a 800000 punti!",
+  "2.0": "Superi la sfida se in 3 MINUTES MODE fai più\ndi 800000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_02_01.lbs": {
+  "0.0": "3 MIN: abbatti 50 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 3 MINUTES\nMODE abbatti in tutto 50 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_02_02.lbs": {
+  "0.0": "3 MIN: abbatti 100 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 3 MINUTES\nMODE abbatti in tutto 100 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_02_03.lbs": {
+  "0.0": "3 MIN: abbatti 150 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 3 MINUTES\nMODE abbatti in tutto 150 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_02_04.lbs": {
+  "0.0": "3 MIN: abbatti 200 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 3 MINUTES\nMODE abbatti in tutto 200 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_02_05.lbs": {
+  "0.0": "3 MIN: abbatti 250 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 3 MINUTES\nMODE abbatti in tutto 250 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_02_06.lbs": {
+  "0.0": "3 MIN: abbatti 300 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 3 MINUTES\nMODE abbatti in tutto 300 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_02_07.lbs": {
+  "0.0": "3 MIN: abbatti 325 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 3 MINUTES\nMODE abbatti in tutto 325 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_02_08.lbs": {
+  "0.0": "3 MIN: abbatti 350 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 3 MINUTES\nMODE abbatti in tutto 350 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_03_01.lbs": {
+  "0.0": "5 MIN: punta a 50000 punti!",
+  "2.0": "Superi la sfida se in 5 MINUTES MODE fai più\ndi 50000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_03_02.lbs": {
+  "0.0": "5 MIN: punta a 100000 punti!",
+  "2.0": "Superi la sfida se in 5 MINUTES MODE fai più\ndi 100000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_03_03.lbs": {
+  "0.0": "5 MIN: punta a 200000 punti!",
+  "2.0": "Superi la sfida se in 5 MINUTES MODE fai più\ndi 200000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_03_04.lbs": {
+  "0.0": "5 MIN: punta a 400000 punti!",
+  "2.0": "Superi la sfida se in 5 MINUTES MODE fai più\ndi 400000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_03_05.lbs": {
+  "0.0": "5 MIN: punta a 600000 punti!",
+  "2.0": "Superi la sfida se in 5 MINUTES MODE fai più\ndi 600000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_03_06.lbs": {
+  "0.0": "5 MIN: punta a 800000 punti!",
+  "2.0": "Superi la sfida se in 5 MINUTES MODE fai più\ndi 800000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_03_07.lbs": {
+  "0.0": "5 MIN: punta a 1000000 punti!",
+  "2.0": "Superi la sfida se in 5 MINUTES MODE fai più\ndi 1000000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_03_08.lbs": {
+  "0.0": "5 MIN: punta a 1350000 punti!",
+  "2.0": "Superi la sfida se in 5 MINUTES MODE fai più\ndi 1350000 punti! Nello score attack, per fare\ntanti punti scova più bonus nascosti che puoi!"
+ },
+ "chal_letter_08_04_01.lbs": {
+  "0.0": "5 MIN: abbatti 100 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE abbatti in tutto 100 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_04_02.lbs": {
+  "0.0": "5 MIN: abbatti 150 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE abbatti in tutto 150 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_04_03.lbs": {
+  "0.0": "5 MIN: abbatti 200 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE abbatti in tutto 200 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_04_04.lbs": {
+  "0.0": "5 MIN: abbatti 300 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE abbatti in tutto 300 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_04_05.lbs": {
+  "0.0": "5 MIN: abbatti 350 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE abbatti in tutto 350 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_04_06.lbs": {
+  "0.0": "5 MIN: abbatti 375 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE abbatti in tutto 375 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_04_07.lbs": {
+  "0.0": "5 MIN: abbatti 400 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE abbatti in tutto 400 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_04_08.lbs": {
+  "0.0": "5 MIN: abbatti 450 nemici in volo!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE abbatti in tutto 450 nemici in volo! Col\ngame over il conteggio riparte da zero. I\nnemici a terra non contano."
+ },
+ "chal_letter_08_05_01.lbs": {
+  "0.0": "5 MIN: 100000 punti coi soli BONUS!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE fai 100000 punti coi soli BONUS! Col game\nover il conteggio riparte da zero. Gioca a\ncaccia di BONUS!"
+ },
+ "chal_letter_08_05_02.lbs": {
+  "0.0": "5 MIN: 150000 punti coi soli BONUS!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE fai 150000 punti coi soli BONUS! Col game\nover il conteggio riparte da zero. Gioca a\ncaccia di BONUS!"
+ },
+ "chal_letter_08_05_03.lbs": {
+  "0.0": "5 MIN: 200000 punti coi soli BONUS!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE fai 200000 punti coi soli BONUS! Col game\nover il conteggio riparte da zero. Gioca a\ncaccia di BONUS!"
+ },
+ "chal_letter_08_05_04.lbs": {
+  "0.0": "5 MIN: 300000 punti coi soli BONUS!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE fai 300000 punti coi soli BONUS! Col game\nover il conteggio riparte da zero. Gioca a\ncaccia di BONUS!"
+ },
+ "chal_letter_08_05_05.lbs": {
+  "0.0": "5 MIN: 400000 punti coi soli BONUS!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE fai 400000 punti coi soli BONUS! Col game\nover il conteggio riparte da zero. Gioca a\ncaccia di BONUS!"
+ },
+ "chal_letter_08_05_06.lbs": {
+  "0.0": "5 MIN: 500000 punti coi soli BONUS!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE fai 500000 punti coi soli BONUS! Col game\nover il conteggio riparte da zero. Gioca a\ncaccia di BONUS!"
+ },
+ "chal_letter_08_05_07.lbs": {
+  "0.0": "5 MIN: 550000 punti coi soli BONUS!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE fai 550000 punti coi soli BONUS! Col game\nover il conteggio riparte da zero. Gioca a\ncaccia di BONUS!"
+ },
+ "chal_letter_08_05_08.lbs": {
+  "0.0": "5 MIN: 600000 punti coi soli BONUS!",
+  "2.0": "Superi la sfida se in 1 partita a 5 MINUTES\nMODE fai 600000 punti coi soli BONUS! Col game\nover il conteggio riparte da zero. Gioca a\ncaccia di BONUS!"
+ },
+ "chal_letter_09_01_01.lbs": {
+  "0.0": "Arriva al livello 50!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS\nsuperi il livello 50! Togli pochi o tanti\nblocchi insieme, il livello sale di 1 ogni 1\neliminazione. Elimina spesso per salire!"
+ },
+ "chal_letter_09_01_02.lbs": {
+  "0.0": "Arriva al livello 100!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS\nsuperi il livello 100! Togli pochi o tanti\nblocchi insieme, il livello sale di 1 ogni 1\neliminazione. Elimina spesso per salire!"
+ },
+ "chal_letter_09_01_03.lbs": {
+  "0.0": "Arriva al livello 150!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS\nsuperi il livello 150! Togli pochi o tanti\nblocchi insieme, il livello sale di 1 ogni 1\neliminazione. Elimina spesso per salire!"
+ },
+ "chal_letter_09_01_04.lbs": {
+  "0.0": "Arriva al livello 200!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS\nsuperi il livello 200! Togli pochi o tanti\nblocchi insieme, il livello sale di 1 ogni 1\neliminazione. Elimina spesso per salire!"
+ },
+ "chal_letter_09_01_05.lbs": {
+  "0.0": "Arriva al livello 250!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS\nsuperi il livello 250! Togli pochi o tanti\nblocchi insieme, il livello sale di 1 ogni 1\neliminazione. Elimina spesso per salire!"
+ },
+ "chal_letter_09_01_06.lbs": {
+  "0.0": "Arriva al livello 300!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS\nsuperi il livello 300! Togli pochi o tanti\nblocchi insieme, il livello sale di 1 ogni 1\neliminazione. Elimina spesso per salire!"
+ },
+ "chal_letter_09_01_07.lbs": {
+  "0.0": "Arriva al livello 600!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS\nsuperi il livello 600! Togli pochi o tanti\nblocchi insieme, il livello sale di 1 ogni 1\neliminazione. Elimina spesso per salire!"
+ },
+ "chal_letter_09_01_08.lbs": {
+  "0.0": "Arriva al livello 900!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS\nsuperi il livello 900! Togli pochi o tanti\nblocchi insieme, il livello sale di 1 ogni 1\neliminazione. Elimina spesso per salire!"
+ },
+ "chal_letter_09_02_01.lbs": {
+  "0.0": "Punta a 30000 punti!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\npiù di 30000 punti! Sfrutta tutti i bonus per\nalzare il punteggio: anche svuotare il campo\ndà un bonus!"
+ },
+ "chal_letter_09_02_02.lbs": {
+  "0.0": "Punta a 70000 punti!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\npiù di 70000 punti! Sfrutta tutti i bonus per\nalzare il punteggio: anche svuotare il campo\ndà un bonus!"
+ },
+ "chal_letter_09_02_03.lbs": {
+  "0.0": "Punta a 100000 punti!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\npiù di 100000 punti! Sfrutta tutti i bonus per\nalzare il punteggio: anche svuotare il campo\ndà un bonus!"
+ },
+ "chal_letter_09_02_04.lbs": {
+  "0.0": "Punta a 150000 punti!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\npiù di 150000 punti! Sfrutta tutti i bonus per\nalzare il punteggio: anche svuotare il campo\ndà un bonus!"
+ },
+ "chal_letter_09_02_05.lbs": {
+  "0.0": "Punta a 200000 punti!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\npiù di 200000 punti! Sfrutta tutti i bonus per\nalzare il punteggio: anche svuotare il campo\ndà un bonus!"
+ },
+ "chal_letter_09_02_06.lbs": {
+  "0.0": "Punta a 400000 punti!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\npiù di 400000 punti! Sfrutta tutti i bonus per\nalzare il punteggio: anche svuotare il campo\ndà un bonus!"
+ },
+ "chal_letter_09_02_07.lbs": {
+  "0.0": "Punta a 600000 punti!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\npiù di 600000 punti! Sfrutta tutti i bonus per\nalzare il punteggio: anche svuotare il campo\ndà un bonus!"
+ },
+ "chal_letter_09_02_08.lbs": {
+  "0.0": "Punta a 800000 punti!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\npiù di 800000 punti! Sfrutta tutti i bonus per\nalzare il punteggio: anche svuotare il campo\ndà un bonus!"
+ },
+ "chal_letter_09_03_01.lbs": {
+  "0.0": "Fai comparire 5 Blocchi Jolly!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\ncomparire in tutto 5 Blocchi Jolly! Col game\nover il conteggio riparte da zero."
+ },
+ "chal_letter_09_03_02.lbs": {
+  "0.0": "Fai comparire 10 Blocchi Jolly!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\ncomparire in tutto 10 Blocchi Jolly! Col game\nover il conteggio riparte da zero."
+ },
+ "chal_letter_09_03_03.lbs": {
+  "0.0": "Fai comparire 15 Blocchi Jolly!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\ncomparire in tutto 15 Blocchi Jolly! Col game\nover il conteggio riparte da zero."
+ },
+ "chal_letter_09_03_04.lbs": {
+  "0.0": "Fai comparire 20 Blocchi Jolly!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\ncomparire in tutto 20 Blocchi Jolly! Col game\nover il conteggio riparte da zero."
+ },
+ "chal_letter_09_03_05.lbs": {
+  "0.0": "Fai comparire 25 Blocchi Jolly!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\ncomparire in tutto 25 Blocchi Jolly! Col game\nover il conteggio riparte da zero."
+ },
+ "chal_letter_09_03_06.lbs": {
+  "0.0": "Fai comparire 30 Blocchi Jolly!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\ncomparire in tutto 30 Blocchi Jolly! Col game\nover il conteggio riparte da zero."
+ },
+ "chal_letter_09_03_07.lbs": {
+  "0.0": "Fai comparire 45 Blocchi Jolly!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\ncomparire in tutto 45 Blocchi Jolly! Col game\nover il conteggio riparte da zero."
+ },
+ "chal_letter_09_03_08.lbs": {
+  "0.0": "Fai comparire 60 Blocchi Jolly!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\ncomparire in tutto 60 Blocchi Jolly! Col game\nover il conteggio riparte da zero."
+ },
+ "chal_letter_09_04_01.lbs": {
+  "0.0": "Fai 2 Line Spark!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\nin tutto 2 Line Spark! Col game over il\nconteggio riparte da zero."
+ },
+ "chal_letter_09_04_02.lbs": {
+  "0.0": "Fai 4 Line Spark!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\nin tutto 4 Line Spark! Col game over il\nconteggio riparte da zero."
+ },
+ "chal_letter_09_04_03.lbs": {
+  "0.0": "Fai 6 Line Spark!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\nin tutto 6 Line Spark! Col game over il\nconteggio riparte da zero."
+ },
+ "chal_letter_09_04_04.lbs": {
+  "0.0": "Fai 8 Line Spark!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\nin tutto 8 Line Spark! Col game over il\nconteggio riparte da zero."
+ },
+ "chal_letter_09_04_05.lbs": {
+  "0.0": "Fai 12 Line Spark!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\nin tutto 12 Line Spark! Col game over il\nconteggio riparte da zero."
+ },
+ "chal_letter_09_04_06.lbs": {
+  "0.0": "Fai 16 Line Spark!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\nin tutto 16 Line Spark! Col game over il\nconteggio riparte da zero."
+ },
+ "chal_letter_09_04_07.lbs": {
+  "0.0": "Fai 20 Line Spark!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\nin tutto 20 Line Spark! Col game over il\nconteggio riparte da zero."
+ },
+ "chal_letter_09_04_08.lbs": {
+  "0.0": "Fai 24 Line Spark!",
+  "2.0": "Superi la sfida se in 1 partita a ENDLESS fai\nin tutto 24 Line Spark! Col game over il\nconteggio riparte da zero."
+ },
+ "chal_letter_09_05_01.lbs": {
+  "0.0": "Gioca a ENDLESS per almeno 5 minuti!",
+  "2.0": "Superi la sfida se a ENDLESS giochi per almeno\n5 minuti senza game over! Tieni d'occhio il\nprossimo triomino e gioca con calma,\nprevenendo i guai!"
+ },
+ "chal_letter_09_05_02.lbs": {
+  "0.0": "Gioca a ENDLESS per almeno 10 minuti!",
+  "2.0": "Superi la sfida se a ENDLESS giochi per almeno\n10 minuti senza game over! Tieni d'occhio il\nprossimo triomino e gioca con calma,\nprevenendo i guai!"
+ },
+ "chal_letter_09_05_03.lbs": {
+  "0.0": "Gioca a ENDLESS per almeno 15 minuti!",
+  "2.0": "Superi la sfida se a ENDLESS giochi per almeno\n15 minuti senza game over! Tieni d'occhio il\nprossimo triomino e gioca con calma,\nprevenendo i guai!"
+ },
+ "chal_letter_09_05_04.lbs": {
+  "0.0": "Gioca a ENDLESS per almeno 20 minuti!",
+  "2.0": "Superi la sfida se a ENDLESS giochi per almeno\n20 minuti senza game over! Tieni d'occhio il\nprossimo triomino e gioca con calma,\nprevenendo i guai!"
+ },
+ "chal_letter_09_05_05.lbs": {
+  "0.0": "Gioca a ENDLESS per almeno 25 minuti!",
+  "2.0": "Superi la sfida se a ENDLESS giochi per almeno\n25 minuti senza game over! Tieni d'occhio il\nprossimo triomino e gioca con calma,\nprevenendo i guai!"
+ },
+ "chal_letter_09_05_06.lbs": {
+  "0.0": "Gioca a ENDLESS per almeno 30 minuti!",
+  "2.0": "Superi la sfida se a ENDLESS giochi per almeno\n30 minuti senza game over! Tieni d'occhio il\nprossimo triomino e gioca con calma,\nprevenendo i guai!"
+ },
+ "chal_letter_09_05_07.lbs": {
+  "0.0": "Gioca a ENDLESS per almeno 35 minuti!",
+  "2.0": "Superi la sfida se a ENDLESS giochi per almeno\n35 minuti senza game over! Tieni d'occhio il\nprossimo triomino e gioca con calma,\nprevenendo i guai!"
+ },
+ "chal_letter_09_05_08.lbs": {
+  "0.0": "Gioca a ENDLESS per almeno 40 minuti!",
+  "2.0": "Superi la sfida se a ENDLESS giochi per almeno\n40 minuti senza game over! Tieni d'occhio il\nprossimo triomino e gioca con calma,\nprevenendo i guai!"
+ },
+ "chal_letter_dummy.lbs": {
+  "0.0": "Sconfiggi 16 nemici!",
+  "2.0": "Superi la sfida se in 1 partita sconfiggi in\ntutto 16 nemici! Col game over il conteggio\nriparte da zero. Alterna le 2 verghe, rossa e\nblu, e colpisci i punti deboli!"
+ },
+ "ed_end_01.lbs": {
+  "2.0": "Non pensavo\nproprio che\navresti\nsuperato la\nsfida!",
+  "4.0": "{s:56}Domani si sfida\n『Wizman』! Non\nti andrà liscia\ncome oggi,\npreparati!!{w:46}"
+ },
+ "ed_end_02.lbs": {
+  "2.0": "Non pensavo\nproprio che\navresti\nsuperato la\nsfida!",
+  "4.0": "{s:56}Domani si sfida\n『Cosmic Gate』!\nNon ti andrà\nliscia come\noggi,\npreparati!!{w:46}"
+ },
+ "ed_end_03.lbs": {
+  "2.0": "Non pensavo\nproprio che\navresti\nsuperato la\nsfida!",
+  "4.0": "{s:56}Domani si sfida\n『Kung Fu』! Non\nti andrà liscia\ncome oggi,\npreparati!!{w:46}"
+ },
+ "ed_end_04.lbs": {
+  "2.0": "Non pensavo\nproprio che\navresti\nsuperato la\nsfida!",
+  "4.0": "{s:56}Domani si sfida\n『Haggleman』!\nNon ti andrà\nliscia come\noggi,\npreparati!!{w:46}"
+ },
+ "ed_end_05.lbs": {
+  "2.0": "Non pensavo\nproprio che\navresti\nsuperato la\nsfida!",
+  "4.0": "{s:56}Domani si sfida\n『Demon\nReturns』! Non\nti andrà liscia\ncome oggi,\npreparati!!{w:46}"
+ },
+ "ed_end_06.lbs": {
+  "2.0": "Non pensavo\nproprio che\navresti\nsuperato la\nsfida!",
+  "4.0": "{s:56}Domani si sfida\n『Rally King\nEX』! Non ti\nandrà liscia\ncome oggi,\npreparati!!{w:46}"
+ },
+ "ed_end_07.lbs": {
+  "2.0": "Non pensavo\nproprio che\navresti\nsuperato la\nsfida!",
+  "4.0": "{s:56}Domani si sfida\n『Gun Duel』!\nNon ti andrà\nliscia come\noggi,\npreparati!!{w:46}"
+ },
+ "ed_end_08.lbs": {
+  "2.0": "Non pensavo\nproprio che\navresti\nsuperato la\nsfida!",
+  "4.0": "{s:56}Domani si sfida\nquesto gioco:\n『Star Prince\nSA』! Non ti\nandrà liscia\ncome oggi,\npreparati!!{w:46}"
+ },
+ "ed_end_09.lbs": {
+  "2.0": "Non pensavo\nproprio che\navresti\nsuperato la\nsfida!",
+  "4.0": "{s:56}Domani si sfida\n『Triotos』! Non\nti andrà liscia\ncome oggi,\npreparati!!{w:46}"
+ },
+ "ed_end_10.lbs": {
+  "2.0": "Per tutto oggi\npuoi ritentare la\nstessa sfida\nquante volte\nvuoi.",
+  "4.0": "{s:53}Non mollare, e\npiù tardi\nriprovaci♪{w:46}"
+ },
+ "ed_prize_01.lbs": {
+  "2.0": "Col risultato di\noggi i tuoi punti\nsono arrivati a\n250! Per\nfesteggiare, ti\nfaccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #01 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_02.lbs": {
+  "2.0": "Col risultato di\noggi i tuoi punti\nsono arrivati a\n500! Per\nfesteggiare, ti\nfaccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #02!{w:96}{g:4f}"
+ },
+ "ed_prize_03.lbs": {
+  "2.0": "Col risultato di\noggi i tuoi punti\nsono arrivati a\n750! Per\nfesteggiare, ti\nfaccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #02 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_04.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}1000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #03!{w:96}{g:4f}"
+ },
+ "ed_prize_05.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}1250 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #03 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_06.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}1500 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #04 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_07.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}1750 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #04!{w:96}{g:4f}"
+ },
+ "ed_prize_08.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}2000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #05 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_09.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}2250 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #06 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_10.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}2500 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #05!{w:96}{g:4f}"
+ },
+ "ed_prize_11.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}2750 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #07 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_12.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}3000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #06!{w:96}{g:4f}"
+ },
+ "ed_prize_13.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}3250 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #08 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_14.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}3500 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #09 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_15.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}3750 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #10 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_16.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}4000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #11 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_17.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}4250 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #07!{w:96}{g:4f}"
+ },
+ "ed_prize_18.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}4500 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #12 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_19.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}4750 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #13 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_20.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}5000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #08!{w:96}{g:4f}"
+ },
+ "ed_prize_21.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}5250 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #14 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_22.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}5500 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #09!{w:96}{g:4f}"
+ },
+ "ed_prize_23.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}5750 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #15 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_24.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}6000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #16 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_25.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}6250 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #17 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_26.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}6500 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #18 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_27.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}6750 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #10!{w:96}{g:4f}"
+ },
+ "ed_prize_28.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}7000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #19 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_29.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}7250 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #20 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_30.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}7500 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #21 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_31.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}7750 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #22 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_32.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}8000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #11!{w:96}{g:4f}"
+ },
+ "ed_prize_33.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}8250 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #23 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_34.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}8500 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #24 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_35.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}8750 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #25 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_36.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}9000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #26 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_37.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}9250 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #12!{w:96}{g:4f}"
+ },
+ "ed_prize_38.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}9500 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #27 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_39.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato la\nbellezza di{e}9750 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #28 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_40.lbs": {
+  "2.0": "Col risultato di\noggi i tuoi punti\nsono arrivati a\nniente meno\nche...!",
+  "4.0": "10000!{s:54} Alla\nfine hai\nsfondato quota\ncinque cifre!",
+  "6.0": "Per festeggiare,\nti faccio un\nregalo!!",
+  "9.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #13!{w:96}{g:4f}"
+ },
+ "ed_prize_41.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato ben\n12500 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #29 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_42.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato ben\n15000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #14!{w:96}{g:4f}"
+ },
+ "ed_prize_43.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato ben\n17500 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #30 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_44.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato ben\n20000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #15!{w:96}{g:4f}"
+ },
+ "ed_prize_45.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato ben\n25000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #31 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_46.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato ben\n30000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #16!{w:96}{g:4f}"
+ },
+ "ed_prize_47.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato ben\n35000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #32 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_48.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato ben\n40000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #17!{w:96}{g:4f}"
+ },
+ "ed_prize_49.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato ben\n45000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #33 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_50.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato ben\n50000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #18!{w:96}{g:4f}"
+ },
+ "ed_prize_51.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato ben\n60000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #34 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_52.lbs": {
+  "2.0": "Col risultato di\noggi hai\naccumulato ben\n80000 punti!\nPer festeggiare,\nti faccio un\nregalo!!",
+  "5.1": "Nuova voce \"Accendi!\" #35 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_53.lbs": {
+  "2.0": "Alla fine ce\nl'hai fatta ad\narrivare fin\nqui...!",
+  "4.0": "Col risultato di\noggi i tuoi punti\nsono 70000!{s:54}\nRoba da non\ncredere, hai\ntoccato vette\ninfinite!",
+  "6.0": "Però non\npensare che sia\nfinita qui. C'è\nancora tanta\nstrada da fare!",
+  "9.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #19!{w:96}{g:4f}"
+ },
+ "ed_prize_54.lbs": {
+  "2.0": "Ma dai!?\nStavolta hai\nproprio\nesagerato!!",
+  "3.0": "Col risultato di\noggi il\npunteggio è\n90000!{s:54} Che{e}forza, ce l'hai\nfatta ad\narrivare fin\nqui!!",
+  "5.0": "Stavolta mi hai\nlasciato a\nbocca aperta!!\nSei un mito,\nquindi ti faccio\nun regalo!\nPrendilo!!",
+  "8.1": "Nuova voce \"Accendi!\" #36 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_prize_55.lbs": {
+  "2.0": "......... .........\n......... .........\n......... .........\n.........",
+  "4.0": "Sono...\ncommosso...!\nMai avrei\npensato di\nvedere questo\ngiorno.",
+  "6.0": "Col risultato di\noggi il\npunteggio è\nfinalmente\n99999!{s:54}{e}Complimenti!\nStavolta il\nregalo te lo\nfaccio col\ncuore!",
+  "8.0": "Più di così il\npunteggio non\nsale. Però, se\ncontinui a\ngiocare alle\nsfide, io sono\ncontento♪",
+  "11.1": "Nuova voce \"Accendi!\" #37 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "ed_result_01.lbs": {
+  "2.0": "Ma dai!? L'hai\ngià superata?",
+  "4.0": "...Però, non te\nla cavi niente\nmale! Come\npremio ti ho\ndato {d:3}\npunti!{s:53}{w:14}"
+ },
+ "ed_result_02.lbs": {
+  "2.0": "Eh? Per oggi\nhai già finito?",
+  "3.0": "Beh... già averci\nprovato è\nqualcosa. Ti ho\ndato 30 punti!{s:53}{w:14}",
+  "4.0": "Alla prossima\noccasione\nrimettiti alla\nprova, eh."
+ },
+ "op_birthday.lbs": {
+  "2.0": "A proposito...\noggi è il tuo\ncompleanno. E\nallora ti do una\nbella cosa!",
+  "5.1": "Nuova voce \"Accendi!\" #38 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "op_bonus_01.lbs": {
+  "1.0": "Col risultato di\noggi sul\ncalendario ci\nsono 10 timbri\n★!",
+  "3.0": "Però, non te la\ncavi male.\nCome premio, ti\ndo una bella\ncosa!",
+  "6.1": "Nuova voce \"Accendi!\" #39 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "op_bonus_02.lbs": {
+  "1.0": "Col risultato di\noggi sul\ncalendario ci\nsono 25 timbri\n★!",
+  "3.0": "Però, non te la\ncavi male.\nCome premio, ti\ndo una bella\ncosa!",
+  "6.1": "Nuova voce \"Accendi!\" #40 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "op_bonus_03.lbs": {
+  "1.0": "Col risultato di\noggi sul\ncalendario ci\nsono 50 timbri\n★!",
+  "3.0": "Arrivare fin\nqui... vuol dire\nche sei un osso\nduro! Come\npremio, ti do\nuna bella cosa!",
+  "6.1": "Nuova voce \"Accendi!\" #41 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "op_bonus_04.lbs": {
+  "1.0": "Col risultato di\noggi sul\ncalendario ci\nsono 75 timbri\n★!",
+  "3.0": "Arrivare fin\nqui... vuol dire\nche sei un osso\nduro! Come\npremio, ti do\nuna bella cosa!",
+  "6.1": "Nuova voce \"Accendi!\" #42 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "op_bonus_05.lbs": {
+  "1.0": "Col risultato di\noggi sul\ncalendario ci\nsono ben 100\ntimbri ★!",
+  "3.0": "Stavolta non\nposso fare altro\nche dirti\ncomplimenti!!\nPer festeggiare,\necco un bel\nregalo per te!",
+  "6.1": "Nuova voce \"Accendi!\" #43 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "op_bonus_06.lbs": {
+  "1.0": "Col risultato di\noggi sul\ncalendario ci\nsono ben 150\ntimbri ★!",
+  "3.0": "Ma guarda\nquante sfide\nhai superato\nfino a oggi.",
+  "5.0": "Te lo dico sul\nserio: hai fatto\nun lavorone!\nContinua a dare\nil massimo nelle\nsfide♪",
+  "8.1": "Nuova voce \"Accendi!\" #44 nelle\n【Impostazioni】!{w:96}{g:4f}"
+ },
+ "op_bonuspoint_01.lbs": {
+  "2.0": "E poi oggi è il\ntuo compleanno.\nVideogiochi\npure il giorno\ndel compleanno:\nsei un mito!",
+  "4.0": "Per questo oggi\nti tratto coi\nguanti. Bum! Ti\nregalo 2000\npunti!!{s:53}{w:14}"
+ },
+ "op_bonuspoint_02.lbs": {
+  "2.0": "Ehi...\nultimamente\naffronti le sfide\ntutti i giorni,\neh.",
+  "4.0": "Che forza!!\nCome premio, ti\ndo {d:4} punti!!{s:53}{w:14}"
+ },
+ "op_bonuspoint_03.lbs": {
+  "2.0": "Con questa hai\nsuperato le\nsfide per 7\ngiorni di fila...",
+  "4.0": "Perfino Arinoh\nsi toglie la\ncorona! Ti\nregalo 250\npunti!!{s:53}{w:14}"
+ },
+ "op_bonuspoint_04.lbs": {
+  "2.0": "Oggi, chissà\nperché, sono di\nbuonumore: ti\nregalo 100\npunti!!{s:53}{w:14}",
+  "4.0": "Beh... è solo un\ncapriccio.\nPrendili e\nringrazia!"
+ },
+ "op_chal_arino_01_01_01.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_01_01_02.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_01_01_03.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_01_01_04.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_01_01_05.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_01_01_06.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_01_01_07.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_01_01_08.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_01_02_01.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_01_02_02.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_01_02_03.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_01_02_04.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_01_02_05.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_01_02_06.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_01_02_07.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_01_02_08.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_01_03_01.lbs": {
+  "2.0": "Su! Gioca,\nsvelto! Mi\ngodrò per bene\nlo spettacolo di\nte che scappi♪"
+ },
+ "op_chal_arino_01_03_02.lbs": {
+  "2.0": "Su! Gioca,\nsvelto! Mi\ngodrò per bene\nlo spettacolo di\nte che scappi♪"
+ },
+ "op_chal_arino_01_03_03.lbs": {
+  "2.0": "Su! Gioca,\nsvelto! Mi\ngodrò per bene\nlo spettacolo di\nte che scappi♪"
+ },
+ "op_chal_arino_01_03_04.lbs": {
+  "2.0": "Su! Gioca,\nsvelto! Mi\ngodrò per bene\nlo spettacolo di\nte che scappi♪"
+ },
+ "op_chal_arino_01_03_05.lbs": {
+  "2.0": "Su! Gioca,\nsvelto! Mi\ngodrò per bene\nlo spettacolo di\nte che scappi♪"
+ },
+ "op_chal_arino_01_03_06.lbs": {
+  "2.0": "Su! Gioca,\nsvelto! Mi\ngodrò per bene\nlo spettacolo di\nte che scappi♪"
+ },
+ "op_chal_arino_01_03_07.lbs": {
+  "2.0": "Su! Gioca,\nsvelto! Mi\ngodrò per bene\nlo spettacolo di\nte che scappi♪"
+ },
+ "op_chal_arino_01_03_08.lbs": {
+  "2.0": "Su! Gioca,\nsvelto! Mi\ngodrò per bene\nlo spettacolo di\nte che scappi♪"
+ },
+ "op_chal_arino_01_04_01.lbs": {
+  "2.0": "Lo sai cosa\ndevi prendere\nper far uscire\nle monete\nbonus? Io non\nte lo dico\nmica!"
+ },
+ "op_chal_arino_01_04_02.lbs": {
+  "2.0": "Lo sai cosa\ndevi prendere\nper far uscire\nle monete\nbonus? Io non\nte lo dico\nmica!"
+ },
+ "op_chal_arino_01_04_03.lbs": {
+  "2.0": "Lo sai cosa\ndevi prendere\nper far uscire\nle monete\nbonus? Io non\nte lo dico\nmica!"
+ },
+ "op_chal_arino_01_04_04.lbs": {
+  "2.0": "Lo sai cosa\ndevi prendere\nper far uscire\nle monete\nbonus? Io non\nte lo dico\nmica!"
+ },
+ "op_chal_arino_01_04_05.lbs": {
+  "2.0": "Lo sai cosa\ndevi prendere\nper far uscire\nle monete\nbonus? Io non\nte lo dico\nmica!"
+ },
+ "op_chal_arino_01_04_06.lbs": {
+  "2.0": "Lo sai cosa\ndevi prendere\nper far uscire\nle monete\nbonus? Io non\nte lo dico\nmica!"
+ },
+ "op_chal_arino_01_04_07.lbs": {
+  "2.0": "Lo sai cosa\ndevi prendere\nper far uscire\nle monete\nbonus? Io non\nte lo dico\nmica!"
+ },
+ "op_chal_arino_01_04_08.lbs": {
+  "2.0": "Lo sai cosa\ndevi prendere\nper far uscire\nle monete\nbonus? Io non\nte lo dico\nmica!"
+ },
+ "op_chal_arino_01_05_01.lbs": {
+  "2.0": "Se fai game\nover, il conto\ndelle corone\nriparte\naddirittura da\n0!{e}Raccogli le\ncorone senza\nmai fare game\nover!!"
+ },
+ "op_chal_arino_01_05_02.lbs": {
+  "2.0": "Se fai game\nover, il conto\ndelle corone\nriparte\naddirittura da\n0!{e}Raccogli le\ncorone senza\nmai fare game\nover!!"
+ },
+ "op_chal_arino_01_05_03.lbs": {
+  "2.0": "Se fai game\nover, il conto\ndelle corone\nriparte\naddirittura da\n0!{e}Raccogli le\ncorone senza\nmai fare game\nover!!"
+ },
+ "op_chal_arino_01_05_04.lbs": {
+  "2.0": "Se fai game\nover, il conto\ndelle corone\nriparte\naddirittura da\n0!{e}Raccogli le\ncorone senza\nmai fare game\nover!!"
+ },
+ "op_chal_arino_01_05_05.lbs": {
+  "2.0": "Se fai game\nover, il conto\ndelle corone\nriparte\naddirittura da\n0!{e}Raccogli le\ncorone senza\nmai fare game\nover!!"
+ },
+ "op_chal_arino_01_05_06.lbs": {
+  "2.0": "Se fai game\nover, il conto\ndelle corone\nriparte\naddirittura da\n0!{e}Raccogli le\ncorone senza\nmai fare game\nover!!"
+ },
+ "op_chal_arino_01_05_07.lbs": {
+  "2.0": "Se fai game\nover, il conto\ndelle corone\nriparte\naddirittura da\n0!{e}Raccogli le\ncorone senza\nmai fare game\nover!!"
+ },
+ "op_chal_arino_01_05_08.lbs": {
+  "2.0": "Se fai game\nover, il conto\ndelle corone\nriparte\naddirittura da\n0!{e}Raccogli le\ncorone senza\nmai fare game\nover!!"
+ },
+ "op_chal_arino_02_01_01.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_02_01_02.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_02_01_03.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_02_01_04.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_02_01_05.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_02_01_06.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_02_01_07.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_02_01_08.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_02_02_01.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_02_02_02.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_02_02_03.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_02_02_04.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_02_02_05.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_02_02_06.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_02_02_07.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_02_02_08.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_02_03_01.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_02_03_02.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_02_03_03.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_02_03_04.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_02_03_05.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_02_03_06.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_02_03_07.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_02_03_08.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_02_04_01.lbs": {
+  "2.0": "Se entri nel\nWarp Gate, i\nnemici ti\nattaccano in\nformazione!\nSopravviverai al\nloro assalto?"
+ },
+ "op_chal_arino_02_04_02.lbs": {
+  "2.0": "Se entri nel\nWarp Gate, i\nnemici ti\nattaccano in\nformazione!\nSopravviverai al\nloro assalto?"
+ },
+ "op_chal_arino_02_04_03.lbs": {
+  "2.0": "Se entri nel\nWarp Gate, i\nnemici ti\nattaccano in\nformazione!\nSopravviverai al\nloro assalto?"
+ },
+ "op_chal_arino_02_04_04.lbs": {
+  "2.0": "Se entri nel\nWarp Gate, i\nnemici ti\nattaccano in\nformazione!\nSopravviverai al\nloro assalto?"
+ },
+ "op_chal_arino_02_04_05.lbs": {
+  "2.0": "Se entri nel\nWarp Gate, i\nnemici ti\nattaccano in\nformazione!\nSopravviverai al\nloro assalto?"
+ },
+ "op_chal_arino_02_04_06.lbs": {
+  "2.0": "Se entri nel\nWarp Gate, i\nnemici ti\nattaccano in\nformazione!\nSopravviverai al\nloro assalto?"
+ },
+ "op_chal_arino_02_04_07.lbs": {
+  "2.0": "Se entri nel\nWarp Gate, i\nnemici ti\nattaccano in\nformazione!\nSopravviverai al\nloro assalto?"
+ },
+ "op_chal_arino_02_04_08.lbs": {
+  "2.0": "Se entri nel\nWarp Gate, i\nnemici ti\nattaccano in\nformazione!\nSopravviverai al\nloro assalto?"
+ },
+ "op_chal_arino_02_05_01.lbs": {
+  "2.0": "Spara a quel\nmeteorite,\nspara e basta!\nMa occhio a non\ninseguirlo\ntroppo, o ti\nschiaccia!!"
+ },
+ "op_chal_arino_02_05_02.lbs": {
+  "2.0": "Spara a quel\nmeteorite,\nspara e basta!\nMa occhio a non\ninseguirlo\ntroppo, o ti\nschiaccia!!"
+ },
+ "op_chal_arino_02_05_03.lbs": {
+  "2.0": "Spara a quel\nmeteorite,\nspara e basta!\nMa occhio a non\ninseguirlo\ntroppo, o ti\nschiaccia!!"
+ },
+ "op_chal_arino_02_05_04.lbs": {
+  "2.0": "Spara a quel\nmeteorite,\nspara e basta!\nMa occhio a non\ninseguirlo\ntroppo, o ti\nschiaccia!!"
+ },
+ "op_chal_arino_02_05_05.lbs": {
+  "2.0": "Spara a quel\nmeteorite,\nspara e basta!\nMa occhio a non\ninseguirlo\ntroppo, o ti\nschiaccia!!"
+ },
+ "op_chal_arino_02_05_06.lbs": {
+  "2.0": "Spara a quel\nmeteorite,\nspara e basta!\nMa occhio a non\ninseguirlo\ntroppo, o ti\nschiaccia!!"
+ },
+ "op_chal_arino_02_05_07.lbs": {
+  "2.0": "Spara a quel\nmeteorite,\nspara e basta!\nMa occhio a non\ninseguirlo\ntroppo, o ti\nschiaccia!!"
+ },
+ "op_chal_arino_02_05_08.lbs": {
+  "2.0": "Spara a quel\nmeteorite,\nspara e basta!\nMa occhio a non\ninseguirlo\ntroppo, o ti\nschiaccia!!"
+ },
+ "op_chal_arino_03_01_01.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_03_01_02.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_03_01_03.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_03_01_04.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_03_01_05.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_03_01_06.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_03_01_07.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_03_01_08.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_03_02_01.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_03_02_02.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_03_02_03.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_03_02_04.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_03_02_05.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_03_02_06.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_03_02_07.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_03_02_08.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_03_03_01.lbs": {
+  "2.0": "Se usi il warp\nper andare\navanti senza\nbattere il\nminiboss, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_03_03_02.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_03_03_03.lbs": {
+  "2.0": "Se usi il warp\nper andare\navanti senza\nbattere il\nminiboss, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_03_03_04.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_03_03_05.lbs": {
+  "2.0": "Se usi il warp\nper andare\navanti senza\nbattere il\nminiboss, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_03_03_06.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_03_03_07.lbs": {
+  "2.0": "Se usi il warp\nper andare\navanti senza\nbattere il\nminiboss, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_03_03_08.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_03_04_01.lbs": {
+  "2.0": "Se non sai far\nvolare i nemici,\nquesta sfida\nnon la superi!\nForza, fammi\nvedere il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_04_02.lbs": {
+  "2.0": "Se non sai far\nvolare i nemici,\nquesta sfida\nnon la superi!\nForza, fammi\nvedere il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_04_03.lbs": {
+  "2.0": "Se non sai far\nvolare i nemici,\nquesta sfida\nnon la superi!\nForza, fammi\nvedere il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_04_04.lbs": {
+  "2.0": "Se non sai far\nvolare i nemici,\nquesta sfida\nnon la superi!\nForza, fammi\nvedere il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_04_05.lbs": {
+  "2.0": "Se non sai far\nvolare i nemici,\nquesta sfida\nnon la superi!\nForza, fammi\nvedere il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_04_06.lbs": {
+  "2.0": "Se non sai far\nvolare i nemici,\nquesta sfida\nnon la superi!\nForza, fammi\nvedere il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_04_07.lbs": {
+  "2.0": "Se non sai far\nvolare i nemici,\nquesta sfida\nnon la superi!\nForza, fammi\nvedere il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_04_08.lbs": {
+  "2.0": "Se non sai far\nvolare i nemici,\nquesta sfida\nnon la superi!\nForza, fammi\nvedere il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_05_01.lbs": {
+  "2.0": "In questa sfida\nnon basta far\nvolare via i\nnemici!",
+  "3.0": "Devi lanciare i\nnemici sugli\naltri e batterne\ntanti in un\ncolpo!",
+  "4.0": "Come devi\nattaccare per\ntravolgerne\ntanti... È ora di\nmettere alla\nprova il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_05_02.lbs": {
+  "2.0": "In questa sfida\nnon basta far\nvolare via i\nnemici!",
+  "3.0": "Devi lanciare i\nnemici sugli\naltri e batterne\ntanti in un\ncolpo!",
+  "4.0": "Come devi\nattaccare per\ntravolgerne\ntanti... È ora di\nmettere alla\nprova il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_05_03.lbs": {
+  "2.0": "In questa sfida\nnon basta far\nvolare via i\nnemici!",
+  "3.0": "Devi lanciare i\nnemici sugli\naltri e batterne\ntanti in un\ncolpo!",
+  "4.0": "Come devi\nattaccare per\ntravolgerne\ntanti... È ora di\nmettere alla\nprova il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_05_04.lbs": {
+  "2.0": "In questa sfida\nnon basta far\nvolare via i\nnemici!",
+  "3.0": "Devi lanciare i\nnemici sugli\naltri e batterne\ntanti in un\ncolpo!",
+  "4.0": "Come devi\nattaccare per\ntravolgerne\ntanti... È ora di\nmettere alla\nprova il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_05_05.lbs": {
+  "2.0": "In questa sfida\nnon basta far\nvolare via i\nnemici!",
+  "3.0": "Devi lanciare i\nnemici sugli\naltri e batterne\ntanti in un\ncolpo!",
+  "4.0": "Come devi\nattaccare per\ntravolgerne\ntanti... È ora di\nmettere alla\nprova il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_05_06.lbs": {
+  "2.0": "In questa sfida\nnon basta far\nvolare via i\nnemici!",
+  "3.0": "Devi lanciare i\nnemici sugli\naltri e batterne\ntanti in un\ncolpo!",
+  "4.0": "Come devi\nattaccare per\ntravolgerne\ntanti... È ora di\nmettere alla\nprova il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_05_07.lbs": {
+  "2.0": "In questa sfida\nnon basta far\nvolare via i\nnemici!",
+  "3.0": "Devi lanciare i\nnemici sugli\naltri e batterne\ntanti in un\ncolpo!",
+  "4.0": "Come devi\nattaccare per\ntravolgerne\ntanti... È ora di\nmettere alla\nprova il tuo\nKung Fu!"
+ },
+ "op_chal_arino_03_05_08.lbs": {
+  "2.0": "In questa sfida\nnon basta far\nvolare via i\nnemici!",
+  "3.0": "Devi lanciare i\nnemici sugli\naltri e batterne\ntanti in un\ncolpo!",
+  "4.0": "Come devi\nattaccare per\ntravolgerne\ntanti... È ora di\nmettere alla\nprova il tuo\nKung Fu!"
+ },
+ "op_chal_arino_04_01_01.lbs": {
+  "2.0": "{s:56}I nemici battuti\npestandoli non\ncontano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_01_02.lbs": {
+  "2.0": "{s:56}I nemici battuti\npestandoli non\ncontano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_01_03.lbs": {
+  "2.0": "{s:56}I nemici battuti\npestandoli non\ncontano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_01_04.lbs": {
+  "2.0": "{s:56}I nemici battuti\npestandoli non\ncontano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_01_05.lbs": {
+  "2.0": "{s:56}I nemici battuti\npestandoli non\ncontano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_01_06.lbs": {
+  "2.0": "{s:56}I nemici battuti\npestandoli non\ncontano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_01_07.lbs": {
+  "2.0": "{s:56}I nemici battuti\npestandoli non\ncontano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_01_08.lbs": {
+  "2.0": "{s:56}I nemici battuti\npestandoli non\ncontano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_02_01.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_04_02_02.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_04_02_03.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_04_02_04.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_04_02_05.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_04_02_06.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_04_02_07.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_04_02_08.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_04_03_01.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_04_03_02.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_04_03_03.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_04_03_04.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_04_03_05.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_04_03_06.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_04_03_07.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_04_03_08.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_04_04_01.lbs": {
+  "2.0": "{s:56}Apri, apri e\nriapri le porte\nmeccaniche e\ntrova la\npergamena!"
+ },
+ "op_chal_arino_04_04_02.lbs": {
+  "2.0": "{s:56}Apri, apri e\nriapri le porte\nmeccaniche e\ntrova la\npergamena!"
+ },
+ "op_chal_arino_04_04_03.lbs": {
+  "2.0": "{s:56}Apri, apri e\nriapri le porte\nmeccaniche e\ntrova la\npergamena!"
+ },
+ "op_chal_arino_04_04_04.lbs": {
+  "2.0": "{s:56}Apri, apri e\nriapri le porte\nmeccaniche e\ntrova la\npergamena!"
+ },
+ "op_chal_arino_04_04_05.lbs": {
+  "2.0": "{s:56}Apri, apri e\nriapri le porte\nmeccaniche e\ntrova la\npergamena!"
+ },
+ "op_chal_arino_04_04_06.lbs": {
+  "2.0": "{s:56}Apri, apri e\nriapri le porte\nmeccaniche e\ntrova la\npergamena!"
+ },
+ "op_chal_arino_04_04_07.lbs": {
+  "2.0": "{s:56}Apri, apri e\nriapri le porte\nmeccaniche e\ntrova la\npergamena!"
+ },
+ "op_chal_arino_04_04_08.lbs": {
+  "2.0": "{s:56}Apri, apri e\nriapri le porte\nmeccaniche e\ntrova la\npergamena!"
+ },
+ "op_chal_arino_04_05_01.lbs": {
+  "2.0": "{s:56}I nemici battuti\ncon le porte\nnon contano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_05_02.lbs": {
+  "2.0": "{s:56}I nemici battuti\ncon le porte\nnon contano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_05_03.lbs": {
+  "2.0": "{s:56}I nemici battuti\ncon le porte\nnon contano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_05_04.lbs": {
+  "2.0": "{s:56}I nemici battuti\ncon le porte\nnon contano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_05_05.lbs": {
+  "2.0": "{s:56}I nemici battuti\ncon le porte\nnon contano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_05_06.lbs": {
+  "2.0": "{s:56}I nemici battuti\ncon le porte\nnon contano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_05_07.lbs": {
+  "2.0": "{s:56}I nemici battuti\ncon le porte\nnon contano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_04_05_08.lbs": {
+  "2.0": "{s:56}I nemici battuti\ncon le porte\nnon contano!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_01_01.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_01_02.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_01_03.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_01_04.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_01_05.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_01_06.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_01_07.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_01_08.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_02_01.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_05_02_02.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_05_02_03.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_05_02_04.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_05_02_05.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_05_02_06.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_05_02_07.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_05_02_08.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_05_03_01.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_05_03_02.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_05_03_03.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_05_03_04.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_05_03_05.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_05_03_06.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_05_03_07.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_05_03_08.lbs": {
+  "2.0": "Se col warp\nsalti i livelli\ndella sfida, la\nsfida non vale!",
+  "3.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?"
+ },
+ "op_chal_arino_05_04_01.lbs": {
+  "2.0": "Rompi, fai\ngirare e arraffa\nanime a più non\nposso!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_04_02.lbs": {
+  "2.0": "Rompi, fai\ngirare e arraffa\nanime a più non\nposso!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_04_03.lbs": {
+  "2.0": "Rompi, fai\ngirare e arraffa\nanime a più non\nposso!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_04_04.lbs": {
+  "2.0": "Rompi, fai\ngirare e arraffa\nanime a più non\nposso!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_04_05.lbs": {
+  "2.0": "Rompi, fai\ngirare e arraffa\nanime a più non\nposso!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_04_06.lbs": {
+  "2.0": "Rompi, fai\ngirare e arraffa\nanime a più non\nposso!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_04_07.lbs": {
+  "2.0": "Rompi, fai\ngirare e arraffa\nanime a più non\nposso!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_04_08.lbs": {
+  "2.0": "Rompi, fai\ngirare e arraffa\nanime a più non\nposso!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_05_01.lbs": {
+  "2.0": "Quella Mela\nd'Oro\nscintillante:\nappena la vedi,\nprendila!{e}Certe non le\nprendi senza\nspremerti un\npo' le meningi!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_05_02.lbs": {
+  "2.0": "Quella Mela\nd'Oro\nscintillante:\nappena la vedi,\nprendila!{e}Certe non le\nprendi senza\nspremerti un\npo' le meningi!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_05_03.lbs": {
+  "2.0": "Quella Mela\nd'Oro\nscintillante:\nappena la vedi,\nprendila!{e}Certe non le\nprendi senza\nspremerti un\npo' le meningi!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_05_04.lbs": {
+  "2.0": "Quella Mela\nd'Oro\nscintillante:\nappena la vedi,\nprendila!{e}Certe non le\nprendi senza\nspremerti un\npo' le meningi!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_05_05.lbs": {
+  "2.0": "Quella Mela\nd'Oro\nscintillante:\nappena la vedi,\nprendila!{e}Certe non le\nprendi senza\nspremerti un\npo' le meningi!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_05_06.lbs": {
+  "2.0": "Quella Mela\nd'Oro\nscintillante:\nappena la vedi,\nprendila!{e}Certe non le\nprendi senza\nspremerti un\npo' le meningi!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_05_07.lbs": {
+  "2.0": "Quella Mela\nd'Oro\nscintillante:\nappena la vedi,\nprendila!{e}Certe non le\nprendi senza\nspremerti un\npo' le meningi!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_05_05_08.lbs": {
+  "2.0": "Quella Mela\nd'Oro\nscintillante:\nappena la vedi,\nprendila!{e}Certe non le\nprendi senza\nspremerti un\npo' le meningi!\nRiuscirai a\nsuperarla?"
+ },
+ "op_chal_arino_06_01_01.lbs": {
+  "2.0": "Nei 1000cc la\nvelocità è\nbassa, quindi\nguida con\ncalma!"
+ },
+ "op_chal_arino_06_01_02.lbs": {
+  "2.0": "Nei 1000cc la\nvelocità è\nbassa, quindi\nguida con\ncalma!"
+ },
+ "op_chal_arino_06_01_03.lbs": {
+  "2.0": "Nei 1000cc la\nvelocità è\nbassa, quindi\nguida con\ncalma!"
+ },
+ "op_chal_arino_06_01_04.lbs": {
+  "2.0": "Nei 1000cc la\nvelocità è\nbassa, quindi\nguida con\ncalma!"
+ },
+ "op_chal_arino_06_01_05.lbs": {
+  "2.0": "Nei 1000cc la\nvelocità è\nbassa, quindi\nguida con\ncalma!"
+ },
+ "op_chal_arino_06_01_06.lbs": {
+  "2.0": "Nei 1000cc la\nvelocità è\nbassa, quindi\nguida con\ncalma!"
+ },
+ "op_chal_arino_06_01_07.lbs": {
+  "2.0": "Nei 1000cc la\nvelocità è\nbassa, quindi\nguida con\ncalma!"
+ },
+ "op_chal_arino_06_01_08.lbs": {
+  "2.0": "Nei 1000cc la\nvelocità è\nbassa, quindi\nguida con\ncalma!"
+ },
+ "op_chal_arino_06_02_01.lbs": {
+  "2.0": "Nei 1500cc la\nvelocità si fa\nsentire. Ci\nvogliono curve\nprecise!"
+ },
+ "op_chal_arino_06_02_02.lbs": {
+  "2.0": "Nei 1500cc la\nvelocità si fa\nsentire. Ci\nvogliono curve\nprecise!"
+ },
+ "op_chal_arino_06_02_03.lbs": {
+  "2.0": "Nei 1500cc la\nvelocità si fa\nsentire. Ci\nvogliono curve\nprecise!"
+ },
+ "op_chal_arino_06_02_04.lbs": {
+  "2.0": "Nei 1500cc la\nvelocità si fa\nsentire. Ci\nvogliono curve\nprecise!"
+ },
+ "op_chal_arino_06_02_05.lbs": {
+  "2.0": "Nei 1500cc la\nvelocità si fa\nsentire. Ci\nvogliono curve\nprecise!"
+ },
+ "op_chal_arino_06_02_06.lbs": {
+  "2.0": "Nei 1500cc la\nvelocità si fa\nsentire. Ci\nvogliono curve\nprecise!"
+ },
+ "op_chal_arino_06_02_07.lbs": {
+  "2.0": "Nei 1500cc la\nvelocità si fa\nsentire. Ci\nvogliono curve\nprecise!"
+ },
+ "op_chal_arino_06_02_08.lbs": {
+  "2.0": "Nei 1500cc la\nvelocità si fa\nsentire. Ci\nvogliono curve\nprecise!"
+ },
+ "op_chal_arino_06_03_01.lbs": {
+  "2.0": "Comincia la\ngara nei\n1500cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_03_02.lbs": {
+  "2.0": "Comincia la\ngara nei\n1500cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_03_03.lbs": {
+  "2.0": "Comincia la\ngara nei\n1500cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_03_04.lbs": {
+  "2.0": "Comincia la\ngara nei\n1500cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_03_05.lbs": {
+  "2.0": "Comincia la\ngara nei\n1500cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_03_06.lbs": {
+  "2.0": "Comincia la\ngara nei\n1500cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_03_07.lbs": {
+  "2.0": "Comincia la\ngara nei\n1500cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_03_08.lbs": {
+  "2.0": "Comincia la\ngara nei\n1500cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_04_01.lbs": {
+  "2.0": "Nei 2000cc si\nsfida una\nvelocità oltre\nogni limite!\nRiesci a starle\ndietro?"
+ },
+ "op_chal_arino_06_04_02.lbs": {
+  "2.0": "Nei 2000cc si\nsfida una\nvelocità oltre\nogni limite!\nRiesci a starle\ndietro?"
+ },
+ "op_chal_arino_06_04_03.lbs": {
+  "2.0": "Nei 2000cc si\nsfida una\nvelocità oltre\nogni limite!\nRiesci a starle\ndietro?"
+ },
+ "op_chal_arino_06_04_04.lbs": {
+  "2.0": "Nei 2000cc si\nsfida una\nvelocità oltre\nogni limite!\nRiesci a starle\ndietro?"
+ },
+ "op_chal_arino_06_04_05.lbs": {
+  "2.0": "Nei 2000cc si\nsfida una\nvelocità oltre\nogni limite!\nRiesci a starle\ndietro?"
+ },
+ "op_chal_arino_06_04_06.lbs": {
+  "2.0": "Nei 2000cc si\nsfida una\nvelocità oltre\nogni limite!\nRiesci a starle\ndietro?"
+ },
+ "op_chal_arino_06_04_07.lbs": {
+  "2.0": "Nei 2000cc si\nsfida una\nvelocità oltre\nogni limite!\nRiesci a starle\ndietro?"
+ },
+ "op_chal_arino_06_04_08.lbs": {
+  "2.0": "Nei 2000cc si\nsfida una\nvelocità oltre\nogni limite!\nRiesci a starle\ndietro?"
+ },
+ "op_chal_arino_06_05_01.lbs": {
+  "2.0": "Comincia la\ngara nei\n2000cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_05_02.lbs": {
+  "2.0": "Comincia la\ngara nei\n2000cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_05_03.lbs": {
+  "2.0": "Comincia la\ngara nei\n2000cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_05_04.lbs": {
+  "2.0": "Comincia la\ngara nei\n2000cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_05_05.lbs": {
+  "2.0": "Comincia la\ngara nei\n2000cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_05_06.lbs": {
+  "2.0": "Comincia la\ngara nei\n2000cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_05_07.lbs": {
+  "2.0": "Comincia la\ngara nei\n2000cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_06_05_08.lbs": {
+  "2.0": "Comincia la\ngara nei\n2000cc e fai le\ncurve in\nderapata,\nalzando un\npolverone!"
+ },
+ "op_chal_arino_07_01_01.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_01_02.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_01_03.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_01_04.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_01_05.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_01_06.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_01_07.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_01_08.lbs": {
+  "2.0": "Una sfida tutta\nrigore:\nabbattere\nnemici e basta!\nRiuscirai a\nsuperarla?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_02_01.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_02_02.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_02_03.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_02_04.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_02_05.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_02_06.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_02_07.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_02_08.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_03_01.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_03_02.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_03_03.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_03_04.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_03_05.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_03_06.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_03_07.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_03_08.lbs": {
+  "2.0": "Qui non puoi\nsbagliare\nnemmeno una\nvolta! Un\nerrore ed è\nfinita! Reggerai\nla pressione!?",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_04_01.lbs": {
+  "2.0": "Prendi, prendi,\nprendi tutto!\nMagari scopri\nqualcosa anche\ncon le Gun Unit\nche non usi\nmai♪",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_04_02.lbs": {
+  "2.0": "Prendi, prendi,\nprendi tutto!\nMagari scopri\nqualcosa anche\ncon le Gun Unit\nche non usi\nmai♪",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_04_03.lbs": {
+  "2.0": "Prendi, prendi,\nprendi tutto!\nMagari scopri\nqualcosa anche\ncon le Gun Unit\nche non usi\nmai♪",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_04_04.lbs": {
+  "2.0": "Prendi, prendi,\nprendi tutto!\nMagari scopri\nqualcosa anche\ncon le Gun Unit\nche non usi\nmai♪",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_04_05.lbs": {
+  "2.0": "Prendi, prendi,\nprendi tutto!\nMagari scopri\nqualcosa anche\ncon le Gun Unit\nche non usi\nmai♪",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_04_06.lbs": {
+  "2.0": "Prendi, prendi,\nprendi tutto!\nMagari scopri\nqualcosa anche\ncon le Gun Unit\nche non usi\nmai♪",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_04_07.lbs": {
+  "2.0": "Prendi, prendi,\nprendi tutto!\nMagari scopri\nqualcosa anche\ncon le Gun Unit\nche non usi\nmai♪",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_04_08.lbs": {
+  "2.0": "Prendi, prendi,\nprendi tutto!\nMagari scopri\nqualcosa anche\ncon le Gun Unit\nche non usi\nmai♪",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_05_01.lbs": {
+  "2.0": "Non è il\nmomento di\nfarti\nfotografare in{e}pace! Occhio a\nnon far\nscappare il\nDrone Spia!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_05_02.lbs": {
+  "2.0": "Non è il\nmomento di\nfarti\nfotografare in{e}pace! Occhio a\nnon far\nscappare il\nDrone Spia!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_05_03.lbs": {
+  "2.0": "Non è il\nmomento di\nfarti\nfotografare in{e}pace! Occhio a\nnon far\nscappare il\nDrone Spia!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_05_04.lbs": {
+  "2.0": "Non è il\nmomento di\nfarti\nfotografare in{e}pace! Occhio a\nnon far\nscappare il\nDrone Spia!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_05_05.lbs": {
+  "2.0": "Non è il\nmomento di\nfarti\nfotografare in{e}pace! Occhio a\nnon far\nscappare il\nDrone Spia!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_05_06.lbs": {
+  "2.0": "Non è il\nmomento di\nfarti\nfotografare in{e}pace! Occhio a\nnon far\nscappare il\nDrone Spia!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_05_07.lbs": {
+  "2.0": "Non è il\nmomento di\nfarti\nfotografare in{e}pace! Occhio a\nnon far\nscappare il\nDrone Spia!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_07_05_08.lbs": {
+  "2.0": "Non è il\nmomento di\nfarti\nfotografare in{e}pace! Occhio a\nnon far\nscappare il\nDrone Spia!",
+  "4.0": "Ah, già... Nella\nschermata del\ntitolo scegli\n1PLAYER per\niniziare la\nsfida.",
+  "6.0": "In due giocatori\nla sfida non\nvale! Qui devi\nfarcela con le\ntue sole forze!"
+ },
+ "op_chal_arino_08_01_01.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_01_02.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_01_03.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_01_04.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_01_05.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_01_06.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_01_07.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_01_08.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_02_01.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_02_02.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_02_03.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_02_04.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_02_05.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_02_06.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_02_07.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_02_08.lbs": {
+  "2.0": "Nel 3 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_03_01.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_03_02.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_03_03.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_03_04.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_03_05.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_03_06.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_03_07.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_03_08.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE sfrutta al\nmassimo le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_08_04_01.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_04_02.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_04_03.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_04_04.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_04_05.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_04_06.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_04_07.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_04_08.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE spara ai\nnemici in arrivo\ne abbattili,\nabbattili,\nabbattili!"
+ },
+ "op_chal_arino_08_05_01.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE fai punti\ncoi bonus, uno\nqualsiasi!!",
+  "4.0": "Sfoggia tutte le\ntecniche che\nhai imparato\nfinora!"
+ },
+ "op_chal_arino_08_05_02.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE fai punti\ncoi bonus, uno\nqualsiasi!!",
+  "4.0": "Sfoggia tutte le\ntecniche che\nhai imparato\nfinora!"
+ },
+ "op_chal_arino_08_05_03.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE fai punti\ncoi bonus, uno\nqualsiasi!!",
+  "4.0": "Sfoggia tutte le\ntecniche che\nhai imparato\nfinora!"
+ },
+ "op_chal_arino_08_05_04.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE fai punti\ncoi bonus, uno\nqualsiasi!!",
+  "4.0": "Sfoggia tutte le\ntecniche che\nhai imparato\nfinora!"
+ },
+ "op_chal_arino_08_05_05.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE fai punti\ncoi bonus, uno\nqualsiasi!!",
+  "4.0": "Sfoggia tutte le\ntecniche che\nhai imparato\nfinora!"
+ },
+ "op_chal_arino_08_05_06.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE fai punti\ncoi bonus, uno\nqualsiasi!!",
+  "4.0": "Sfoggia tutte le\ntecniche che\nhai imparato\nfinora!"
+ },
+ "op_chal_arino_08_05_07.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE fai punti\ncoi bonus, uno\nqualsiasi!!",
+  "4.0": "Sfoggia tutte le\ntecniche che\nhai imparato\nfinora!"
+ },
+ "op_chal_arino_08_05_08.lbs": {
+  "2.0": "Nel 5 MINUTES\nMODE fai punti\ncoi bonus, uno\nqualsiasi!!",
+  "4.0": "Sfoggia tutte le\ntecniche che\nhai imparato\nfinora!"
+ },
+ "op_chal_arino_09_01_01.lbs": {
+  "2.0": "Continua solo a\ntogliere\nblocchi... senza\npensare a\nniente. È una\nlotta con la tua\ntesta."
+ },
+ "op_chal_arino_09_01_02.lbs": {
+  "2.0": "Continua solo a\ntogliere\nblocchi... senza\npensare a\nniente. È una\nlotta con la tua\ntesta."
+ },
+ "op_chal_arino_09_01_03.lbs": {
+  "2.0": "Continua solo a\ntogliere\nblocchi... senza\npensare a\nniente. È una\nlotta con la tua\ntesta."
+ },
+ "op_chal_arino_09_01_04.lbs": {
+  "2.0": "Continua solo a\ntogliere\nblocchi... senza\npensare a\nniente. È una\nlotta con la tua\ntesta."
+ },
+ "op_chal_arino_09_01_05.lbs": {
+  "2.0": "Continua solo a\ntogliere\nblocchi... senza\npensare a\nniente. È una\nlotta con la tua\ntesta."
+ },
+ "op_chal_arino_09_01_06.lbs": {
+  "2.0": "Continua solo a\ntogliere\nblocchi... senza\npensare a\nniente. È una\nlotta con la tua\ntesta."
+ },
+ "op_chal_arino_09_01_07.lbs": {
+  "2.0": "Continua solo a\ntogliere\nblocchi... senza\npensare a\nniente. È una\nlotta con la tua\ntesta."
+ },
+ "op_chal_arino_09_01_08.lbs": {
+  "2.0": "Continua solo a\ntogliere\nblocchi... senza\npensare a\nniente. È una\nlotta con la tua\ntesta."
+ },
+ "op_chal_arino_09_02_01.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_09_02_02.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_09_02_03.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_09_02_04.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_09_02_05.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_09_02_06.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_09_02_07.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_09_02_08.lbs": {
+  "2.0": "{s:56}Sfrutta a\ndovere le\ntecniche per\nfare punti e\nsupera la\nsfida!"
+ },
+ "op_chal_arino_09_03_01.lbs": {
+  "2.0": "{s:53}Il Blocco Jolly\nesce se con 1\nmossa togli\nalmeno 6\nblocchi!",
+  "3.0": "Togli tanti\nblocchi con 1\nmossa sola!"
+ },
+ "op_chal_arino_09_03_02.lbs": {
+  "2.0": "{s:53}Il Blocco Jolly\nesce se con 1\nmossa togli\nalmeno 6\nblocchi!",
+  "3.0": "Togli tanti\nblocchi con 1\nmossa sola!"
+ },
+ "op_chal_arino_09_03_03.lbs": {
+  "2.0": "{s:53}Il Blocco Jolly\nesce se con 1\nmossa togli\nalmeno 6\nblocchi!",
+  "3.0": "Togli tanti\nblocchi con 1\nmossa sola!"
+ },
+ "op_chal_arino_09_03_04.lbs": {
+  "2.0": "{s:53}Il Blocco Jolly\nesce se con 1\nmossa togli\nalmeno 6\nblocchi!",
+  "3.0": "Togli tanti\nblocchi con 1\nmossa sola!"
+ },
+ "op_chal_arino_09_03_05.lbs": {
+  "2.0": "{s:53}Il Blocco Jolly\nesce se con 1\nmossa togli\nalmeno 6\nblocchi!",
+  "3.0": "Togli tanti\nblocchi con 1\nmossa sola!"
+ },
+ "op_chal_arino_09_03_06.lbs": {
+  "2.0": "{s:53}Il Blocco Jolly\nesce se con 1\nmossa togli\nalmeno 6\nblocchi!",
+  "3.0": "Togli tanti\nblocchi con 1\nmossa sola!"
+ },
+ "op_chal_arino_09_03_07.lbs": {
+  "2.0": "{s:53}Il Blocco Jolly\nesce se con 1\nmossa togli\nalmeno 6\nblocchi!",
+  "3.0": "Togli tanti\nblocchi con 1\nmossa sola!"
+ },
+ "op_chal_arino_09_03_08.lbs": {
+  "2.0": "{s:53}Il Blocco Jolly\nesce se con 1\nmossa togli\nalmeno 6\nblocchi!",
+  "3.0": "Togli tanti\nblocchi con 1\nmossa sola!"
+ },
+ "op_chal_arino_09_04_01.lbs": {
+  "2.0": "Il Line Spark si\nfa mettendo\nblocchi dello\nstesso simbolo\nin 1 riga\norizzontale...",
+  "3.0": "È una mossa\npazzesca!!\nRiuscirai a\nfarla?"
+ },
+ "op_chal_arino_09_04_02.lbs": {
+  "2.0": "Il Line Spark si\nfa mettendo\nblocchi dello\nstesso simbolo\nin 1 riga\norizzontale...",
+  "3.0": "È una mossa\npazzesca!!\nRiuscirai a\nfarla?"
+ },
+ "op_chal_arino_09_04_03.lbs": {
+  "2.0": "Il Line Spark si\nfa mettendo\nblocchi dello\nstesso simbolo\nin 1 riga\norizzontale...",
+  "3.0": "È una mossa\npazzesca!!\nRiuscirai a\nfarla?"
+ },
+ "op_chal_arino_09_04_04.lbs": {
+  "2.0": "Il Line Spark si\nfa mettendo\nblocchi dello\nstesso simbolo\nin 1 riga\norizzontale...",
+  "3.0": "È una mossa\npazzesca!!\nRiuscirai a\nfarla?"
+ },
+ "op_chal_arino_09_04_05.lbs": {
+  "2.0": "Il Line Spark si\nfa mettendo\nblocchi dello\nstesso simbolo\nin 1 riga\norizzontale...",
+  "3.0": "È una mossa\npazzesca!!\nRiuscirai a\nfarla?"
+ },
+ "op_chal_arino_09_04_06.lbs": {
+  "2.0": "Il Line Spark si\nfa mettendo\nblocchi dello\nstesso simbolo\nin 1 riga\norizzontale...",
+  "3.0": "È una mossa\npazzesca!!\nRiuscirai a\nfarla?"
+ },
+ "op_chal_arino_09_04_07.lbs": {
+  "2.0": "Il Line Spark si\nfa mettendo\nblocchi dello\nstesso simbolo\nin 1 riga\norizzontale...",
+  "3.0": "È una mossa\npazzesca!!\nRiuscirai a\nfarla?"
+ },
+ "op_chal_arino_09_04_08.lbs": {
+  "2.0": "Il Line Spark si\nfa mettendo\nblocchi dello\nstesso simbolo\nin 1 riga\norizzontale...",
+  "3.0": "È una mossa\npazzesca!!\nRiuscirai a\nfarla?"
+ },
+ "op_chal_arino_09_05_01.lbs": {
+  "2.0": "Se pensi che\nbasti tirarla per\nle lunghe e ti\ndistrai...",
+  "4.0": "{s:53}finisci in game\nover in un\nattimo! Occhio\nagli errori di\ndistrazione\nmentre giochi!"
+ },
+ "op_chal_arino_09_05_02.lbs": {
+  "2.0": "Se pensi che\nbasti tirarla per\nle lunghe e ti\ndistrai...",
+  "4.0": "{s:53}finisci in game\nover in un\nattimo! Occhio\nagli errori di\ndistrazione\nmentre giochi!"
+ },
+ "op_chal_arino_09_05_03.lbs": {
+  "2.0": "Se pensi che\nbasti tirarla per\nle lunghe e ti\ndistrai...",
+  "4.0": "{s:53}finisci in game\nover in un\nattimo! Occhio\nagli errori di\ndistrazione\nmentre giochi!"
+ },
+ "op_chal_arino_09_05_04.lbs": {
+  "2.0": "Se pensi che\nbasti tirarla per\nle lunghe e ti\ndistrai...",
+  "4.0": "{s:53}finisci in game\nover in un\nattimo! Occhio\nagli errori di\ndistrazione\nmentre giochi!"
+ },
+ "op_chal_arino_09_05_05.lbs": {
+  "2.0": "Se pensi che\nbasti tirarla per\nle lunghe e ti\ndistrai...",
+  "4.0": "{s:53}finisci in game\nover in un\nattimo! Occhio\nagli errori di\ndistrazione\nmentre giochi!"
+ },
+ "op_chal_arino_09_05_06.lbs": {
+  "2.0": "Se pensi che\nbasti tirarla per\nle lunghe e ti\ndistrai...",
+  "4.0": "{s:53}finisci in game\nover in un\nattimo! Occhio\nagli errori di\ndistrazione\nmentre giochi!"
+ },
+ "op_chal_arino_09_05_07.lbs": {
+  "2.0": "Se pensi che\nbasti tirarla per\nle lunghe e ti\ndistrai...",
+  "4.0": "{s:53}finisci in game\nover in un\nattimo! Occhio\nagli errori di\ndistrazione\nmentre giochi!"
+ },
+ "op_chal_arino_09_05_08.lbs": {
+  "2.0": "Se pensi che\nbasti tirarla per\nle lunghe e ti\ndistrai...",
+  "4.0": "{s:53}finisci in game\nover in un\nattimo! Occhio\nagli errori di\ndistrazione\nmentre giochi!"
+ },
+ "op_day_01.lbs": {
+  "2.0": "{s:56}Sfidarmi tutti i\ngiorni... ne hai\ndi grinta! Ti\nconcedo un\nelogio!"
+ },
+ "op_day_02.lbs": {
+  "2.0": "{s:56}Giochi spesso\nper beccarti i\npremi, eh? Ma\nandrà davvero\ncosì liscia?"
+ },
+ "op_day_03.lbs": {
+  "2.0": "Avevi un po' da\nfare? Pensavo\nche avessi\npaura delle\nsfide e non\ntornassi più."
+ },
+ "op_day_04.lbs": {
+  "2.0": "{s:53}Eccoti!? Ti\nstavo\naspettando!\nCon una sfida\ndifficile già\npronta, ovvio♪"
+ },
+ "op_day_05.lbs": {
+  "2.0": "Chi è? ...Ah, sei\ntu. Pensavo che\nnon venissi più,\ne mi sentivo un\npo' so...{w:1e}{m:2,7,1}No, no!\nNon mi sentivo\nsolo!"
+ },
+ "op_mark_01.lbs": {
+  "1.0": "Hai già\nsuperato quella\ndi oggi e giochi\nancora. Da\nautore della{e}sfida, la cosa\nmi fa un\npochino\npiacere!!"
+ },
+ "op_mark_02.lbs": {
+  "1.0": "Ritentare la\nsfida anche\ndopo un\nfallimento... ne\nhai di grinta!"
+ },
+ "op_memorial_01.lbs": {
+  "1.0": "È arrivato\nl'anno nuovo,\nma gli auguri\nnon te li{e}faccio!\nQuest'anno\npassalo tutto a\nfare sfide!",
+  "4.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #20!{w:96}{g:4f}"
+ },
+ "op_memorial_02.lbs": {
+  "1.0": "Auguri a me!\nBuon\ncompleanno!\nTanti auguri,\nArinoh! Grazie♪",
+  "4.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #21!{w:96}{g:4f}"
+ },
+ "op_memorial_03.lbs": {
+  "1.0": "Oggi è\nTanabata, la\nfesta delle\nstelle\ninnamorate. Io e{e}te siamo i due\namanti del\nmondo dei\nvideogiochi.",
+  "3.0": "{s:54}Ma figurati!{w:3c}",
+  "6.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #22!{w:96}{g:4f}"
+ },
+ "op_memorial_04.lbs": {
+  "2.0": "Jingle bells...\njingle bells...♪",
+  "4.0": "Non penserai\nmica che oggi\nsia un bel\nNatale allegro,\nvero?",
+  "6.0": "Chi l'ha detto\nche Natale è un\ngiorno allegro?\nTu oggi non fai\naltro che\nsfide!!",
+  "8.0": "Il regalo,\ncomunque, te\nl'ho preparato♪",
+  "11.1": "Nelle 【Impostazioni】 c'è una maglietta\nnuova: la #23!{w:96}{g:4f}"
+ },
+ "op_memorial_05.lbs": {
+  "1.0": "Oggi è il\n{d:1}/{d:0}!\nUna giornata\nperfetta per le\nsfide♪ Forza,\ndacci dentro\nanche oggi."
+ },
+ "op_repeat_01.lbs": {
+  "1.0": "Ci riprovi, eh?\nA furia di\nripetere, la\nmano si fa\nsempre più\nabile! Dacci\ndentro!"
+ },
+ "op_time_01_01.lbs": {
+  "1.0": "Videogiochi già\ndi mattina, che\nbella vita! Oggi\nè giorno di\nvacanza?"
+ },
+ "op_time_01_02.lbs": {
+  "1.0": "Videogiochi già\ndi mattina... Ce\nl'hai scritto in\nfaccia che non\nvedi l'ora di\ngiocare!"
+ },
+ "op_time_01_03.lbs": {
+  "1.0": "Eh, ma dai? Già\nsi gioca? Ho\nancora un po'\nsonno... mi fai\ndormire almeno\nfino a\nmezzogiorno?"
+ },
+ "op_time_02_01.lbs": {
+  "1.0": "Il pomeriggio a\ngiocare in pace\nfino a sera... è\ncosì? Che\ninvidia, sembra\nuno spasso!"
+ },
+ "op_time_02_02.lbs": {
+  "1.0": "Il pomeriggio ho\nun po' di tempo\nlibero. Se\ngiochi, ti faccio\ncompagnia!"
+ },
+ "op_time_02_03.lbs": {
+  "1.0": "A quest'ora...\nNon hai niente\ndi meglio da\nfare? Io, per la\ncronaca, ho\nsolo questo!"
+ },
+ "op_time_03_01.lbs": {
+  "1.0": "È sera, quindi è\nl'ora dei giochi?\nNon\ndimenticarti\ncena e compiti,\neh!!"
+ },
+ "op_time_03_02.lbs": {
+  "1.0": "È sera: hai\nfinito le cose\nda fare oggi?\nAllora restano\nsolo i\nvideogiochi!"
+ },
+ "op_time_03_03.lbs": {
+  "1.0": "A quest'ora di\nsera, quando\ntorni a casa, ti\nchiedono: prima\nla cena o il\nbagno? Capita,\nno?",
+  "2.0": "E tu lì puoi\nscegliere solo i\nvideogiochi."
+ },
+ "op_time_04_01.lbs": {
+  "1.0": "Va bene che ti\npiacciono i\nvideogiochi...\nma a un certo\npunto puoi\nanche andare a\ndormire."
+ },
+ "op_time_04_02.lbs": {
+  "1.0": "Di notte la\ncarica sale!!\nEhi!\nGiochiamo!\nGiochiamo fino\nall'alba!"
+ },
+ "op_time_04_03.lbs": {
+  "1.0": "Io... ho già\nsonno... Anche\ntu, quando ti\nva, smetti di\ngiocare e vai a\ndormire."
+ }
+}

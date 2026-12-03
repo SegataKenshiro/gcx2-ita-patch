@@ -1,0 +1,37 @@
+{
+ "_codice": {
+  "overlay37": {
+   "020c8bc8": "●Tempo di gioco...........%s ore %s min",
+   "020c8bf4": "●Game over.....................%s volte",
+   "020c8c20": "●Giochi completati.............%s volte",
+   "020c8c4c": "●Comando Ribatti...............%s volte",
+   "020c8c78": "●Comando Scherza...............%s volte",
+   "020c8ca4": "●Comando Presenta..............%s volte",
+   "020c8cd0": "●Comando GelPatch..............%s volte",
+   "020c8cfc": "●Spostamenti...................%s volte",
+   "020c8d28": "●Persone incontrate..................%s",
+   "020c8df4": "●Piani giocati.......................%s",
+   "020c8e20": "●Drift boost...................%s volte",
+   "020c8e4c": "●Giri percorsi.......................%s",
+   "020c8e78": "●Arrivi senza danni............%s volte",
+   "020c8a48": "N.4",
+   "020c8a50": "N.2",
+   "020c8a58": "N.3",
+   "020c8a60": "N.1",
+   "020c8a68": "N.5",
+   "020c8bb8": "%s.%s.%s punti",
+   "020c8d54": "Nome del giocatore: %s",
+   "020c8d6c": "●Tempo di gioco: %s ore %s min",
+   "020c8d8c": "●Finito il    : %s/%s/%s",
+   "020c8dac": "●Soldi        : %s Mane",
+   "020c8dc8": "LV: %s",
+   "020c8dd4": "HP: %s",
+   "020c8de0": "MP: %s",
+   "020c8dec": "Eroe %s",
+   "020c8eb0": "Lv%s",
+   "020c8ecc": "%scc CLASS: %s",
+   "020c8ee4": "3MIN %s:%s",
+   "020c8ef8": "5MIN %s:%s"
+  }
+ }
+}
