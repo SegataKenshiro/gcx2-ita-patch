@@ -7,7 +7,7 @@ Il Re Demone dei Videogiochi Arinoh trascina di nuovo il giocatore nel passato: 
 superare le sue sfide, giocando accanto al piccolo Arino sulla GameCon, una console immaginaria degli
 anni '80, tra riviste, libretti di istruzioni, trucchi e giochi che escono un anno dopo l'altro.
 
-**Versione 1.0 — 3 dicembre 2026.** La patch si scarica dalla pagina [Releases](../../releases)
+**Versione 1.1 — 8 dicembre 2026.** La patch si scarica dalla pagina [Releases](../../releases)
 oppure dalla cartella [`patch`](patch).
 
 | | | |
@@ -43,9 +43,17 @@ Il risultato, sempre 64 MB:
 
 | | |
 |---|---|
-| CRC32 | `3D80E524` |
-| MD5 | `BF4F83971B01146F512FA2CEFE16924E` |
-| SHA-1 | `5A6B4A4B813B41BBEDE061BFA154DC652CF16CC6` |
+| CRC32 | `9EC8FD11` |
+| MD5 | `916517BC16AD27ED79A3BEAD6C396B6D` |
+| SHA-1 | `10D1AB8E5EA2012215CD43B79F8D5813C473C112` |
+
+## Novità della versione 1.1
+
+- Scaffale delle riviste: tradotti i sommari dei 18 numeri e la data («11/1984»).
+- Tradotte le scritte di fine sfida nella camera: «SFIDA SUPERATA!» e «SFIDA ABBANDONATA...».
+- Firma «Re Demone Arinoh» ridisegnata a pixel, nitida, sulla carta della sfida e nella scelta del gioco.
+- Carattere piccolo: «m» e «W» ridisegnate (prima sembravano una «n» e un blocco).
+- Wizman: «verga» ovunque, come nel libretto.
 
 ## Cosa è tradotto
 
